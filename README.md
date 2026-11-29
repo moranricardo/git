@@ -1,66 +1,66 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-11-28-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-11-29-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (349)
+## 🚨 Parches Críticos Detectados (341)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_xiaomi_sm8250]** power: supply: renesas: idtp9415: Align FW_VERSION with bundled firmware *(ID: [515583](https://review.lineageos.org/c/515583))*
-- **[LineageOS/android_kernel_xiaomi_sm8250]** power: supply: qcom: battery: Add charging_bypass control *(ID: [511471](https://review.lineageos.org/c/511471))*
+- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Offer to set up the remote buttons during setup *(ID: [515637](https://review.lineageos.org/c/515637))*
+- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Show the remote's information in TV Settings *(ID: [515636](https://review.lineageos.org/c/515636))*
+- **[LineageOS/android_kernel_osom_sm8475-modules]** Merge remote-tracking branch 'sm8450/lineage-20' into HEAD *(ID: [515604](https://review.lineageos.org/c/515604))*
+- **[LineageOS/android_packages_apps_FMRadio]** FmUtils: Fix hardcoded high/low bands *(ID: [514554](https://review.lineageos.org/c/514554))*
+- **[LineageOS/android_external_mesa]** freedreno: Fix the A722 CCU count *(ID: [515627](https://review.lineageos.org/c/515627))*
 - **[LineageOS/android_frameworks_base]** fixup! frameworks: Add support for advanced restart options *(ID: [515312](https://review.lineageos.org/c/515312))*
+- **[LineageOS/android_kernel_xiaomi_sm8250]** power: supply: renesas: idtp9415: Align FW_VERSION with bundled firmware *(ID: [515583](https://review.lineageos.org/c/515583))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: odroidc4: Adapt to 5.15 *(ID: [515610](https://review.lineageos.org/c/515610))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: odroidc4: Apply 4.9 board changes *(ID: [512379](https://review.lineageos.org/c/512379))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** Makefile: Don't install the Amlogic pre-commit hook *(ID: [515611](https://review.lineageos.org/c/515611))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_codec2]** codec2: Use kernel macros to calculate NV12N buffer size *(ID: [515608](https://review.lineageos.org/c/515608))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** Revert "devkits: odroidc4/m5: Enable ir-remote wakeup" *(ID: [515606](https://review.lineageos.org/c/515606))*
+- **[LineageOS/android_hardware_lineage_interfaces]** light: Add tm2-touchkey to the list of button LED devices *(ID: [515605](https://review.lineageos.org/c/515605))*
+- **[LineageOS/android_hardware_amlogic_u-boot_build]** m5: Build with new blobs *(ID: [515449](https://review.lineageos.org/c/515449))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: m5: Sync with the new g12a_u212_v1 tree *(ID: [515425](https://review.lineageos.org/c/515425))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: odroidc4: Sync with the new g12a_u212_v1 tree *(ID: [515500](https://review.lineageos.org/c/515500))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa02pro: Sync with the new g12a_u212_v1 tree *(ID: [515499](https://review.lineageos.org/c/515499))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa02: Sync with the new g12a_u212_v1 tree *(ID: [515498](https://review.lineageos.org/c/515498))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa0: Sync with the new g12a_u212_v1 tree *(ID: [515497](https://review.lineageos.org/c/515497))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** Import latest AML v2015 u-boot changes *(ID: [515015](https://review.lineageos.org/c/515015))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: odroidc4: Rebrand to track device-specific changes *(ID: [512378](https://review.lineageos.org/c/512378))*
+- **[LineageOS/android_kernel_samsung_sm8250]** input: stm32_pogo: Hide keypad and touchpad while folded back *(ID: [515600](https://review.lineageos.org/c/515600))*
+- **[LineageOS/android_kernel_samsung_sm8250]** input: hall_ic_logical: Report keyboard folded back as tablet mode *(ID: [515599](https://review.lineageos.org/c/515599))*
+- **[LineageOS/android_kernel_xiaomi_sm8250]** power: supply: qcom: battery: Add charging_bypass control *(ID: [511471](https://review.lineageos.org/c/511471))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** Revert "libhwc2.1: Check the M2M canvas against the target display" *(ID: [515598](https://review.lineageos.org/c/515598))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** drivers: Force enable missing features for RGB devices *(ID: [515539](https://review.lineageos.org/c/515539))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: Add Retroid Pocket Duo *(ID: [513862](https://review.lineageos.org/c/513862))*
 - **[LineageOS/android_device_realme_bale]** bale: vibrator: effect: Fix -Wreorder-init-list *(ID: [515575](https://review.lineageos.org/c/515575))*
 - **[LineageOS/android_packages_apps_WallpaperPicker2]** WallpaperPicker2: Fix when embedded in Settings two-pane *(ID: [515563](https://review.lineageos.org/c/515563))*
 - **[LineageOS/android_kernel_xiaomi_sm8250]** smb5: Report the negotiated max input current in current_max *(ID: [515154](https://review.lineageos.org/c/515154))*
-- **[LineageOS/android_hardware_mediatek]** wlan: Drop libwifi-hal-wrapper *(ID: [515467](https://review.lineageos.org/c/515467))*
-- **[LineageOS/android_hardware_mediatek]** overlay: Add a README.md for overlays list and purpose *(ID: [515466](https://review.lineageos.org/c/515466))*
-- **[LineageOS/android_kernel_samsung_sm8250]** techpack: display: Remove FOD dim LUTs *(ID: [515561](https://review.lineageos.org/c/515561))*
-- **[LineageOS/android_hardware_qcom_display]** sdm: Fix FOD_ZPOS state tracking for UDFPS dim-layer *(ID: [514534](https://review.lineageos.org/c/514534))*
-- **[LineageOS/android_kernel_samsung_universal9830]** Revert "mfc: poll: Register on the wait queue while the queue is not streaming" *(ID: [515560](https://review.lineageos.org/c/515560))*
-- **[LineageOS/android_kernel_samsung_universal9830]** Revert "mfc: Clear the instance context buffer when the firmware can't" *(ID: [515559](https://review.lineageos.org/c/515559))*
-- **[LineageOS/android_kernel_samsung_universal9830]** drivers: mfc: Implement IOCTL for getting real-time priority *(ID: [515558](https://review.lineageos.org/c/515558))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: videobuf-core.c: poll_wait needs a non-NULL buf pointer *(ID: [515557](https://review.lineageos.org/c/515557))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: dvb-core: fix epoll() by calling poll_wait first *(ID: [515556](https://review.lineageos.org/c/515556))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: videobuf: fix epoll() by calling poll_wait first *(ID: [515555](https://review.lineageos.org/c/515555))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: v4l2-mem2mem: add q->error check to v4l2_m2m_poll() *(ID: [515554](https://review.lineageos.org/c/515554))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: v4l2-mem2mem: fix epoll() by calling poll_wait first *(ID: [515553](https://review.lineageos.org/c/515553))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: v4l2-ctrls.c: fix epoll() by calling poll_wait first *(ID: [515552](https://review.lineageos.org/c/515552))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: vb2: fix epoll() by calling poll_wait first *(ID: [515551](https://review.lineageos.org/c/515551))*
-- **[LineageOS/android_kernel_samsung_universal9830]** UPSTREAM: media: cec: fix epoll() by calling poll_wait first *(ID: [515550](https://review.lineageos.org/c/515550))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** mfc: poll: Register on the wait queue while the queue is not streaming *(ID: [512999](https://review.lineageos.org/c/512999))*
-- **[LineageOS/android_hardware_samsung]** aidl: camera: Expose Samsung high frame rate video modes *(ID: [505300](https://review.lineageos.org/c/505300))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa0: Sync with the new g12a_u212_v1 tree *(ID: [515497](https://review.lineageos.org/c/515497))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: m5: Sync with the new g12a_u212_v1 tree *(ID: [515425](https://review.lineageos.org/c/515425))*
-- **[LineageOS/android_hardware_samsung]** interfaces: Introduce vendor extension for UDFPS *(ID: [514529](https://review.lineageos.org/c/514529))*
-- **[LineageOS/android_hardware_samsung]** aidl: fingerprint: Introduce vendor extension for UDFPS *(ID: [514530](https://review.lineageos.org/c/514530))*
-- **[LineageOS/android_hardware_samsung]** Revert "aidl: fingerprint: Allow to wait for finger mask brightness" *(ID: [514527](https://review.lineageos.org/c/514527))*
-- **[LineageOS/android_hardware_samsung]** Revert "aidl: fingerprint: allow to delay onPointerDown for screen off" *(ID: [510941](https://review.lineageos.org/c/510941))*
-- **[LineageOS/android_hardware_samsung]** aidl: fingerprint: Update vendor constants *(ID: [510841](https://review.lineageos.org/c/510841))*
 
 </details>
 
-## 📱 Línea Motorola Activa (38)
+## 📱 Línea Motorola Activa (29)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Use MotoExtTelephony for MBN override *(ID: [515184](https://review.lineageos.org/c/515184))*
-- **[LineageOS/android_device_motorola_berlna]** berlna: init: Only insmod the modules first stage skips *(ID: [514487](https://review.lineageos.org/c/514487))*
-- **[LineageOS/android_device_motorola_berlna]** berlna: audio: Disable DisplayPort audio features *(ID: [514486](https://review.lineageos.org/c/514486))*
 - **[LineageOS/android_device_motorola_berlna]** berlna: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515452](https://review.lineageos.org/c/515452))*
 - **[LineageOS/android_device_motorola_berlna]** berlna: audio: Use the AW882xx voice profile for speaker calls *(ID: [514483](https://review.lineageos.org/c/514483))*
-- **[LineageOS/android_device_motorola_sm7325-common]** sm7325-common: recovery: Let UCSI set the USB role *(ID: [515468](https://review.lineageos.org/c/515468))*
-- **[LineageOS/android_kernel_motorola_sm7325]** power: qti_glink_charger: Don't wait out the timeout on rejected writes *(ID: [514451](https://review.lineageos.org/c/514451))*
-- **[LineageOS/android_kernel_motorola_sm7325]** arch: arm64: configs: berlna: Drop unusable fingerprint options *(ID: [514453](https://review.lineageos.org/c/514453))*
+- **[LineageOS/android_device_motorola_sm7325-common]** sm7325-common: recovery: Don't force USB peripheral mode *(ID: [515468](https://review.lineageos.org/c/515468))*
 - **[LineageOS/android_device_motorola_xpeng]** xpeng: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515454](https://review.lineageos.org/c/515454))*
 - **[LineageOS/android_device_motorola_berlin]** berlin: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515453](https://review.lineageos.org/c/515453))*
+- **[LineageOS/android_device_motorola_berlna]** berlna: init: Only insmod the modules first stage skips *(ID: [514487](https://review.lineageos.org/c/514487))*
+- **[LineageOS/android_device_motorola_berlna]** berlna: audio: Disable DisplayPort audio features *(ID: [514486](https://review.lineageos.org/c/514486))*
+- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Use MotoExtTelephony for MBN override *(ID: [515184](https://review.lineageos.org/c/515184))*
+- **[LineageOS/android_kernel_motorola_sm7325]** power: qti_glink_charger: Don't wait out the timeout on rejected writes *(ID: [514451](https://review.lineageos.org/c/514451))*
+- **[LineageOS/android_kernel_motorola_sm7325]** arch: arm64: configs: berlna: Drop unusable fingerprint options *(ID: [514453](https://review.lineageos.org/c/514453))*
 - **[LineageOS/android_device_motorola_mt6765-common]** mt6765-common: Import and build common carrier configs *(ID: [515451](https://review.lineageos.org/c/515451))*
 - **[LineageOS/android_device_motorola_sm7325-common]** sm7325-common: Build and use sensors.moto_als *(ID: [506321](https://review.lineageos.org/c/506321))*
 - **[LineageOS/android_device_motorola_bangkk]** bangkk: Disable N78 5G band when back camera is in use *(ID: [515394](https://review.lineageos.org/c/515394))*
@@ -79,7 +79,6 @@
 - **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for miami *(ID: [515373](https://review.lineageos.org/c/515373))*
 - **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for rhodep *(ID: [515364](https://review.lineageos.org/c/515364))*
 - **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for cypfq *(ID: [515363](https://review.lineageos.org/c/515363))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update overlays *(ID: [515170](https://review.lineageos.org/c/515170))*
 
 </details>
 
