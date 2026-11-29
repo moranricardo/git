@@ -7,64 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (322)
+## 🚨 Parches Críticos Detectados (287)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_google_pixel]** libperfmgr: fix partial power efficiency config check in ParseAdpfConfigs *(ID: [515683](https://review.lineageos.org/c/515683))*
+- **[LineageOS/android_kernel_motorola_sm8475]** misc: Don't pull shmem_file() into the RichTap modules *(ID: [515789](https://review.lineageos.org/c/515789))*
 - **[LineageOS/android_kernel_motorola_sm8475]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [515682](https://review.lineageos.org/c/515682))*
 - **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [515681](https://review.lineageos.org/c/515681))*
+- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Open the pairing screen when no remote is left *(ID: [515821](https://review.lineageos.org/c/515821))*
 - **[LineageOS/android_hardware_samsung]** aidl: fingerprint: Report display state to the sensor *(ID: [510942](https://review.lineageos.org/c/510942))*
-- **[LineageOS/android_hardware_samsung]** aidl: vibrator: Make duration-based amplitude emulation dynamic *(ID: [510434](https://review.lineageos.org/c/510434))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** graphics: libhwjpeg/libscaler: Use device_kernel_headers *(ID: [514291](https://review.lineageos.org/c/514291))*
-- **[LineageOS/android_hardware_oplus]** sepolicy: qti: Allow fingerprint HAL to read battery temperature *(ID: [509024](https://review.lineageos.org/c/509024))*
-- **[LineageOS/android_hardware_oplus]** esim: Add a shim to restore the switch state on first boot *(ID: [515658](https://review.lineageos.org/c/515658))*
-- **[LineageOS/android_hardware_lineage_interfaces]** accessories: Add mock implementation *(ID: [514723](https://review.lineageos.org/c/514723))*
-- **[LineageOS/android_hardware_lineage_interfaces]** accessories: Add a support library *(ID: [514722](https://review.lineageos.org/c/514722))*
-- **[LineageOS/android_hardware_lineage_interfaces]** interfaces: Introduce accessories interface *(ID: [514721](https://review.lineageos.org/c/514721))*
-- **[LineageOS/android_hardware_xiaomi]** xiaomi: Bring Pen detection and pairing *(ID: [514735](https://review.lineageos.org/c/514735))*
-- **[LineageOS/android_hardware_oplus]** oplus: accessories: Add uevent listener *(ID: [515386](https://review.lineageos.org/c/515386))*
 - **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Offer to set up the remote buttons during setup *(ID: [515637](https://review.lineageos.org/c/515637))*
-- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Publish the remote's model and firmware version *(ID: [515636](https://review.lineageos.org/c/515636))*
-- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Only offer to set up the buttons of remotes with infrared *(ID: [515655](https://review.lineageos.org/c/515655))*
-- **[LineageOS/android_frameworks_base]** fixup! frameworks: Add support for advanced restart options *(ID: [515312](https://review.lineageos.org/c/515312))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** cnss2: use stock M3 board data on China fuxi *(ID: [515640](https://review.lineageos.org/c/515640))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Add table for custom haptic_ram.bin *(ID: [509277](https://review.lineageos.org/c/509277))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Implement primitives *(ID: [509276](https://review.lineageos.org/c/509276))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Support sequencer loop feature *(ID: [509275](https://review.lineageos.org/c/509275))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Apply effect strength *(ID: [506313](https://review.lineageos.org/c/506313))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Implement QTI vibrator HAL effects *(ID: [506312](https://review.lineageos.org/c/506312))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: aw8693x: Program sequencer wait slot unit *(ID: [506311](https://review.lineageos.org/c/506311))*
-- **[LineageOS/android_kernel_fairphone_sm7635]** misc: haptic_hv: Parse wave lengths from haptic_ram.bin *(ID: [506310](https://review.lineageos.org/c/506310))*
-- **[LineageOS/android_kernel_samsung_sm6115]** Merge android_kernel_qcom_sm8250 into lineage-24.0 *(ID: [515641](https://review.lineageos.org/c/515641))*
-- **[LineageOS/android_packages_apps_FMRadio]** FmUtils: Fix hardcoded high/low bands *(ID: [514554](https://review.lineageos.org/c/514554))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** Merge remote-tracking branch 'sm8450/lineage-20' into HEAD *(ID: [515604](https://review.lineageos.org/c/515604))*
-- **[LineageOS/android_hardware_xiaomi]** xiaomi: Add accessories impl *(ID: [514734](https://review.lineageos.org/c/514734))*
-- **[LineageOS/android_external_mesa]** freedreno: Fix the A722 CCU count *(ID: [515627](https://review.lineageos.org/c/515627))*
+- **[LineageOS/android_hardware_samsung]** SPenActions: Leave pairing to Lineage accessories *(ID: [515796](https://review.lineageos.org/c/515796))*
+- **[LineageOS/android_hardware_samsung]** aidl: vibrator: Tweak FF effect IDs *(ID: [503064](https://review.lineageos.org/c/503064))*
+- **[LineageOS/android_hardware_samsung]** aidl: gnss: Adapt to Samsung *(ID: [512806](https://review.lineageos.org/c/512806))*
+- **[LineageOS/android_hardware_samsung]** aidl: Import AIDL GNSS Service *(ID: [512805](https://review.lineageos.org/c/512805))*
+- **[LineageOS/android_hardware_samsung]** aidl: gnss: Support legacy gpsd message layouts *(ID: [515200](https://review.lineageos.org/c/515200))*
+- **[LineageOS/android_hardware_samsung]** aidl: gnss: Drop superfluous AOSP code *(ID: [512807](https://review.lineageos.org/c/512807))*
+- **[LineageOS/android_hardware_samsung]** aidl: accessories: Report the S Pen battery level *(ID: [515797](https://review.lineageos.org/c/515797))*
+- **[LineageOS/android_hardware_samsung]** interfaces: spen: Add setBatteryLevel *(ID: [515794](https://review.lineageos.org/c/515794))*
+- **[LineageOS/android_hardware_samsung]** aidl: accessories: Add S Pen accessories HAL *(ID: [515795](https://review.lineageos.org/c/515795))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** drivers: nanohub: Implicitly send SContext wakeup/sleep commands to the SSP *(ID: [515814](https://review.lineageos.org/c/515814))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** arch: arm64: configs: Revert "ANDROID: GKI: Enable CONFIG_MEMFD_ASHMEM_SHIM" *(ID: [515813](https://review.lineageos.org/c/515813))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** ANDROID: SPF: Fix swap faults racing with fast-mremap *(ID: [515812](https://review.lineageos.org/c/515812))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** drivers: binder: Checkout to android12-5.10 *(ID: [515811](https://review.lineageos.org/c/515811))*
+- **[LineageOS/android_kernel_samsung_s5e9925]** arch: arm64: configs: Enable SafeSetID to limit CAP_SET{U/G}ID capabilities *(ID: [512492](https://review.lineageos.org/c/512492))*
+- **[LineageOS/android_kernel_amlogic_media-modules]** Makefile: Sort CONFIGS alphabetically *(ID: [515712](https://review.lineageos.org/c/515712))*
+- **[LineageOS/android_kernel_amlogic_media-modules]** stream_input: box-frontend: Port CXD2856 and AVL6762 DVB-T frontends *(ID: [515713](https://review.lineageos.org/c/515713))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: nicepool: Disable SC2+ AMLOGIC_DVB_DMX *(ID: [515791](https://review.lineageos.org/c/515791))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: nicepool: Enable DVB-T demux, frontend, and AO TS0 pinctrl *(ID: [515790](https://review.lineageos.org/c/515790))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Drop conflicting SC2+ amlogic-dvb-demux module *(ID: [515793](https://review.lineageos.org/c/515793))*
+- **[LineageOS/android_packages_apps_TV]** tuner: Fix DVB-SI EIT parsing and program info delivery *(ID: [515807](https://review.lineageos.org/c/515807))*
+- **[LineageOS/android_hardware_samsung]** interfaces: Introduce vendor.samsung.hardware.radio V1 *(ID: [515727](https://review.lineageos.org/c/515727))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** Merge branch 'lineage-20' of ssh://github.com/LineageOS/android_kernel_qcom_sm8450-modules into lineage-24.0 *(ID: [515739](https://review.lineageos.org/c/515739))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** Reapply "msm: camera: common: Fix buffer validation check" *(ID: [515738](https://review.lineageos.org/c/515738))*
+- **[LineageOS/android_hardware_samsung]** interfaces: Introduce vendor.samsung.hardware.radio.sim V1 *(ID: [515735](https://review.lineageos.org/c/515735))*
 
 </details>
 
-## 📱 Línea Motorola Activa (15)
+## 📱 Línea Motorola Activa (45)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: modules.load.recovery: add modules for hiphi to read battery *(ID: [515702](https://review.lineageos.org/c/515702))*
+- **[LineageOS/android_kernel_motorola_sm8475]** misc: Don't pull shmem_file() into the RichTap modules *(ID: [515789](https://review.lineageos.org/c/515789))*
 - **[LineageOS/android_kernel_motorola_sm8475]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [515682](https://review.lineageos.org/c/515682))*
 - **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [515681](https://review.lineageos.org/c/515681))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** Merge branch 'lineage-20' of ssh://github.com/LineageOS/android_kernel_qcom_sm8450-modules into lineage-24.0 *(ID: [515739](https://review.lineageos.org/c/515739))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** Reapply "msm: camera: common: Fix buffer validation check" *(ID: [515738](https://review.lineageos.org/c/515738))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** hiphi: goodix_fod_mmi missing config. *(ID: [515692](https://review.lineageos.org/c/515692))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** awinic: sarsensor: Set MAKE_OPTION to 1 *(ID: [515691](https://review.lineageos.org/c/515691))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** motorola: regulator: dio8015: Fix include path *(ID: [515690](https://review.lineageos.org/c/515690))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** mona: modify dio8015 driver for new kernel version *(ID: [515689](https://review.lineageos.org/c/515689))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** paros: compatible with aw37004 and dio8015 *(ID: [515688](https://review.lineageos.org/c/515688))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** paros: correct pmic driver *(ID: [515687](https://review.lineageos.org/c/515687))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** motorola: input: fpc1020: Create sysfs device under fingerprint parent *(ID: [515686](https://review.lineageos.org/c/515686))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** motorola: input: fpc1020: Enable class device sysfs support *(ID: [515685](https://review.lineageos.org/c/515685))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** motorola: power: bq27426_fg_mmi: Fix set but not used *(ID: [515684](https://review.lineageos.org/c/515684))*
+- **[LineageOS/android_kernel_motorola_sm8475]** power: qti_battery_charger: Remove time_to_full_now property *(ID: [515707](https://review.lineageos.org/c/515707))*
+- **[LineageOS/android_kernel_motorola_sm8475]** hiphi: add both goodix_brl_mmi and stmicro_mmi touchscreen modules to waipo blocklist *(ID: [515706](https://review.lineageos.org/c/515706))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Add hiphi touchscreen path to genfs *(ID: [514556](https://review.lineageos.org/c/514556))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label a wakeup node from hiphi *(ID: [514555](https://review.lineageos.org/c/514555))*
 - **[LineageOS/android_device_motorola_berlna]** berlna: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515452](https://review.lineageos.org/c/515452))*
 - **[LineageOS/android_device_motorola_berlna]** berlna: audio: Use the AW882xx voice profile for speaker calls *(ID: [514483](https://review.lineageos.org/c/514483))*
 - **[LineageOS/android_device_motorola_sm7325-common]** sm7325-common: recovery: Don't force USB peripheral mode *(ID: [515468](https://review.lineageos.org/c/515468))*
-- **[LineageOS/android_device_motorola_xpeng]** xpeng: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515454](https://review.lineageos.org/c/515454))*
-- **[LineageOS/android_device_motorola_berlin]** berlin: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [515453](https://review.lineageos.org/c/515453))*
-- **[LineageOS/android_device_motorola_berlna]** berlna: init: Only insmod the modules first stage skips *(ID: [514487](https://review.lineageos.org/c/514487))*
-- **[LineageOS/android_device_motorola_berlna]** berlna: audio: Disable DisplayPort audio features *(ID: [514486](https://review.lineageos.org/c/514486))*
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Use MotoExtTelephony for MBN override *(ID: [515184](https://review.lineageos.org/c/515184))*
-- **[LineageOS/android_kernel_motorola_sm7325]** power: qti_glink_charger: Don't wait out the timeout on rejected writes *(ID: [514451](https://review.lineageos.org/c/514451))*
-- **[LineageOS/android_kernel_motorola_sm7325]** arch: arm64: configs: berlna: Drop unusable fingerprint options *(ID: [514453](https://review.lineageos.org/c/514453))*
-- **[LineageOS/android_device_motorola_mt6765-common]** mt6765-common: Import and build common carrier configs *(ID: [515451](https://review.lineageos.org/c/515451))*
-- **[LineageOS/android_device_motorola_sm7325-common]** sm7325-common: Build and use sensors.moto_als *(ID: [506321](https://review.lineageos.org/c/506321))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: Enable remote key provisioning *(ID: [515705](https://review.lineageos.org/c/515705))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: Remove moto charger *(ID: [515704](https://review.lineageos.org/c/515704))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: add back stmicro_mmi.ko to modules.load.recovery for hiphi *(ID: [515703](https://review.lineageos.org/c/515703))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: add TEE bits to vintf under makefile guard for hiphi *(ID: [515701](https://review.lineageos.org/c/515701))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: add keystore permissions for hiphi *(ID: [515700](https://review.lineageos.org/c/515700))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: Make strongbox an opt-out *(ID: [515699](https://review.lineageos.org/c/515699))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: Update ueventd for hiphi *(ID: [515698](https://review.lineageos.org/c/515698))*
+- **[LineageOS/android_device_motorola_sm8475-common]** sm8475-common: Make EUICC opt-out *(ID: [515697](https://review.lineageos.org/c/515697))*
 
 </details>
 
