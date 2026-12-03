@@ -1,85 +1,85 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-02-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-03-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (251)
+## 🚨 Parches Críticos Detectados (254)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_packages_apps_WallpaperPicker2]** WallpaperPicker2: Fix "Choose a photo" button height *(ID: [516587](https://review.lineageos.org/c/516587))*
-- **[LineageOS/android_kernel_ayn_common-modules]** joystick: Add support for digital triggers *(ID: [516383](https://review.lineageos.org/c/516383))*
-- **[LineageOS/android_hardware_amlogic_u-boot_build]** build: Enable fastboot write commands *(ID: [516586](https://review.lineageos.org/c/516586))*
-- **[LineageOS/android_hardware_amlogic_u-boot_build]** m5: Build with new blobs *(ID: [515449](https://review.lineageos.org/c/515449))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: x96x9: Sync with the new g12b_w200_v1 tree *(ID: [515973](https://review.lineageos.org/c/515973))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: kvim3l: Sync with the new g12a_u200_v1 tree *(ID: [515972](https://review.lineageos.org/c/515972))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: kvim3: Sync with the new g12b_w200_v1 tree *(ID: [515971](https://review.lineageos.org/c/515971))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: kvim: Sync with the new gxl_p212_v1 tree *(ID: [515970](https://review.lineageos.org/c/515970))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** Revert "devkits: odroidc4/m5: Enable ir-remote wakeup" *(ID: [515606](https://review.lineageos.org/c/515606))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: odroidc4: Sync with the new g12a_u212_v1 tree *(ID: [515500](https://review.lineageos.org/c/515500))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa02pro: Sync with the new g12a_u212_v1 and g12b_w400_v1 trees *(ID: [515499](https://review.lineageos.org/c/515499))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa02: Sync with the new g12a_u212_v1 tree *(ID: [515498](https://review.lineageos.org/c/515498))*
-- **[LineageOS/android_hardware_amlogic_u-boot]** devkits: radxa0: Sync with the new g12a_u212_v1 tree *(ID: [515497](https://review.lineageos.org/c/515497))*
-- **[LineageOS/android_packages_apps_WallpaperPicker2]** WallpaperPicker2: Fix when embedded in Settings two-pane *(ID: [515563](https://review.lineageos.org/c/515563))*
-- **[LineageOS/android_packages_apps_TV]** LiveTV: Fix Android 14+ runtime compliance for receivers, FGS, and HTTPS *(ID: [516571](https://review.lineageos.org/c/516571))*
-- **[LineageOS/android_packages_apps_TV]** LiveTV: Fix DVB-SI EIT parsing and program info delivery *(ID: [515807](https://review.lineageos.org/c/515807))*
-- **[LineageOS/android_packages_apps_TV]** LiveTV: Fix DVB-T/T2 channel scanning, tuning, and storage *(ID: [515719](https://review.lineageos.org/c/515719))*
-- **[LineageOS/android_packages_apps_TV]** LiveTV: Fix DVB PSI/SI section parsing, audio descriptors, and text decoding *(ID: [515718](https://review.lineageos.org/c/515718))*
-- **[LineageOS/android_packages_apps_TV]** LiveTV: Fix tuner JNI DVBv5 frontend tuning and demux TS tap routing *(ID: [515716](https://review.lineageos.org/c/515716))*
-- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Offer to set up the remote buttons during setup *(ID: [515637](https://review.lineageos.org/c/515637))*
-- **[LineageOS/android_kernel_nvidia_tegra-build]** Add separate dist and abi targets for tegra_oot *(ID: [516535](https://review.lineageos.org/c/516535))*
-- **[LineageOS/android_kernel_nvidia_tegra-build]** Add in-tree modules needed by tegra234 *(ID: [516534](https://review.lineageos.org/c/516534))*
-- **[LineageOS/android_kernel_nvidia_kernel]** ANDROID: GKI: Update Lineage tegra_oot symbols *(ID: [516530](https://review.lineageos.org/c/516530))*
-- **[LineageOS/android_kernel_nvidia_kernel]** ANDROID: GKI: Rename tegra234 to tegra_oot *(ID: [516529](https://review.lineageos.org/c/516529))*
-- **[LineageOS/android_kernel_nvidia_kernel]** ANDROID: GKI: Update Lineage tegra symbols *(ID: [516528](https://review.lineageos.org/c/516528))*
-- **[LineageOS/android_kernel_nvidia_kernel]** ANDROID: GKI: Update Lineage tegra_oot symbols *(ID: [516016](https://review.lineageos.org/c/516016))*
-- **[LineageOS/android_kernel_nvidia_kernel]** ANDROID: GKI: Update Lineage tegra symbols *(ID: [516015](https://review.lineageos.org/c/516015))*
-- **[LineageOS/android_kernel_nvidia_kernel]** gpu: host1x: Retrieve syncpoint shim information *(ID: [516014](https://review.lineageos.org/c/516014))*
-- **[LineageOS/android_kernel_nvidia_kernel]** FROMLIST: drm/tegra: Wait for syncpoint syncobj_in fences in hardware *(ID: [516013](https://review.lineageos.org/c/516013))*
-- **[LineageOS/android_kernel_nvidia_kernel]** FROMLIST: gpu: host1x: Add host1x_fence_extract() *(ID: [516012](https://review.lineageos.org/c/516012))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** dma-buf-heaps: secure: Size fresh legacy v2 handles to the frame *(ID: [516727](https://review.lineageos.org/c/516727))*
+- **[LineageOS/android_system_bt]** Fix SDP server heap buffer overflow *(ID: [502444](https://review.lineageos.org/c/502444))*
+- **[LineageOS/android_system_bt]** Fuzz: Fix overflow in SDP_addAttribute *(ID: [502443](https://review.lineageos.org/c/502443))*
+- **[LineageOS/android_system_bt]** Fix an OOB bug in remove_sdp_record *(ID: [502442](https://review.lineageos.org/c/502442))*
+- **[LineageOS/android_kernel_google_molly]** molly_defconfig: Disable athome BT remote splitter *(ID: [516739](https://review.lineageos.org/c/516739))*
+- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Preserve extended DPCD link caps and reset DSC/FEC on modeset *(ID: [516703](https://review.lineageos.org/c/516703))*
+- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Fix 10-bpc DSC link packing, TU, DTO, and PPS parameters *(ID: [516702](https://review.lineageos.org/c/516702))*
+- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Enable widebus when DisplayPort DSC is active *(ID: [516701](https://review.lineageos.org/c/516701))*
+- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/sde: Fix DSC_ENC target bpp 6.4 fixed-point encoding *(ID: [516700](https://review.lineageos.org/c/516700))*
+- **[LineageOS/android_kernel_nvidia_kernel-nx]** input: joycon-serdev: ensure UART rumble stop packets are delivered *(ID: [516710](https://review.lineageos.org/c/516710))*
+- **[LineageOS/android_kernel_daylight_mt6789]** rt9471: Continue probe if IRQ registration fails *(ID: [516023](https://review.lineageos.org/c/516023))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** exynos: Add kernel-6.6-headers *(ID: [500403](https://review.lineageos.org/c/500403))*
+- **[LineageOS/android_kernel_build_bazel_mgk_rules]** bazel_mgk_rules: Enforce KMI trim for all platforms *(ID: [516688](https://review.lineageos.org/c/516688))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** [ALPS09654558] kernel: kleaf: remove ethernet-related ko *(ID: [516687](https://review.lineageos.org/c/516687))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** [ALPS09654558] arm64: configs: mediatek: disable ethernet function *(ID: [516686](https://review.lineageos.org/c/516686))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** ANDROID: Export led_set_brightness_nosleep symbol to ABI *(ID: [516685](https://review.lineageos.org/c/516685))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** ANDROID: Drop dupplicated ABI symbols list *(ID: [516684](https://review.lineageos.org/c/516684))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Add extra KMI rules from mgk 6.12 *(ID: [516507](https://review.lineageos.org/c/516507))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Move bazel_mgk_rules to vendor/mediatek *(ID: [516201](https://review.lineageos.org/c/516201))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Remove vendor/mediatek from mtk_uapi_tarball genrule *(ID: [516196](https://review.lineageos.org/c/516196))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Define MediaTek external module path with EXT_MODULES_REPO_PATH *(ID: [516195](https://review.lineageos.org/c/516195))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Stop referrencing unwanted MediaTek external modules *(ID: [516194](https://review.lineageos.org/c/516194))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Don't hardcode path to kernel_device_modules-6.6 *(ID: [516193](https://review.lineageos.org/c/516193))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Get rid of @mgk_info *(ID: [516192](https://review.lineageos.org/c/516192))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Hardcode the GKI kernel path to common *(ID: [516191](https://review.lineageos.org/c/516191))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** treewide: Drop legacy bash build scripts and BSP leftovers *(ID: [516190](https://review.lineageos.org/c/516190))*
+- **[LineageOS/android_kernel_motorola_sm8475-modules]** Reapply "msm: camera: common: Fix buffer validation check" *(ID: [516370](https://review.lineageos.org/c/516370))*
+- **[LineageOS/android_kernel_qcom_sm8450]** Merge remote-tracking branch 'common/android12-5.10-lts' into HEAD *(ID: [516677](https://review.lineageos.org/c/516677))*
+- **[LineageOS/android_kernel_qcom_sm8550]** Merge remote-tracking branch 'common/android13-5.15-lts' into HEAD *(ID: [516676](https://review.lineageos.org/c/516676))*
+- **[LineageOS/android_hardware_oplus]** esim: Add a shim to restore the switch state on first boot *(ID: [515658](https://review.lineageos.org/c/515658))*
 
 </details>
 
-## 📱 Línea Motorola Activa (30)
+## 📱 Línea Motorola Activa (57)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_device_motorola_lamu]** lamu: Switch to kernel platform *(ID: [516550](https://review.lineageos.org/c/516550))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Tree restructuring *(ID: [516697](https://review.lineageos.org/c/516697))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Revert "symlink vendor/fsg to system_root" *(ID: [516725](https://review.lineageos.org/c/516725))*
+- **[LineageOS/android_device_motorola_sm6475-common]** motorola: Add aidl fingerprint wrapper *(ID: [509499](https://review.lineageos.org/c/509499))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Add stylus driver deps in recovery *(ID: [509495](https://review.lineageos.org/c/509495))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Address charge only neverallows *(ID: [509493](https://review.lineageos.org/c/509493))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Drop QESDK *(ID: [516699](https://review.lineageos.org/c/516699))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Update qcom scripts from W1UQ36H.73-6 *(ID: [509456](https://review.lineageos.org/c/509456))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Drop unused capabilityconfigstore HAL *(ID: [516698](https://review.lineageos.org/c/516698))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Update audio configs for hal upgrade *(ID: [509471](https://review.lineageos.org/c/509471))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Load tipc module *(ID: [509497](https://review.lineageos.org/c/509497))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Don't explicitly set as an AB target *(ID: [516696](https://review.lineageos.org/c/516696))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Drop PRODUCT_PACKAGES_DEBUG entry *(ID: [516695](https://review.lineageos.org/c/516695))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** [ALPS09654558] kernel: kleaf: remove ethernet-related ko *(ID: [516687](https://review.lineageos.org/c/516687))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** [ALPS09654558] arm64: configs: mediatek: disable ethernet function *(ID: [516686](https://review.lineageos.org/c/516686))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** ANDROID: Export led_set_brightness_nosleep symbol to ABI *(ID: [516685](https://review.lineageos.org/c/516685))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** ANDROID: Drop dupplicated ABI symbols list *(ID: [516684](https://review.lineageos.org/c/516684))*
 - **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Add extra KMI rules from mgk 6.12 *(ID: [516507](https://review.lineageos.org/c/516507))*
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Fix bad #elif *(ID: [515180](https://review.lineageos.org/c/515180))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: cypfq: Build moto kernel modules *(ID: [515179](https://review.lineageos.org/c/515179))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Fix strict-prototypes error *(ID: [515178](https://review.lineageos.org/c/515178))*
-- **[LineageOS/android_kernel_motorola_sm6375]** treewide: Setup inline build for cypfq modules *(ID: [515177](https://review.lineageos.org/c/515177))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for cypfq *(ID: [515363](https://review.lineageos.org/c/515363))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update partition size *(ID: [515165](https://review.lineageos.org/c/515165))*
-- **[LineageOS/android_device_motorola_cypfq]** fogo: Rebrand to cypfq *(ID: [515164](https://review.lineageos.org/c/515164))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Add more sampling rates to voip_{rx,tx} *(ID: [515175](https://review.lineageos.org/c/515175))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Enable assistant key customization *(ID: [515174](https://review.lineageos.org/c/515174))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update audio configs from stock *(ID: [515173](https://review.lineageos.org/c/515173))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update permissions *(ID: [515172](https://review.lineageos.org/c/515172))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update ODM sku manifests *(ID: [515171](https://review.lineageos.org/c/515171))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update overlays *(ID: [515170](https://review.lineageos.org/c/515170))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Build AIDL ST NFC HAL *(ID: [515169](https://review.lineageos.org/c/515169))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update init scripts *(ID: [515168](https://review.lineageos.org/c/515168))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Clear LIBNATIVEWINDOW symbol versions for libBSTSWAD *(ID: [515167](https://review.lineageos.org/c/515167))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update to S2RYAS32.58-13-12-5-1-7 *(ID: [515166](https://review.lineageos.org/c/515166))*
-- **[LineageOS/android_hardware_motorola]** libqsap_sdk: Convert to C++ and use android-base logging *(ID: [516325](https://review.lineageos.org/c/516325))*
-- **[LineageOS/android_device_motorola_sm6225-common]** sm6225-common: Additional setting for XTRA *(ID: [515883](https://review.lineageos.org/c/515883))*
-- **[LineageOS/android_kernel_motorola_sm7435-modules]** motorola: moto_swap: Replace page->mem_cgroup with page_memcg *(ID: [516375](https://review.lineageos.org/c/516375))*
-- **[LineageOS/android_kernel_motorola_sm7435-modules]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516374](https://review.lineageos.org/c/516374))*
-- **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516373](https://review.lineageos.org/c/516373))*
-- **[LineageOS/android_kernel_motorola_sm8475-modules]** motorola: moto_swap: Replace page->mem_cgroup with page_memcg *(ID: [516372](https://review.lineageos.org/c/516372))*
-- **[LineageOS/android_kernel_motorola_sm8475-modules]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516371](https://review.lineageos.org/c/516371))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Move bazel_mgk_rules to vendor/mediatek *(ID: [516201](https://review.lineageos.org/c/516201))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** BUILD.bazel: Remove vendor/mediatek from mtk_uapi_tarball genrule *(ID: [516196](https://review.lineageos.org/c/516196))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Define MediaTek external module path with EXT_MODULES_REPO_PATH *(ID: [516195](https://review.lineageos.org/c/516195))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Stop referrencing unwanted MediaTek external modules *(ID: [516194](https://review.lineageos.org/c/516194))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Don't hardcode path to kernel_device_modules-6.6 *(ID: [516193](https://review.lineageos.org/c/516193))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Get rid of @mgk_info *(ID: [516192](https://review.lineageos.org/c/516192))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Hardcode the GKI kernel path to common *(ID: [516191](https://review.lineageos.org/c/516191))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** treewide: Drop legacy bash build scripts and BSP leftovers *(ID: [516190](https://review.lineageos.org/c/516190))*
 - **[LineageOS/android_kernel_motorola_sm8475-modules]** Reapply "msm: camera: common: Fix buffer validation check" *(ID: [516370](https://review.lineageos.org/c/516370))*
-- **[LineageOS/android_kernel_motorola_sm8475]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516369](https://review.lineageos.org/c/516369))*
-- **[LineageOS/android_hardware_motorola]** sensors: moto_als: Include log/log.h *(ID: [516299](https://review.lineageos.org/c/516299))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label panelBLExponent display node *(ID: [516629](https://review.lineageos.org/c/516629))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Make hal_sensors_default a graphics composer client *(ID: [516630](https://review.lineageos.org/c/516630))*
+- **[LineageOS/android_kernel_motorola_sm8750-devicetrees]** display: Remove cmd mode from nt37706 60Hz timings *(ID: [516645](https://review.lineageos.org/c/516645))*
+- **[LineageOS/android_kernel_motorola_sm8750-modules]** motorola: power: mmi_glink_charger: Implement show for force_charging_disable *(ID: [516627](https://review.lineageos.org/c/516627))*
 
 </details>
 
