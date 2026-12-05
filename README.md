@@ -7,45 +7,45 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (271)
+## 🚨 Parches Críticos Detectados (375)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Complete rejected erroneous data reporting commands *(ID: [516838](https://review.lineageos.org/c/516838))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Complete rejected sniff subrating commands *(ID: [516839](https://review.lineageos.org/c/516839))*
-- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
-- **[LineageOS/android_hardware_qcom-caf_common]** broadcastradio: Add AIDL HAL on top of FM HCI *(ID: [517058](https://review.lineageos.org/c/517058))*
-- **[LineageOS/android_hardware_oplus]** accessories: Allow toggling the pen *(ID: [515960](https://review.lineageos.org/c/515960))*
-- **[LineageOS/android_hardware_oplus]** interfaces: Introduce vendor.oplus.hardware.cryptoeng V1 *(ID: [516235](https://review.lineageos.org/c/516235))*
-- **[LineageOS/android_hardware_oplus]** oplus: Add accessories HAL for the wireless pen *(ID: [515387](https://review.lineageos.org/c/515387))*
-- **[LineageOS/android_hardware_oplus]** Pen: Move attach handling and pairing to Lineage accessories *(ID: [515389](https://review.lineageos.org/c/515389))*
-- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
-- **[LineageOS/android_kernel_nvidia_kernel]** iio: Restore Pixel C Cros-EC ambient light sensor *(ID: [516823](https://review.lineageos.org/c/516823))*
-- **[LineageOS/android_device_samsung_exynos9820-common]** exynos9820-common: Fix cell broadcast PDU format of libsec-ril *(ID: [513137](https://review.lineageos.org/c/513137))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** amvdec_ports: Don't call missing task chain callbacks *(ID: [517052](https://review.lineageos.org/c/517052))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** h264_multi: Wait for the interrupt thread before a v4l reset *(ID: [517051](https://review.lineageos.org/c/517051))*
-- **[LineageOS/android_hardware_samsung]** aidl: usb: gadget: Link ss_mon function last *(ID: [516883](https://review.lineageos.org/c/516883))*
-- **[LineageOS/android_kernel_samsung_sm8250]** ARM64: dts: samsung: Reorganize DTS into device-centric layout *(ID: [516382](https://review.lineageos.org/c/516382))*
-- **[LineageOS/android_hardware_qcom_audio]** hal: Build the legacy HAL with -fcommon *(ID: [517032](https://review.lineageos.org/c/517032))*
-- **[LineageOS/android_hardware_qcom_audio]** audio_extn/battery_listener: Include <mutex> *(ID: [517031](https://review.lineageos.org/c/517031))*
-- **[LineageOS/android_kernel_qcom_sm8250]** bpf: Allow bpf_get_netns_cookie in BPF_PROG_TYPE_SOCK_OPS *(ID: [517027](https://review.lineageos.org/c/517027))*
-- **[LineageOS/android_kernel_qcom_sm8250]** bpf: Allow bpf_get_netns_cookie in BPF_PROG_TYPE_CGROUP_SOCKOPT *(ID: [517026](https://review.lineageos.org/c/517026))*
-- **[LineageOS/android_kernel_nvidia_kernel-nx]** input: joycon-serdev: ensure UART rumble stop packets are delivered *(ID: [516710](https://review.lineageos.org/c/516710))*
-- **[LineageOS/android_kernel_sony_sdm660]** i2c: i2c-msm-v2: Reject transfer buffers that are not DMA capable *(ID: [516979](https://review.lineageos.org/c/516979))*
-- **[LineageOS/android_kernel_sony_sdm660]** regulator: qcom: Improve SOMC LCD OCP handling *(ID: [516978](https://review.lineageos.org/c/516978))*
-- **[LineageOS/android_kernel_sony_sdm660]** drivers: power: Improve restart reason and SOMC charger handling *(ID: [516977](https://review.lineageos.org/c/516977))*
-- **[LineageOS/android_kernel_sony_sdm660]** video: backlight: qcom-spmi-wled: Improve configuration and fault handling *(ID: [516976](https://review.lineageos.org/c/516976))*
-- **[LineageOS/android_kernel_sony_sdm660]** nile: Switch to my QTI PM660 Haptics impl *(ID: [516975](https://review.lineageos.org/c/516975))*
-- **[LineageOS/android_kernel_sony_sdm660]** input: qti-pm660-haptics: Add PM660 haptics driver *(ID: [516974](https://review.lineageos.org/c/516974))*
-- **[LineageOS/android_kernel_sony_sdm660]** leds: qpnp-haptics: Add PM660 register diagnostics *(ID: [516973](https://review.lineageos.org/c/516973))*
-- **[LineageOS/android_kernel_sony_sdm660]** serial: msm_serial_hs: Fix wakeup IRQ state during startup *(ID: [516972](https://review.lineageos.org/c/516972))*
-- **[LineageOS/android_kernel_sony_sdm660]** power: supply: qcom: qns: Rework system interface *(ID: [516971](https://review.lineageos.org/c/516971))*
-- **[LineageOS/android_kernel_sony_sdm660]** input: touchscreen: synaptics_dsx: Rework touchscreen stack *(ID: [516970](https://review.lineageos.org/c/516970))*
+- **[LineageOS/android_device_oneplus_volkswagen]** volkswagen: overlay: Fix keyguard text too close to FOD *(ID: [517463](https://review.lineageos.org/c/517463))*
+- **[LineageOS/android_kernel_daylight_mt6789]** rt9471: Continue probe if IRQ registration fails *(ID: [516023](https://review.lineageos.org/c/516023))*
+- **[LineageOS/android_kernel_oneplus_sm8150]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [517455](https://review.lineageos.org/c/517455))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: hardening: Remove Clang's enable flag for -ftrivial-auto-var-init=zero *(ID: [517453](https://review.lineageos.org/c/517453))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: hardening: Avoid harmless Clang option under CONFIG_INIT_STACK_ALL_ZERO *(ID: [517452](https://review.lineageos.org/c/517452))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: hardening: Clarify Kconfig text for auto-var-init *(ID: [517451](https://review.lineageos.org/c/517451))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: security: allow using Clang's zero initialization for stack variables *(ID: [517450](https://review.lineageos.org/c/517450))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kbuild: add CONFIG_LD_IS_LLD *(ID: [517449](https://review.lineageos.org/c/517449))*
+- **[LineageOS/android_kernel_qcom_sm8150]** BACKPORT: kbuild: check the minimum assembler version in Kconfig *(ID: [517448](https://review.lineageos.org/c/517448))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: kbuild: Add support for 'as-instr' to be used in Kconfig files *(ID: [517447](https://review.lineageos.org/c/517447))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: kconfig: introduce m32-flag and m64-flag *(ID: [517446](https://review.lineageos.org/c/517446))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: kbuild: Fail if gold linker is detected *(ID: [517445](https://review.lineageos.org/c/517445))*
+- **[LineageOS/android_kernel_qcom_sm8150]** UPSTREAM: kbuild: terminate Kconfig when $(CC) or $(LD) is missing *(ID: [517444](https://review.lineageos.org/c/517444))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: fix infinite loop when expanding a macro at the end of file *(ID: [517443](https://review.lineageos.org/c/517443))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: fix possible buffer overflow *(ID: [517442](https://review.lineageos.org/c/517442))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: let 'shell' return enough output for deep path names *(ID: [517441](https://review.lineageos.org/c/517441))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: fix return value of do_error_if() *(ID: [517440](https://review.lineageos.org/c/517440))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kbuild: use -S instead of -E for precise cc-option test in Kconfig *(ID: [517439](https://review.lineageos.org/c/517439))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kbuild: Check for unknown options with cc-option usage in Kconfig and clang *(ID: [517438](https://review.lineageos.org/c/517438))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: Clear "written" flag to avoid data loss *(ID: [517437](https://review.lineageos.org/c/517437))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: fix missing choice values in auto.conf *(ID: [517436](https://review.lineageos.org/c/517436))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: do not require pkg-config on make {menu,n}config *(ID: [517435](https://review.lineageos.org/c/517435))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: remove a spurious self-assignment *(ID: [517434](https://review.lineageos.org/c/517434))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: suppress "configuration written to .config" for syncconfig *(ID: [517433](https://review.lineageos.org/c/517433))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: fix "Can't open ..." in parallel build *(ID: [517432](https://review.lineageos.org/c/517432))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: improve the recursive dependency report *(ID: [517431](https://review.lineageos.org/c/517431))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: report recursive dependency involving 'imply' *(ID: [517430](https://review.lineageos.org/c/517430))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: error out when seeing recursive dependency *(ID: [517429](https://review.lineageos.org/c/517429))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: add build-only configurator targets *(ID: [517428](https://review.lineageos.org/c/517428))*
+- **[LineageOS/android_kernel_qcom_sm8150]** kconfig: remove P_ENV property type *(ID: [517427](https://review.lineageos.org/c/517427))*
 
 </details>
 
-## 📱 Línea Motorola Activa (76)
+## 📱 Línea Motorola Activa (35)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
