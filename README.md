@@ -1,58 +1,63 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-08-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-09-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (352)
+## 🚨 Parches Críticos Detectados (378)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Preserve extended DPCD link caps and reset DSC/FEC on modeset *(ID: [516703](https://review.lineageos.org/c/516703))*
-- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Fix 10-bpc DSC link packing, TU, DTO, and PPS parameters *(ID: [516702](https://review.lineageos.org/c/516702))*
-- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/dp: Enable widebus when DisplayPort DSC is active *(ID: [516701](https://review.lineageos.org/c/516701))*
-- **[LineageOS/android_kernel_osom_sm8475]** Merge remote-tracking branch 'sm8450/lineage-20' into HEAD *(ID: [518677](https://review.lineageos.org/c/518677))*
-- **[LineageOS/android_kernel_qcom_sm8150]** drm/msm/sde: Fix DSC_ENC target bpp 6.4 fixed-point encoding *(ID: [516700](https://review.lineageos.org/c/516700))*
-- **[LineageOS/android_kernel_qcom_sm8450]** Merge tag 'ASB-2026-12-07_12-5.10' of https://android.googlesource.com/kernel/common into android12-5.10-waipio *(ID: [518676](https://review.lineageos.org/c/518676))*
-- **[LineageOS/android_hardware_lineage_interfaces]** interfaces: Introduce accessories interface *(ID: [514721](https://review.lineageos.org/c/514721))*
+- **[LineageOS/android_hardware_qcom-caf_common]** qcom: Enable loop on compress read for LEGACY_UM_PLATFORMS *(ID: [518448](https://review.lineageos.org/c/518448))*
 - **[LineageOS/android_hardware_lineage_interfaces]** accessories: support: Add uevent listener *(ID: [515851](https://review.lineageos.org/c/515851))*
 - **[LineageOS/android_hardware_lineage_interfaces]** accessories: Add mock implementation *(ID: [514723](https://review.lineageos.org/c/514723))*
 - **[LineageOS/android_hardware_lineage_interfaces]** accessories: Add a support library *(ID: [514722](https://review.lineageos.org/c/514722))*
-- **[LineageOS/android_hardware_oplus]** accessories: Allow toggling the pen *(ID: [515960](https://review.lineageos.org/c/515960))*
-- **[LineageOS/android_hardware_oplus]** oplus: Add accessories HAL for the wireless pen *(ID: [515387](https://review.lineageos.org/c/515387))*
-- **[LineageOS/android_hardware_oplus]** Pen: Move attach handling and pairing to Lineage accessories *(ID: [515389](https://review.lineageos.org/c/515389))*
-- **[LineageOS/android_hardware_samsung]** SamsungDoze: Allow disabling gestures via overlay *(ID: [517622](https://review.lineageos.org/c/517622))*
-- **[LineageOS/android_hardware_motorola]** motorola: Add moto AIDL ifaa to FCM *(ID: [518661](https://review.lineageos.org/c/518661))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Allow hiding LE extended advertising *(ID: [518645](https://review.lineageos.org/c/518645))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Complete rejected sniff subrating commands *(ID: [516839](https://review.lineageos.org/c/516839))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Complete rejected erroneous data reporting commands *(ID: [516838](https://review.lineageos.org/c/516838))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** awinic: Import Awinic haptic_hv v1.10.0 driver from Motorola *(ID: [518634](https://review.lineageos.org/c/518634))*
-- **[LineageOS/android_device_oneplus_volkswagen]** volkswagen: vibrator: effect: Fix -Wreorder-init-list *(ID: [518628](https://review.lineageos.org/c/518628))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** awinic: Allow setting the RAM loop waveform from DT *(ID: [518639](https://review.lineageos.org/c/518639))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** awinic: Play QTI vibrator effect streams through RTP *(ID: [518637](https://review.lineageos.org/c/518637))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** awinic: Only build the AW8693XS driver *(ID: [518636](https://review.lineageos.org/c/518636))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** awinic: Reset back to Awinic vanilla source *(ID: [518635](https://review.lineageos.org/c/518635))*
-- **[LineageOS/android_kernel_oneplus_sm8750-modules]** oplus: hbp: Add HBP5 report interface *(ID: [516764](https://review.lineageos.org/c/516764))*
-- **[LineageOS/android_hardware_oplus]** vibrator: qti: Synthesize ramp primitives *(ID: [518660](https://review.lineageos.org/c/518660))*
-- **[LineageOS/android_hardware_oplus]** vibrator: qti: Implement primitive compositions *(ID: [518474](https://review.lineageos.org/c/518474))*
-- **[LineageOS/android_hardware_oplus]** vibrator: qti: Update to support vibrator AIDL HAL v2 interfaces *(ID: [518473](https://review.lineageos.org/c/518473))*
-- **[LineageOS/android_kernel_oneplus_sm8750-devicetrees]** oplus: volkswagen: Switch haptics to clean Awinic haptic_hv driver *(ID: [518640](https://review.lineageos.org/c/518640))*
-- **[LineageOS/android_kernel_oneplus_sm8750-devicetrees]** oplus: volkswagen: Loop the stock sine cycle waveform for haptics *(ID: [518641](https://review.lineageos.org/c/518641))*
+- **[LineageOS/android_hardware_lineage_interfaces]** interfaces: Introduce accessories interface *(ID: [514721](https://review.lineageos.org/c/514721))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Backport fake encoder source handling *(ID: [518695](https://review.lineageos.org/c/518695))*
+- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: asoc: codec: update SOC_SINGLE_SX_TLV to SOC_SINGLE_S8_TLV *(ID: [518700](https://review.lineageos.org/c/518700))*
+- **[LineageOS/android_kernel_motorola_sm7435-modules]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516374](https://review.lineageos.org/c/516374))*
+- **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516373](https://review.lineageos.org/c/516373))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for corfur *(ID: [515939](https://review.lineageos.org/c/515939))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for miami *(ID: [515373](https://review.lineageos.org/c/515373))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for cypfq *(ID: [515363](https://review.lineageos.org/c/515363))*
+- **[LineageOS/android_kernel_fairphone_sm7635]** Merge remote-tracking branch 'sm8650/lineage-22.2' into lineage-24.0 *(ID: [518699](https://review.lineageos.org/c/518699))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for rhodep *(ID: [515364](https://review.lineageos.org/c/515364))*
+- **[LineageOS/android_hardware_realtek]** rtk: wlan: Drop stale copy of driver_nl80211.h *(ID: [518607](https://review.lineageos.org/c/518607))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Implement IOCTL for getting real-time priority *(ID: [518694](https://review.lineageos.org/c/518694))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** mfc: Add support for c2 *(ID: [512998](https://review.lineageos.org/c/512998))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** mali: Disable duplicate __poll_t type definition *(ID: [512662](https://review.lineageos.org/c/512662))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** arm64: exynos9820*_defconfig: Enable CONFIG_SECURITYFS *(ID: [512634](https://review.lineageos.org/c/512634))*
+- **[LineageOS/android_kernel_amlogic_gpu-modules]** utgard: meson_bu: Set the default clock rate on init *(ID: [518693](https://review.lineageos.org/c/518693))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** cec: Set up the CEC A clock on GXL and GXM *(ID: [518692](https://review.lineageos.org/c/518692))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** thermal: Don't take the cdev lock in get_requested_power *(ID: [518691](https://review.lineageos.org/c/518691))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** Merge remote-tracking branch 'phoenix/android-4.14-phoenix' into lineage-24.0 *(ID: [512406](https://review.lineageos.org/c/512406))*
+- **[LineageOS/android_device_ayn_cq8725s-common]** cq8725s-common: Fix super partition size *(ID: [517636](https://review.lineageos.org/c/517636))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: Add Ayn Odin 3 Portal *(ID: [517671](https://review.lineageos.org/c/517671))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: odin3: Set default stick min/max *(ID: [518443](https://review.lineageos.org/c/518443))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: odin3: Move `moorechip,layout-nintendo` to device dtsi *(ID: [518541](https://review.lineageos.org/c/518541))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: odin3: Use default MBHC configuration *(ID: [518445](https://review.lineageos.org/c/518445))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** devicetrees: odin3: Set moorechip,device-id *(ID: [517668](https://review.lineageos.org/c/517668))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Add the CEC, VECM and VDIN nodes *(ID: [517156](https://review.lineageos.org/c/517156))*
 
 </details>
 
-## 📱 Línea Motorola Activa (3)
+## 📱 Línea Motorola Activa (8)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_kernel_motorola_sm7435-modules]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516374](https://review.lineageos.org/c/516374))*
+- **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516373](https://review.lineageos.org/c/516373))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for corfur *(ID: [515939](https://review.lineageos.org/c/515939))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for miami *(ID: [515373](https://review.lineageos.org/c/515373))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for cypfq *(ID: [515363](https://review.lineageos.org/c/515363))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label missing sepolicies for rhodep *(ID: [515364](https://review.lineageos.org/c/515364))*
 - **[LineageOS/android_hardware_motorola]** motorola: Add moto AIDL ifaa to FCM *(ID: [518661](https://review.lineageos.org/c/518661))*
 - **[LineageOS/android_device_motorola_cebu]** cebu: audio: Route handset-mic to the bottom mic *(ID: [518620](https://review.lineageos.org/c/518620))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Use MotoExtTelephony for MBN override *(ID: [515184](https://review.lineageos.org/c/515184))*
 
 </details>
 
