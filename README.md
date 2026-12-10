@@ -1,47 +1,47 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-09-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-10-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (380)
+## 🚨 Parches Críticos Detectados (339)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: asoc: codec: update SOC_SINGLE_SX_TLV to SOC_SINGLE_S8_TLV *(ID: [518700](https://review.lineageos.org/c/518700))*
-- **[LineageOS/android_kernel_amlogic_kernel-5.15]** Merge tag 'ASB-2026-12-07_14-5.15' of https://android.googlesource.com/kernel/common into HEAD *(ID: [518797](https://review.lineageos.org/c/518797))*
-- **[LineageOS/android_kernel_xiaomi_sm8250]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [518791](https://review.lineageos.org/c/518791))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Implement fp_state *(ID: [518861](https://review.lineageos.org/c/518861))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Notify sysfs when finger is in FOD area *(ID: [518860](https://review.lineageos.org/c/518860))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Use aod_status for the suspend FOD gesture *(ID: [518859](https://review.lineageos.org/c/518859))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Update aod_status *(ID: [518858](https://review.lineageos.org/c/518858))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Do not handle impossible fod_status values *(ID: [518857](https://review.lineageos.org/c/518857))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: Extend common touchpanel interface by fp_state *(ID: [518856](https://review.lineageos.org/c/518856))*
+- **[LineageOS/android_kernel_samsung_exynos850]** arm64: configs: Add m12_defconfig *(ID: [518903](https://review.lineageos.org/c/518903))*
+- **[LineageOS/android_kernel_samsung_exynos850]** arm64: dts: samsung: Import Galaxy M12 DTBO overlays and CP SIPC dtsi *(ID: [518902](https://review.lineageos.org/c/518902))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: shub: Port m12 SHUB sensorhub driver, firmware, and nanohub wiring *(ID: [518901](https://review.lineageos.org/c/518901))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: misc: tzdev: Add CONFIG_TZDEV_CRED_PATH_HASH for m12 *(ID: [518900](https://review.lineageos.org/c/518900))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: vibrator: dc: Port DC vibrator driver for m12 *(ID: [518899](https://review.lineageos.org/c/518899))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import m12 fingerprint, grip sensor, smartPA, and camera support *(ID: [518898](https://review.lineageos.org/c/518898))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: input: nt36525: Support optional lcdid3-gpio and 3000ms fw update delay *(ID: [518897](https://review.lineageos.org/c/518897))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import m12 display panels, ili9881x touchscreen, and touch firmware *(ID: [518896](https://review.lineageos.org/c/518896))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import SM5714 MFD, charger, fuelgauge, MUIC, PDIC, and FLED drivers *(ID: [518895](https://review.lineageos.org/c/518895))*
 - **[LineageOS/android_device_essential_gem]** gem: overlay: Fixed status bar glitch for apps that access internal resource dimen *(ID: [518730](https://review.lineageos.org/c/518730))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Give vout the vsync interrupt *(ID: [518788](https://review.lineageos.org/c/518788))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Fix the dummy_venc ENCI gate clock name *(ID: [518787](https://review.lineageos.org/c/518787))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ppmgr: Don't fail the probe without reserved memory *(ID: [518786](https://review.lineageos.org/c/518786))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Add the hardware RNG *(ID: [518785](https://review.lineageos.org/c/518785))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** osd: Close the sync request fds for HWCs that hand them over *(ID: [518784](https://review.lineageos.org/c/518784))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** thermal: cpucore: Hotplug CPUs from a worker *(ID: [518715](https://review.lineageos.org/c/518715))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** cec: Set up the CEC A clock on GXL and GXM *(ID: [518692](https://review.lineageos.org/c/518692))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** thermal: Don't take the cdev lock in get_requested_power *(ID: [518691](https://review.lineageos.org/c/518691))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** uvm: Treat Mali Utgard GPUs as GPU importers *(ID: [518690](https://review.lineageos.org/c/518690))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Enable CEC *(ID: [518689](https://review.lineageos.org/c/518689))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** aml_tee: optee: Don't wait for the bus scan on supplicant release *(ID: [518688](https://review.lineageos.org/c/518688))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Add the OP-TEE node *(ID: [518686](https://review.lineageos.org/c/518686))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Clock the BT UART from clk81 *(ID: [518685](https://review.lineageos.org/c/518685))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** osd: Initialize the scan mode from the encoder *(ID: [518624](https://review.lineageos.org/c/518624))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Add the CEC, VECM and VDIN nodes *(ID: [517156](https://review.lineageos.org/c/517156))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Throttle the CPU and GPU when the SoC runs hot *(ID: [517155](https://review.lineageos.org/c/517155))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: configs: Add a beast fragment *(ID: [517154](https://review.lineageos.org/c/517154))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Report ENTER on a long press of the button *(ID: [517153](https://review.lineageos.org/c/517153))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** input: gpio_keypad: Add an optional long press code *(ID: [517152](https://review.lineageos.org/c/517152))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Apply stock board changes *(ID: [517151](https://review.lineageos.org/c/517151))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: beast: Rebrand to track device-specific changes *(ID: [517150](https://review.lineageos.org/c/517150))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** media: hdmitx: Restore the legacy output mode after plugin *(ID: [517149](https://review.lineageos.org/c/517149))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: gxl: Add the AIU and the KVIM HDMI sound card *(ID: [517148](https://review.lineageos.org/c/517148))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ASoC: amlogic: Add the GX AIU audio output *(ID: [517147](https://review.lineageos.org/c/517147))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** media: hdmitx: Honour the colour attribute on the legacy mode set *(ID: [517146](https://review.lineageos.org/c/517146))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** media: uvm: Accept the 24-byte decoder_para ioctls *(ID: [517145](https://review.lineageos.org/c/517145))*
+- **[LineageOS/android_kernel_xiaomi_sm8450-modules]** Merge branch 'lineage-20' of https://github.com/LineageOS/android_kernel_qcom_sm8450-modules into HEAD *(ID: [518892](https://review.lineageos.org/c/518892))*
+- **[LineageOS/android_kernel_xiaomi_sm8450]** Merge branch 'lineage-20' of https://github.com/LineageOS/android_kernel_qcom_sm8450 into HEAD *(ID: [518891](https://review.lineageos.org/c/518891))*
+- **[LineageOS/android_hardware_oplus]** oplus: Add accessories HAL for the wireless pen *(ID: [515387](https://review.lineageos.org/c/515387))*
+- **[LineageOS/android_hardware_oplus]** Pen: Move attach handling and pairing to Lineage accessories *(ID: [515389](https://review.lineageos.org/c/515389))*
+- **[LineageOS/android_hardware_oplus]** accessories: Allow toggling the pen *(ID: [515960](https://review.lineageos.org/c/515960))*
+- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Move common code to device/lineage/atv *(ID: [518813](https://review.lineageos.org/c/518813))*
+- **[LineageOS/android_hardware_qcom_display]** hwc: Update client target geometry on resolution changes *(ID: [518875](https://review.lineageos.org/c/518875))*
+- **[LineageOS/android_kernel_qcom_sm8350]** usb: typec: ucsi: Fall back to the power role when the partner type is missing *(ID: [515529](https://review.lineageos.org/c/515529))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** mali: Disable duplicate __poll_t type definition *(ID: [512662](https://review.lineageos.org/c/512662))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** arm64: exynos9820*_defconfig: Enable CONFIG_SECURITYFS *(ID: [512634](https://review.lineageos.org/c/512634))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** mfc: Add support for c2 *(ID: [512998](https://review.lineageos.org/c/512998))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Implement IOCTL for getting real-time priority *(ID: [518694](https://review.lineageos.org/c/518694))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Backport fake encoder source handling *(ID: [518695](https://review.lineageos.org/c/518695))*
+- **[LineageOS/android_kernel_samsung_exynos9820]** Merge remote-tracking branch 'phoenix/android-4.14-phoenix' into lineage-24.0 *(ID: [512406](https://review.lineageos.org/c/512406))*
 
 </details>
 
