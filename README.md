@@ -1,47 +1,47 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-11-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-12-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (286)
+## 🚨 Parches Críticos Detectados (233)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_nvidia_platform_t210_smaug]** smaug: Load the rear camera ISP tuning *(ID: [519106](https://review.lineageos.org/c/519106))*
-- **[LineageOS/android_kernel_nvidia_nvidia]** media: i2c: Add IMX208 sensor driver *(ID: [519101](https://review.lineageos.org/c/519101))*
-- **[LineageOS/android_kernel_nvidia_nvidia]** media: i2c: imx219: Add 4-lane sensor modes *(ID: [519100](https://review.lineageos.org/c/519100))*
-- **[LineageOS/android_hardware_nvidia_platform_t210_smaug]** smaug: Supply the VI I2C controller *(ID: [519103](https://review.lineageos.org/c/519103))*
-- **[LineageOS/android_kernel_nvidia_kernel]** arm64: configs: smaug: Enable the camera sensor drivers *(ID: [519102](https://review.lineageos.org/c/519102))*
-- **[LineageOS/android_hardware_nvidia_platform_t210_smaug]** smaug: Add IMX219 rear camera *(ID: [519104](https://review.lineageos.org/c/519104))*
-- **[LineageOS/android_hardware_nvidia_platform_t210_smaug]** smaug: Add IMX208 front camera *(ID: [519105](https://review.lineageos.org/c/519105))*
-- **[LineageOS/android_frameworks_av]** cameraserver: Don't unlock JPEG buffers twice in the HIDL blob fixup *(ID: [519099](https://review.lineageos.org/c/519099))*
-- **[LineageOS/android_device_essential_gem]** gem: overlay: Fixed status bar glitch for apps that access internal resource dimen *(ID: [518730](https://review.lineageos.org/c/518730))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: nicepool: Rename the PWM LED to white:status *(ID: [518996](https://review.lineageos.org/c/518996))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Disable the broadcast timer *(ID: [518995](https://review.lineageos.org/c/518995))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: nicepool: Disable SC2+ AMLOGIC_DVB_DMX *(ID: [515791](https://review.lineageos.org/c/515791))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: nicepool: Enable DVB-T demux, frontend, and AO TS0 pinctrl *(ID: [515790](https://review.lineageos.org/c/515790))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Add dynamic power coefficient for the CPU energy model *(ID: [518987](https://review.lineageos.org/c/518987))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Remove the cpucore cooling device *(ID: [518983](https://review.lineageos.org/c/518983))*
-- **[LineageOS/android_device_samsung_sm7325-common]** sm7325-common: audio: Fix stack overflow during calls *(ID: [518993](https://review.lineageos.org/c/518993))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** defs: Let devices declare extra modules *(ID: [518974](https://review.lineageos.org/c/518974))*
-- **[LineageOS/android_kernel_xiaomi_sm8635-modules]** Merge remote-tracking branch 'qcom8650/lineage-22.2' into lineage-24.0 *(ID: [518976](https://review.lineageos.org/c/518976))*
-- **[LineageOS/android_kernel_xiaomi_sm8635]** Merge remote-tracking branch 'qcom8650/lineage-22.2' into lineage-24.0 *(ID: [518975](https://review.lineageos.org/c/518975))*
-- **[LineageOS/android_kernel_xiaomi_sm8635]** Revert "PM: sleep: Use complete() in device_pm_sleep_init()" *(ID: [516763](https://review.lineageos.org/c/516763))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** amvdec_ports: Don't call missing task chain callbacks *(ID: [517052](https://review.lineageos.org/c/517052))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** h264_multi: Wait for the interrupt thread before a v4l reset *(ID: [517051](https://review.lineageos.org/c/517051))*
-- **[LineageOS/android_kernel_amlogic_media-modules]** stream_input: box-frontend: Port CXD2856 and AVL6762 DVB-T frontends *(ID: [515713](https://review.lineageos.org/c/515713))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Enable CXD2856 and AVL6762 DVB-T frontends *(ID: [515793](https://review.lineageos.org/c/515793))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Make use of sys.usb.controller for notifying musb-hdcr kernel init *(ID: [507733](https://review.lineageos.org/c/507733))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Drop mtk_rndis.gs4 references *(ID: [506326](https://review.lineageos.org/c/506326))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Sync setup with Pixels *(ID: [506327](https://review.lineageos.org/c/506327))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Fix MaxPower value for USB 3.0 devices *(ID: [506328](https://review.lineageos.org/c/506328))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Setup USB AOA perms and prop *(ID: [507732](https://review.lineageos.org/c/507732))*
-- **[LineageOS/android_hardware_mediatek]** aidl: gadget: Require AOA daemon *(ID: [507731](https://review.lineageos.org/c/507731))*
+- **[LineageOS/hudson]** hudson: Fix slash usage *(ID: [519317](https://review.lineageos.org/c/519317))*
+- **[LineageOS/android_hardware_google_pixel]** thermal: deduplicate unchanged CDEV_STATE_UPDATE genl logs *(ID: [515936](https://review.lineageos.org/c/515936))*
+- **[LineageOS/android_hardware_mediatek]** thermal: retry failed watched sensors without an infinite Looper wait *(ID: [515251](https://review.lineageos.org/c/515251))*
+- **[LineageOS/android_system_sepolicy]** Revert "sepolicy: Fixing compilation error with isolated_compute type." *(ID: [517771](https://review.lineageos.org/c/517771))*
+- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: drop spurious 0x200a completes *(ID: [519198](https://review.lineageos.org/c/519198))*
+- **[LineageOS/android_hardware_qcom_display]** sdm: hwc2: Follow the resolution of the active config in the framebuffer *(ID: [519157](https://review.lineageos.org/c/519157))*
+- **[LineageOS/android_kernel_qcom_sdm845]** qcacld-3.0: Add the RSNXE to the SAP beacon and probe response *(ID: [519144](https://review.lineageos.org/c/519144))*
+- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Add support for legacy RichTap blobs *(ID: [517480](https://review.lineageos.org/c/517480))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Add Oplus optical fingerprint and TA engines *(ID: [517482](https://review.lineageos.org/c/517482))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Import and rename the AOSP AIDL v3 example *(ID: [517481](https://review.lineageos.org/c/517481))*
+- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Tune strength values *(ID: [517478](https://review.lineageos.org/c/517478))*
+- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Flush pending HE effects on off *(ID: [517479](https://review.lineageos.org/c/517479))*
+- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Add RichTap extension support *(ID: [505569](https://review.lineageos.org/c/505569))*
+- **[LineageOS/android_frameworks_base]** NotificationAttentionHelper: Fix in-call notification audio routing *(ID: [517485](https://review.lineageos.org/c/517485))*
+- **[LineageOS/android_vendor_qcom_opensource_arpal-lx]** fixup! pal: KW Fix to initialize pcmDevIdsRx *(ID: [519196](https://review.lineageos.org/c/519196))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** display-5.10: Lend LMs of idle built-in displays to DP *(ID: [518816](https://review.lineageos.org/c/518816))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Add FT5456U chip ids *(ID: [516105](https://review.lineageos.org/c/516105))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** display: Skip DMS checks when there is no current mode *(ID: [516095](https://review.lineageos.org/c/516095))*
+- **[LineageOS/android_hardware_samsung]** SPenActions: Leave pairing to Lineage accessories *(ID: [515796](https://review.lineageos.org/c/515796))*
+- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
+- **[LineageOS/android_hardware_oplus]** Pen: Move attach handling and pairing to Lineage accessories *(ID: [515389](https://review.lineageos.org/c/515389))*
+- **[LineageOS/android_hardware_oplus]** oplus: Add accessories HAL for the wireless pen *(ID: [515387](https://review.lineageos.org/c/515387))*
+- **[LineageOS/android_hardware_oplus]** accessories: Allow toggling the pen *(ID: [515960](https://review.lineageos.org/c/515960))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** gralloc4: Align Exynos YUV420 SP_M buffer height to 32 *(ID: [519184](https://review.lineageos.org/c/519184))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** exynos: Add kernel-6.6-headers *(ID: [500403](https://review.lineageos.org/c/500403))*
+- **[LineageOS/android_kernel_oneplus_sm8850-devicetrees]** arm64: dts: qcom: alor: Include smem-mailbox *(ID: [518815](https://review.lineageos.org/c/518815))*
+- **[LineageOS/android_kernel_oneplus_sm8850-modules]** qcom: wlan: icnss2: Propagate WLAN MAC to cnss utils *(ID: [509164](https://review.lineageos.org/c/509164))*
+- **[LineageOS/android_kernel_oneplus_sm8850-modules]** qcom: wlan: icnss2: Reverse MAC address in icnss_qmi_get_dms_mac() *(ID: [509163](https://review.lineageos.org/c/509163))*
 
 </details>
 
