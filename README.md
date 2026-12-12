@@ -7,70 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (233)
+## 🚨 Parches Críticos Detectados (121)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/hudson]** hudson: Fix slash usage *(ID: [519317](https://review.lineageos.org/c/519317))*
-- **[LineageOS/android_hardware_google_pixel]** thermal: deduplicate unchanged CDEV_STATE_UPDATE genl logs *(ID: [515936](https://review.lineageos.org/c/515936))*
-- **[LineageOS/android_hardware_mediatek]** thermal: retry failed watched sensors without an infinite Looper wait *(ID: [515251](https://review.lineageos.org/c/515251))*
-- **[LineageOS/android_system_sepolicy]** Revert "sepolicy: Fixing compilation error with isolated_compute type." *(ID: [517771](https://review.lineageos.org/c/517771))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: drop spurious 0x200a completes *(ID: [519198](https://review.lineageos.org/c/519198))*
-- **[LineageOS/android_hardware_qcom_display]** sdm: hwc2: Follow the resolution of the active config in the framebuffer *(ID: [519157](https://review.lineageos.org/c/519157))*
-- **[LineageOS/android_kernel_qcom_sdm845]** qcacld-3.0: Add the RSNXE to the SAP beacon and probe response *(ID: [519144](https://review.lineageos.org/c/519144))*
-- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Add support for legacy RichTap blobs *(ID: [517480](https://review.lineageos.org/c/517480))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add Oplus optical fingerprint and TA engines *(ID: [517482](https://review.lineageos.org/c/517482))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Import and rename the AOSP AIDL v3 example *(ID: [517481](https://review.lineageos.org/c/517481))*
-- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Tune strength values *(ID: [517478](https://review.lineageos.org/c/517478))*
-- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Flush pending HE effects on off *(ID: [517479](https://review.lineageos.org/c/517479))*
+- **[LineageOS/android_hardware_broadcom_wlan]** bcmdhd: wifi_hal: Fix socket leak and lockout after failed driver start *(ID: [515246](https://review.lineageos.org/c/515246))*
+- **[LineageOS/android_external_mesa]** mesa3d_cross: Fix build with rbe *(ID: [519581](https://review.lineageos.org/c/519581))*
+- **[LineageOS/android_device_samsung_sm7325-common]** sm7325-common: audio: Fix stack overflow during calls *(ID: [518993](https://review.lineageos.org/c/518993))*
+- **[LineageOS/android_device_essential_gem]** gem: overlay: Fixed status bar glitch for apps that access internal resource dimen *(ID: [518730](https://review.lineageos.org/c/518730))*
+- **[LineageOS/android_hardware_amazon]** audio: hal: Support being loaded by current AOSP HIDL impl *(ID: [519558](https://review.lineageos.org/c/519558))*
+- **[LineageOS/android_hardware_amazon]** audio: Add a wrapper for Android 9 HALs *(ID: [519555](https://review.lineageos.org/c/519555))*
+- **[LineageOS/android_hardware_amazon]** audio: hal: Open Amazon's capture pipelines at 16 kHz mono *(ID: [519559](https://review.lineageos.org/c/519559))*
+- **[LineageOS/android_hardware_amazon]** audio: Pass the voice call volume to ASP *(ID: [519557](https://review.lineageos.org/c/519557))*
+- **[LineageOS/android_hardware_amazon]** audio: Set the VoIP volume index for voice captures *(ID: [519556](https://review.lineageos.org/c/519556))*
 - **[LineageOS/android_hardware_oplus]** vibrator: richtap: Add RichTap extension support *(ID: [505569](https://review.lineageos.org/c/505569))*
-- **[LineageOS/android_frameworks_base]** NotificationAttentionHelper: Fix in-call notification audio routing *(ID: [517485](https://review.lineageos.org/c/517485))*
-- **[LineageOS/android_vendor_qcom_opensource_arpal-lx]** fixup! pal: KW Fix to initialize pcmDevIdsRx *(ID: [519196](https://review.lineageos.org/c/519196))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** display-5.10: Lend LMs of idle built-in displays to DP *(ID: [518816](https://review.lineageos.org/c/518816))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Add FT5456U chip ids *(ID: [516105](https://review.lineageos.org/c/516105))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** display: Skip DMS checks when there is no current mode *(ID: [516095](https://review.lineageos.org/c/516095))*
-- **[LineageOS/android_hardware_samsung]** SPenActions: Leave pairing to Lineage accessories *(ID: [515796](https://review.lineageos.org/c/515796))*
-- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
-- **[LineageOS/android_hardware_oplus]** Pen: Move attach handling and pairing to Lineage accessories *(ID: [515389](https://review.lineageos.org/c/515389))*
-- **[LineageOS/android_hardware_oplus]** oplus: Add accessories HAL for the wireless pen *(ID: [515387](https://review.lineageos.org/c/515387))*
-- **[LineageOS/android_hardware_oplus]** accessories: Allow toggling the pen *(ID: [515960](https://review.lineageos.org/c/515960))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** gralloc4: Align Exynos YUV420 SP_M buffer height to 32 *(ID: [519184](https://review.lineageos.org/c/519184))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** exynos: Add kernel-6.6-headers *(ID: [500403](https://review.lineageos.org/c/500403))*
-- **[LineageOS/android_kernel_oneplus_sm8850-devicetrees]** arm64: dts: qcom: alor: Include smem-mailbox *(ID: [518815](https://review.lineageos.org/c/518815))*
-- **[LineageOS/android_kernel_oneplus_sm8850-modules]** qcom: wlan: icnss2: Propagate WLAN MAC to cnss utils *(ID: [509164](https://review.lineageos.org/c/509164))*
-- **[LineageOS/android_kernel_oneplus_sm8850-modules]** qcom: wlan: icnss2: Reverse MAC address in icnss_qmi_get_dms_mac() *(ID: [509163](https://review.lineageos.org/c/509163))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
+- **[LineageOS/android_hardware_mediatek]** connectivity: Introduce unified wmt_loader *(ID: [514459](https://review.lineageos.org/c/514459))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Disable the broadcast timer *(ID: [518995](https://review.lineageos.org/c/518995))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Add dynamic power coefficient for the CPU energy model *(ID: [518987](https://review.lineageos.org/c/518987))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** ARM64: dts: g12a: Remove the cpucore cooling device *(ID: [518983](https://review.lineageos.org/c/518983))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: nicepool: Disable SC2+ AMLOGIC_DVB_DMX *(ID: [515791](https://review.lineageos.org/c/515791))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: nicepool: Enable DVB-T demux, frontend, and AO TS0 pinctrl *(ID: [515790](https://review.lineageos.org/c/515790))*
+- **[LineageOS/android_hardware_mediatek]** thermal: retry failed watched sensors without an infinite Looper wait *(ID: [515251](https://review.lineageos.org/c/515251))*
+- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Drop spurious LE_SET_ADVERTISING_ENABLE command completes *(ID: [519198](https://review.lineageos.org/c/519198))*
+- **[LineageOS/android_kernel_xiaomi_sm8250]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [518791](https://review.lineageos.org/c/518791))*
+- **[LineageOS/hudson]** hudson: Fix slash usage *(ID: [519317](https://review.lineageos.org/c/519317))*
+- **[LineageOS/android_kernel_samsung_exynos850]** arm64: dts: samsung: Import Galaxy M12 DTBO overlays and CP SIPC dtsi *(ID: [518902](https://review.lineageos.org/c/518902))*
+- **[LineageOS/android_frameworks_av]** Codec2: Fix infinite dummy work loop on MediaTek decoders *(ID: [519524](https://review.lineageos.org/c/519524))*
+- **[LineageOS/android_kernel_ayn_sdm845]** drivers: input: joystick: odin-gamepad: Support new AynParts *(ID: [519534](https://review.lineageos.org/c/519534))*
+- **[LineageOS/android_kernel_ayn_sdm845]** drivers: input: joystick: odin-gamepad: Fix key and trigger state handling *(ID: [519533](https://review.lineageos.org/c/519533))*
+- **[LineageOS/android_kernel_ayn_sdm845]** arm64: configs: ayn: Enable external game controller drivers *(ID: [519532](https://review.lineageos.org/c/519532))*
+- **[LineageOS/android_kernel_ayn_sdm845]** drivers: input: joystick: odin-gamepad: Rewrite stick processing *(ID: [519531](https://review.lineageos.org/c/519531))*
+- **[LineageOS/android_kernel_ayn_sdm845]** arch: arm64: dts: Free PMIC GPIOs of gamepad ADC *(ID: [519530](https://review.lineageos.org/c/519530))*
+- **[LineageOS/android_hardware_qcom_display]** sdm: Skip client color transform on virtual displays *(ID: [519527](https://review.lineageos.org/c/519527))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Fix ELF check for libmot_gpu_mapper *(ID: [519509](https://review.lineageos.org/c/519509))*
 
 </details>
 
-## 📱 Línea Motorola Activa (21)
+## 📱 Línea Motorola Activa (216)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_kernel_motorola_sm6375]** treewide: Setup inline build for corfur modules *(ID: [515376](https://review.lineageos.org/c/515376))*
-- **[LineageOS/android_kernel_motorola_sm6375]** fixup!: arm/dts: add pm7250b_qg PSY_IIO_SOH chan *(ID: [515375](https://review.lineageos.org/c/515375))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: corfur: Build moto kernel modules *(ID: [515374](https://review.lineageos.org/c/515374))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Add more sampling rates to voip_{rx,tx} *(ID: [518966](https://review.lineageos.org/c/518966))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable assistant key customization *(ID: [518965](https://review.lineageos.org/c/518965))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Enable LiveDisplay adaptive backlight" *(ID: [518964](https://review.lineageos.org/c/518964))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update audio configs from stock *(ID: [518963](https://review.lineageos.org/c/518963))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update permissions *(ID: [518962](https://review.lineageos.org/c/518962))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update ODM sku manifests *(ID: [518961](https://review.lineageos.org/c/518961))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update overlays *(ID: [518960](https://review.lineageos.org/c/518960))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Build AIDL ST NFC HAL *(ID: [518959](https://review.lineageos.org/c/518959))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update init scripts *(ID: [518958](https://review.lineageos.org/c/518958))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Clear LIBNATIVEWINDOW symbol versions for libBSTSWAD *(ID: [518957](https://review.lineageos.org/c/518957))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update to S2RUBS32.51-15-3-20 *(ID: [518956](https://review.lineageos.org/c/518956))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update partition size *(ID: [518955](https://review.lineageos.org/c/518955))*
-- **[LineageOS/android_device_motorola_corfur]** fogo: Rebrand to corfur *(ID: [518954](https://review.lineageos.org/c/518954))*
-- **[LineageOS/android_kernel_motorola_sm8550]** Merge branch 'lineage-21' of github.com:LineageOS/android_kernel_qcom_sm8550 into HEAD *(ID: [518740](https://review.lineageos.org/c/518740))*
-- **[LineageOS/android_kernel_motorola_sm7435-modules]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516374](https://review.lineageos.org/c/516374))*
-- **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [516373](https://review.lineageos.org/c/516373))*
-- **[LineageOS/android_hardware_motorola]** motorola: Add moto AIDL ifaa to FCM *(ID: [518661](https://review.lineageos.org/c/518661))*
-- **[LineageOS/android_device_motorola_cebu]** cebu: audio: Route handset-mic to the bottom mic *(ID: [518620](https://review.lineageos.org/c/518620))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: remove OMX *(ID: [519529](https://review.lineageos.org/c/519529))*
+- **[LineageOS/android_device_motorola_sm6125-common]** hack *(ID: [519521](https://review.lineageos.org/c/519521))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Expose aux camera globally *(ID: [519528](https://review.lineageos.org/c/519528))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable config_show_regulatory_info *(ID: [519520](https://review.lineageos.org/c/519520))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable fingerprint swipe gesture *(ID: [519519](https://review.lineageos.org/c/519519))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to AIDL camera HAL *(ID: [519517](https://review.lineageos.org/c/519517))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Build MotoActions *(ID: [519516](https://review.lineageos.org/c/519516))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Set `ro.mot.build.customerid` *(ID: [519515](https://review.lineageos.org/c/519515))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Let bootloader pass the `console` flag *(ID: [519514](https://review.lineageos.org/c/519514))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Specify androidboot.boot_devices *(ID: [519513](https://review.lineageos.org/c/519513))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Create libcamera_shim *(ID: [519512](https://review.lineageos.org/c/519512))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: camera: Don't load libthermalclient *(ID: [519511](https://review.lineageos.org/c/519511))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Fix ELF check for libmot_gpu_mapper *(ID: [519509](https://review.lineageos.org/c/519509))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: powerhint: Add DT2W *(ID: [519508](https://review.lineageos.org/c/519508))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Clear LIBC_PRIVATE symbol versions for libmmcamera_faceproc *(ID: [519507](https://review.lineageos.org/c/519507))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to lineage fork of displayservice HIDL *(ID: [519506](https://review.lineageos.org/c/519506))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay-lineage: Disable blurs by default *(ID: [519505](https://review.lineageos.org/c/519505))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Reduce blur radius *(ID: [519504](https://review.lineageos.org/c/519504))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable high performance transitions *(ID: [519503](https://review.lineageos.org/c/519503))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Enable blurs *(ID: [519502](https://review.lineageos.org/c/519502))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Avoid access of deprecated LocUnorderedSetMap entry *(ID: [519501](https://review.lineageos.org/c/519501))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Remove CleanSpec.mk *(ID: [519500](https://review.lineageos.org/c/519500))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps/location: Convert remaining Android.mk to bp *(ID: [519499](https://review.lineageos.org/c/519499))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: location: Remove libgnsspps *(ID: [519498](https://review.lineageos.org/c/519498))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: location: Remove unused components *(ID: [519497](https://review.lineageos.org/c/519497))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Remove unused implementations *(ID: [519496](https://review.lineageos.org/c/519496))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Don't include cutils/threads.h *(ID: [519495](https://review.lineageos.org/c/519495))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Fix compilation on U *(ID: [519494](https://review.lineageos.org/c/519494))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Add NULL check before object access *(ID: [519493](https://review.lineageos.org/c/519493))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Implement xtra-daemon control via property *(ID: [519492](https://review.lineageos.org/c/519492))*
 
 </details>
 
