@@ -1,85 +1,85 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-15-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-16-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (96)
+## 🚨 Parches Críticos Detectados (220)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** audiohal: Avoid restarting capture for repeated AP call routes *(ID: [520354](https://review.lineageos.org/c/520354))*
-- **[LineageOS/android_device_nintendo_nx]** nx: devicesettings: fix Joy-Con preference init and deadzone scaling *(ID: [520348](https://review.lineageos.org/c/520348))*
-- **[LineageOS/android_device_nintendo_nx]** nx: devicesettings: fix leanback brightness seekbar *(ID: [520347](https://review.lineageos.org/c/520347))*
-- **[LineageOS/android_kernel_nvidia_cypress-fmac-upstream]** cfg80211: fix mbss init on android *(ID: [520321](https://review.lineageos.org/c/520321))*
-- **[LineageOS/android_kernel_samsung_exynos850]** usb: typec: sm5714: Use enum typec_port_type values in port_type comparison *(ID: [520227](https://review.lineageos.org/c/520227))*
-- **[LineageOS/android_kernel_samsung_exynos850]** input: touchscreen: ili9881x: Remove unused variables *(ID: [520226](https://review.lineageos.org/c/520226))*
-- **[LineageOS/android_kernel_samsung_exynos850]** arm64: configs: Add m12_defconfig *(ID: [518903](https://review.lineageos.org/c/518903))*
-- **[LineageOS/android_kernel_samsung_exynos850]** arm64: dts: samsung: Import Galaxy M12 DTBO overlays and CP SIPC dtsi *(ID: [518902](https://review.lineageos.org/c/518902))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: shub: Port m12 SHUB sensorhub driver, firmware, and nanohub wiring *(ID: [518901](https://review.lineageos.org/c/518901))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: misc: tzdev: Add CONFIG_TZDEV_CRED_PATH_HASH for m12 *(ID: [518900](https://review.lineageos.org/c/518900))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: vibrator: dc: Port DC vibrator driver for m12 *(ID: [518899](https://review.lineageos.org/c/518899))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import m12 fingerprint, grip sensor, smartPA, and camera support *(ID: [518898](https://review.lineageos.org/c/518898))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: input: nt36525: Support optional lcdid3-gpio and 3000ms fw update delay *(ID: [518897](https://review.lineageos.org/c/518897))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import m12 display panels, ili9881x touchscreen, and touch firmware *(ID: [518896](https://review.lineageos.org/c/518896))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import SM5714 MFD, charger, fuelgauge, MUIC, PDIC, and FLED drivers *(ID: [518895](https://review.lineageos.org/c/518895))*
-- **[LineageOS/android_kernel_google_gs-6.1_manifest]** manifest: LineageOS 24.2 *(ID: [520316](https://review.lineageos.org/c/520316))*
-- **[LineageOS/android_kernel_google_gs-6.1_manifest]** manifest: Sync android14-6.1-2026-06_r21 kernel *(ID: [516367](https://review.lineageos.org/c/516367))*
-- **[LineageOS/android_kernel_google_gs-6.1_google-modules]** Import kernel-stallion-16432954 changes *(ID: [516386](https://review.lineageos.org/c/516386))*
-- **[LineageOS/android_kernel_google_gs-6.1_google-modules]** Import kernel-pantah-16531846 changes *(ID: [516385](https://review.lineageos.org/c/516385))*
-- **[LineageOS/android_kernel_google_gs-6.1_google-modules]** Import kernel-bluejay-16396408 changes *(ID: [516384](https://review.lineageos.org/c/516384))*
-- **[LineageOS/android_kernel_google_gs-6.1_devices]** common: Download android14-6.1-2026-06_r21 GKI *(ID: [516366](https://review.lineageos.org/c/516366))*
-- **[LineageOS/android_kernel_google_gs-6.1_devices]** Import kernel-pantah-16531846 changes *(ID: [516365](https://review.lineageos.org/c/516365))*
-- **[LineageOS/android_kernel_google_gs-6.1_devices]** Import kernel-bluejay-16396408 changes *(ID: [516364](https://review.lineageos.org/c/516364))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** gralloc4: Warn about multifd PlaneLayout once *(ID: [520235](https://review.lineageos.org/c/520235))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** gralloc4: Add warnings for using multi-fd formats *(ID: [520234](https://review.lineageos.org/c/520234))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** Remove hack of offset calculation from exynos formats *(ID: [520233](https://review.lineageos.org/c/520233))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: exynos3830: Keep the scaler output buffers when idle *(ID: [520231](https://review.lineageos.org/c/520231))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Don't close the M2M acquire fence twice on failure *(ID: [520230](https://review.lineageos.org/c/520230))*
-- **[LineageOS/android_hardware_mediatek]** aidl: boot: Support legacy UFS_IOCTL_QUERY fallback *(ID: [520018](https://review.lineageos.org/c/520018))*
-- **[LineageOS/android_hardware_mediatek]** connectivity: Introduce unified wmt_loader *(ID: [514459](https://review.lineageos.org/c/514459))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** Documentation: Remove stray azoteq,iqs7211 binding *(ID: [514636](https://review.lineageos.org/c/514636))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: wlan: Update to LA.VENDOR.14.3.0.r1-22900-lanai.QSSI16.0 *(ID: [514635](https://review.lineageos.org/c/514635))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: nfc: Update to LA.VENDOR.14.3.0.r1-22900-lanai.QSSI16.0 *(ID: [514634](https://review.lineageos.org/c/514634))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: graphics: Update to GRAPHICS.LA.14.0.r1-10800-lanai.0 *(ID: [514633](https://review.lineageos.org/c/514633))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: eSE: Update to LA.VENDOR.14.3.0.r1-22900-lanai.QSSI16.0 *(ID: [514632](https://review.lineageos.org/c/514632))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: display: Update to DISPLAY.LA.4.0.r2-10000-lanai.0 *(ID: [514630](https://review.lineageos.org/c/514630))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: dsp: Update to LA.VENDOR.14.3.0.r1-22900-lanai.QSSI16.0 *(ID: [514631](https://review.lineageos.org/c/514631))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: bt: Update to LA.VENDOR.14.3.0.r1-22900-lanai.QSSI16.0 *(ID: [514629](https://review.lineageos.org/c/514629))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: audio: Update to AUDIO.LA.9.0.r1-08900-lanai.0 *(ID: [514628](https://review.lineageos.org/c/514628))*
+- **[LineageOS/android_kernel_qcom_sm8650-devicetrees]** qcom: Update to KERNEL.PLATFORM.3.0.r1-13200-kernel.0 *(ID: [514627](https://review.lineageos.org/c/514627))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Use aod_status for the suspend FOD gesture *(ID: [518935](https://review.lineageos.org/c/518935))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Implement aod_status *(ID: [518914](https://review.lineageos.org/c/518914))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Implement fp_state *(ID: [518861](https://review.lineageos.org/c/518861))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Notify sysfs when finger is in FOD area *(ID: [518860](https://review.lineageos.org/c/518860))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Use aod_status for the suspend FOD gesture *(ID: [518859](https://review.lineageos.org/c/518859))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Update aod_status *(ID: [518858](https://review.lineageos.org/c/518858))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: goodix_driver_gt9886: Do not handle impossible fod_status values *(ID: [518857](https://review.lineageos.org/c/518857))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: Extend common touchpanel interface by fp_state *(ID: [518856](https://review.lineageos.org/c/518856))*
+- **[LineageOS/android_kernel_qcom_sm8550]** usb: dwc3: gadget: keep kretprobe targets out of line *(ID: [519769](https://review.lineageos.org/c/519769))*
+- **[LineageOS/android_hardware_qcom_wlan]** wifi_hal: Remove call of dummy function pasn_set_password *(ID: [520651](https://review.lineageos.org/c/520651))*
+- **[LineageOS/android_hardware_qcom_wlan]** wifi_hal: add support for updated PASN/PTKSA/PMKSA APIs *(ID: [520650](https://review.lineageos.org/c/520650))*
+- **[LineageOS/android_hardware_qcom_wlan]** wifi_hal: Fix sae_derive_pt call in nan_pairing.cpp *(ID: [520649](https://review.lineageos.org/c/520649))*
+- **[LineageOS/android_hardware_qcom_wlan]** Fix invalid forward declaration *(ID: [520648](https://review.lineageos.org/c/520648))*
+- **[LineageOS/android_hardware_xiaomi]** RemoteButtons: Move common code to device/lineage/atv *(ID: [518813](https://review.lineageos.org/c/518813))*
+- **[LineageOS/android_frameworks_base]** SystemUI: Fix UDFPS dim layer opacity and animation cleanup *(ID: [507919](https://review.lineageos.org/c/507919))*
+- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Use home screen label style in app drawer only mode *(ID: [520644](https://review.lineageos.org/c/520644))*
+- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Support recents blur in RecentsActivity *(ID: [520643](https://review.lineageos.org/c/520643))*
+- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Implement auto open keyboard in drawer setting *(ID: [520642](https://review.lineageos.org/c/520642))*
+- **[LineageOS/android_packages_apps_Launcher3]** fixup! Fix search bar UI in All Apps *(ID: [520641](https://review.lineageos.org/c/520641))*
+- **[LineageOS/android_kernel_qcom_sm8450]** PM: hibernate: Use kmap_local_page() in copy_data_page() *(ID: [520639](https://review.lineageos.org/c/520639))*
 
 </details>
 
-## 📱 Línea Motorola Activa (229)
+## 📱 Línea Motorola Activa (153)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_device_motorola_corfur]** corfur: Switch double tap to wake to moto_ext sensor *(ID: [520003](https://review.lineageos.org/c/520003))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label goodix touchscreen for corfur *(ID: [520009](https://review.lineageos.org/c/520009))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [520008](https://review.lineageos.org/c/520008))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [520007](https://review.lineageos.org/c/520007))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Remove unused state_mutex *(ID: [520006](https://review.lineageos.org/c/520006))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Import double tap control from ilitek_v3_mmi *(ID: [520005](https://review.lineageos.org/c/520005))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: dts: corfur: Drop touchscreen class entry names *(ID: [520004](https://review.lineageos.org/c/520004))*
-- **[LineageOS/android_kernel_motorola_sm6375]** treewide: Setup inline build for corfur modules *(ID: [515376](https://review.lineageos.org/c/515376))*
-- **[LineageOS/android_kernel_motorola_sm6375]** fixup!: arm/dts: add pm7250b_qg PSY_IIO_SOH chan *(ID: [515375](https://review.lineageos.org/c/515375))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: corfur: Build moto kernel modules *(ID: [515374](https://review.lineageos.org/c/515374))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Fix bad #elif *(ID: [515180](https://review.lineageos.org/c/515180))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: cypfq: Build moto kernel modules *(ID: [515179](https://review.lineageos.org/c/515179))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Add more sampling rates to voip_{rx,tx} *(ID: [518966](https://review.lineageos.org/c/518966))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable assistant key customization *(ID: [518965](https://review.lineageos.org/c/518965))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Enable LiveDisplay adaptive backlight" *(ID: [518964](https://review.lineageos.org/c/518964))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update audio configs from stock *(ID: [518963](https://review.lineageos.org/c/518963))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update permissions *(ID: [518962](https://review.lineageos.org/c/518962))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update ODM sku manifests *(ID: [518961](https://review.lineageos.org/c/518961))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update overlays *(ID: [518960](https://review.lineageos.org/c/518960))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Build AIDL ST NFC HAL *(ID: [518959](https://review.lineageos.org/c/518959))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update init scripts *(ID: [518958](https://review.lineageos.org/c/518958))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Add more sampling rates to voip_{rx,tx} *(ID: [515175](https://review.lineageos.org/c/515175))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Enable assistant key customization *(ID: [515174](https://review.lineageos.org/c/515174))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update audio configs from stock *(ID: [515173](https://review.lineageos.org/c/515173))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update permissions *(ID: [515172](https://review.lineageos.org/c/515172))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update ODM sku manifests *(ID: [515171](https://review.lineageos.org/c/515171))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update overlays *(ID: [515170](https://review.lineageos.org/c/515170))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Build AIDL ST NFC HAL *(ID: [515169](https://review.lineageos.org/c/515169))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update init scripts *(ID: [515168](https://review.lineageos.org/c/515168))*
+- **[LineageOS/android_kernel_motorola_lamu-modules]** kleaf: Ship only the modules lamu needs *(ID: [520504](https://review.lineageos.org/c/520504))*
+- **[LineageOS/android_kernel_motorola_sm8475]** misc: Don't pull shmem_file() into the RichTap modules *(ID: [515789](https://review.lineageos.org/c/515789))*
+- **[LineageOS/android_kernel_motorola_sm8475]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [520474](https://review.lineageos.org/c/520474))*
+- **[LineageOS/android_kernel_motorola_sm7435]** misc: Don't pull shmem_file() into the RichTap modules *(ID: [520473](https://review.lineageos.org/c/520473))*
+- **[LineageOS/android_kernel_motorola_sm7435]** misc: Don't pull shmem_mapping() into the RichTap modules *(ID: [520472](https://review.lineageos.org/c/520472))*
+- **[LineageOS/android_kernel_motorola_sm7435]** misc: Adapt to refactored calc_vm_flag_bits() *(ID: [520471](https://review.lineageos.org/c/520471))*
+- **[LineageOS/android_kernel_motorola_sm7435]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [520470](https://review.lineageos.org/c/520470))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Build MotoActions *(ID: [519516](https://review.lineageos.org/c/519516))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Use legacy libion implementation *(ID: [519462](https://review.lineageos.org/c/519462))*
+- **[LineageOS/android_device_motorola_sm6125-common]** hack *(ID: [519521](https://review.lineageos.org/c/519521))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable 5Ghz SoftAP - it doesn't work on all devices *(ID: [520373](https://review.lineageos.org/c/520373))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: remove OMX *(ID: [519529](https://review.lineageos.org/c/519529))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Expose aux camera globally *(ID: [519528](https://review.lineageos.org/c/519528))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable config_show_regulatory_info *(ID: [519520](https://review.lineageos.org/c/519520))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable fingerprint swipe gesture *(ID: [519519](https://review.lineageos.org/c/519519))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to AIDL camera HAL *(ID: [519517](https://review.lineageos.org/c/519517))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Set `ro.mot.build.customerid` *(ID: [519515](https://review.lineageos.org/c/519515))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Let bootloader pass the `console` flag *(ID: [519514](https://review.lineageos.org/c/519514))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Create libcamera_shim *(ID: [519512](https://review.lineageos.org/c/519512))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: camera: Don't load libthermalclient *(ID: [519511](https://review.lineageos.org/c/519511))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Fix ELF check for libmot_gpu_mapper *(ID: [519509](https://review.lineageos.org/c/519509))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: powerhint: Add DT2W *(ID: [519508](https://review.lineageos.org/c/519508))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Clear LIBC_PRIVATE symbol versions for libmmcamera_faceproc *(ID: [519507](https://review.lineageos.org/c/519507))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to lineage fork of displayservice HIDL *(ID: [519506](https://review.lineageos.org/c/519506))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay-lineage: Disable blurs by default *(ID: [519505](https://review.lineageos.org/c/519505))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Reduce blur radius *(ID: [519504](https://review.lineageos.org/c/519504))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable high performance transitions *(ID: [519503](https://review.lineageos.org/c/519503))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Enable blurs *(ID: [519502](https://review.lineageos.org/c/519502))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Avoid access of deprecated LocUnorderedSetMap entry *(ID: [519501](https://review.lineageos.org/c/519501))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Remove CleanSpec.mk *(ID: [519500](https://review.lineageos.org/c/519500))*
 
 </details>
 
