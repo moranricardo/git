@@ -7,79 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (450)
+## 🚨 Parches Críticos Detectados (261)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_lineage_compat]** libgui: Shim the three-argument Surface constructor *(ID: [522035](https://review.lineageos.org/c/522035))*
-- **[LineageOS/android_hardware_lineage_compat]** libgui: Update createVirtualDisplay for includeContentFromAllUids *(ID: [522034](https://review.lineageos.org/c/522034))*
-- **[LineageOS/android_hardware_motorola]** face: Add an ArcSoft based AIDL face HAL *(ID: [521974](https://review.lineageos.org/c/521974))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Add rules for Motorola face HALs *(ID: [521975](https://review.lineageos.org/c/521975))*
-- **[LineageOS/android_hardware_motorola]** face: Add bring-up tools and debug switches *(ID: [521976](https://review.lineageos.org/c/521976))*
-- **[LineageOS/android_hardware_motorola]** face: Add the HIDL face adapter for older Motorola  devices *(ID: [521973](https://review.lineageos.org/c/521973))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow MMI laser script to write calibration data *(ID: [520727](https://review.lineageos.org/c/520727))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label hwmon nodes and address it's denials *(ID: [520728](https://review.lineageos.org/c/520728))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label pmi632 wakeup node *(ID: [521994](https://review.lineageos.org/c/521994))*
-- **[LineageOS/android_hardware_oplus]** CarrierConfigResCommon: Update from COS 11.C.86 *(ID: [522017](https://review.lineageos.org/c/522017))*
-- **[LineageOS/android_hardware_oplus]** eSimSwitcher: Set the SIM type through QTI radio config *(ID: [522018](https://review.lineageos.org/c/522018))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow rmt_storage to read and write vendor RFS file *(ID: [520726](https://review.lineageos.org/c/520726))*
-- **[LineageOS/android_hardware_mediatek]** aidl: Introduce MediaTek composer3 service *(ID: [521991](https://review.lineageos.org/c/521991))*
-- **[LineageOS/android_hardware_mediatek]** aidl: bluetooth: Drop spurious LE_SET_ADVERTISING_ENABLE command completes *(ID: [519198](https://review.lineageos.org/c/519198))*
-- **[LineageOS/android_packages_apps_Settings]** Settings: fix negative System size on large-storage devices *(ID: [502702](https://review.lineageos.org/c/502702))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_camera]** camera: exynos3830: Add GC5035 sensor and fix SR846 front facing *(ID: [519949](https://review.lineageos.org/c/519949))*
-- **[LineageOS/android_hardware_qcom-caf_common]** qcom: Add lahaina612 support *(ID: [521978](https://review.lineageos.org/c/521978))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: exynos2100: Adapt display setup to DRM *(ID: [521984](https://review.lineageos.org/c/521984))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: exynos2100: Use DRM interface for virtual display when available *(ID: [521983](https://review.lineageos.org/c/521983))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_camera]** camera: N23: exynos3830: Add 4HA/SR846 front info *(ID: [515965](https://review.lineageos.org/c/515965))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_camera]** camera: N23: exynos3830: Add GC5035 sensor info *(ID: [515964](https://review.lineageos.org/c/515964))*
-- **[LineageOS/android_packages_apps_Launcher3]** Launcher3: Allow defaulting to fixed landscape mode *(ID: [520302](https://review.lineageos.org/c/520302))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: reject direct access to nullable PTR_TO_BUF pointers *(ID: [521970](https://review.lineageos.org/c/521970))*
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: Fix offset calculation error in __copy_map_value and zero_map_value *(ID: [521969](https://review.lineageos.org/c/521969))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: Fix memory leaks in __check_func_call *(ID: [521968](https://review.lineageos.org/c/521968))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: Add explicit cast to 'void *' for __BPF_DISPATCHER_UPDATE() *(ID: [521967](https://review.lineageos.org/c/521967))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: Convert BPF_DISPATCHER to use static_call() (not ftrace) *(ID: [521966](https://review.lineageos.org/c/521966))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf: Revert ("Fix dispatcher patchable function entry to 5 bytes nop") *(ID: [521965](https://review.lineageos.org/c/521965))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: bpf, verifier: Fix memory leak in array reallocation for stack state *(ID: [521964](https://review.lineageos.org/c/521964))*
+- **[LineageOS/android_tools_extract-utils]** extract_utils: fixups_blob: Escape the library name in replace_needed *(ID: [522291](https://review.lineageos.org/c/522291))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Fix M2M dst buffer stride alignment mismatch in ExynosMPP *(ID: [522290](https://review.lineageos.org/c/522290))*
+- **[LineageOS/android_kernel_qcom_sm8450]** PM: hibernate: Use kmap_local_page() in copy_data_page() *(ID: [520639](https://review.lineageos.org/c/520639))*
+- **[LineageOS/android_kernel_qcom_sm8450]** dwc3-msm-core: Perform runtime resume with dwc3 dev instead of mdwc *(ID: [520636](https://review.lineageos.org/c/520636))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: dwc3-msm-core: MOVE perf_vote_enable in msm_suspend *(ID: [520634](https://review.lineageos.org/c/520634))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Reset utmi sleep assert during resume *(ID: [520630](https://review.lineageos.org/c/520630))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Enable pwr_evt_irq for wakeup after LPM is done *(ID: [520625](https://review.lineageos.org/c/520625))*
+- **[LineageOS/android_kernel_qcom_sm8450]** ANDROID: rcu: Add a minimum time for marking boot as completed *(ID: [520615](https://review.lineageos.org/c/520615))*
+- **[LineageOS/android_kernel_qcom_sm8450]** ANDROID: rcu: Disable lazy if call_rcu() called when GPs expedited *(ID: [520614](https://review.lineageos.org/c/520614))*
+- **[LineageOS/android_kernel_qcom_sm8450]** BACKPORT: FROMGIT: rcu: Refactor code a bit in rcu_nocb_do_flush_bypass() *(ID: [520602](https://review.lineageos.org/c/520602))*
+- **[LineageOS/android_kernel_qcom_sm8450]** BACKPORT: FROMGIT: rcu: Fix missing nocb gp wake on rcu_barrier() *(ID: [520599](https://review.lineageos.org/c/520599))*
+- **[LineageOS/android_kernel_qcom_sm8450]** UPSTREAM: rcu/kvfree: Update KFREE_DRAIN_JIFFIES interval *(ID: [520598](https://review.lineageos.org/c/520598))*
+- **[LineageOS/android_kernel_qcom_sm8450]** UPSTREAM: kvfree_rcu: Use kfree_rcu_monitor() instead of open-coded variant *(ID: [520594](https://review.lineageos.org/c/520594))*
+- **[LineageOS/android_kernel_qcom_sm8450]** Revert "rcu/kvfree: Avoid freeing new kfree_rcu() memory after old grace period" *(ID: [520588](https://review.lineageos.org/c/520588))*
+- **[LineageOS/android_kernel_qcom_sm8450]** mm: vmstat: use power efficient workingqueues *(ID: [520586](https://review.lineageos.org/c/520586))*
+- **[LineageOS/android_kernel_qcom_sm8450]** mm: Disable watermark boosting by default *(ID: [520585](https://review.lineageos.org/c/520585))*
+- **[LineageOS/android_kernel_qcom_sm8450]** PM / wakeup: Avoid excessive s2idle wake attempts in pm_system_wakeup() *(ID: [520581](https://review.lineageos.org/c/520581))*
+- **[LineageOS/android_kernel_qcom_sm8450]** arm64: Align clear_page() to 16 bytes *(ID: [520579](https://review.lineageos.org/c/520579))*
+- **[LineageOS/android_kernel_qcom_sm8450]** PM: sleep: Fix runtime PM based cpuidle support *(ID: [520578](https://review.lineageos.org/c/520578))*
+- **[LineageOS/android_kernel_qcom_sm8450]** smcinvoke: silence meaningless warnings *(ID: [520575](https://review.lineageos.org/c/520575))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: msm: Execute PM resume from resume work to get to RPM_ACTIVE *(ID: [520637](https://review.lineageos.org/c/520637))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: dwc3-msm-core: Refactor power event IRQ handling/logic *(ID: [520633](https://review.lineageos.org/c/520633))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: Use pwr_evt_irq to wakeup if dp/dm directly connected to GIC *(ID: [520626](https://review.lineageos.org/c/520626))*
+- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Handle potential errors in dwc3_msm_resume *(ID: [520624](https://review.lineageos.org/c/520624))*
+- **[LineageOS/android_kernel_qcom_sm8450]** msm: kgsl: Give hint to SMMU for skipping TLB ops during slumber *(ID: [520618](https://review.lineageos.org/c/520618))*
+- **[LineageOS/android_kernel_qcom_sm8450]** remoteproc: allow changing firmware from a detached state *(ID: [520616](https://review.lineageos.org/c/520616))*
+- **[LineageOS/android_kernel_qcom_sm8450]** Revert "Revert "rcu/kvfree: Avoid freeing new kfree_rcu() memory after old grace period"" *(ID: [520613](https://review.lineageos.org/c/520613))*
+- **[LineageOS/android_kernel_qcom_sm8450]** FROMGIT: rcu: Do not disable gp stall detection in rcu_cpu_stall_reset() *(ID: [520612](https://review.lineageos.org/c/520612))*
+- **[LineageOS/android_kernel_qcom_sm8450]** FROMLIST: net: Use call_rcu_flush() for dst_destroy_rcu *(ID: [520609](https://review.lineageos.org/c/520609))*
+- **[LineageOS/android_kernel_qcom_sm8450]** FROMGIT: scsi/scsi_error: Use call_rcu_flush() instead of call_rcu() *(ID: [520606](https://review.lineageos.org/c/520606))*
 
 </details>
 
-## 📱 Línea Motorola Activa (30)
+## 📱 Línea Motorola Activa (224)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_hardware_motorola]** face: Add an ArcSoft based AIDL face HAL *(ID: [521974](https://review.lineageos.org/c/521974))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Add rules for Motorola face HALs *(ID: [521975](https://review.lineageos.org/c/521975))*
-- **[LineageOS/android_hardware_motorola]** face: Add bring-up tools and debug switches *(ID: [521976](https://review.lineageos.org/c/521976))*
-- **[LineageOS/android_hardware_motorola]** face: Add the HIDL face adapter for older Motorola  devices *(ID: [521973](https://review.lineageos.org/c/521973))*
-- **[LineageOS/android_device_motorola_rav]** rav: Add exfat module to recovery ramdisk *(ID: [522033](https://review.lineageos.org/c/522033))*
-- **[LineageOS/android_device_motorola_rav]** rav: Add modules to recovery *(ID: [522032](https://review.lineageos.org/c/522032))*
-- **[LineageOS/android_device_motorola_rav]** rav: overlay-lineage: Ignore camera ID 2 for Aperture *(ID: [522031](https://review.lineageos.org/c/522031))*
-- **[LineageOS/android_device_motorola_rav]** rav: Set persist.vendor.camera.tof.direct *(ID: [519336](https://review.lineageos.org/c/519336))*
-- **[LineageOS/android_device_motorola_rav]** rav: Override properties for g fast according to stock *(ID: [519335](https://review.lineageos.org/c/519335))*
-- **[LineageOS/android_device_motorola_rav]** rav: Label ACDB data picker script *(ID: [519334](https://review.lineageos.org/c/519334))*
-- **[LineageOS/android_device_motorola_rav]** rav: init: Clean up init.mmi.overlay.rc *(ID: [519333](https://review.lineageos.org/c/519333))*
-- **[LineageOS/android_device_motorola_rav]** rav: Import init.mmi.overlay.rc from stock *(ID: [519332](https://review.lineageos.org/c/519332))*
-- **[LineageOS/android_device_motorola_rav]** rav: Set screen density and AAPT config *(ID: [519331](https://review.lineageos.org/c/519331))*
-- **[LineageOS/android_device_motorola_rav]** rav: Reserve 1GB for product *(ID: [519330](https://review.lineageos.org/c/519330))*
-- **[LineageOS/android_device_motorola_rav]** rav: Declare PRODUCT_SHIPPING_API_LEVEL *(ID: [519329](https://review.lineageos.org/c/519329))*
-- **[LineageOS/android_device_motorola_rav]** rav: init: Enable new encryption flags *(ID: [519328](https://review.lineageos.org/c/519328))*
-- **[LineageOS/android_device_motorola_rav]** rav: Import fstab from stock *(ID: [519327](https://review.lineageos.org/c/519327))*
-- **[LineageOS/android_device_motorola_rav]** rav: Set boot animation resolution *(ID: [519326](https://review.lineageos.org/c/519326))*
-- **[LineageOS/android_device_motorola_rav]** rav: Set up partition flags *(ID: [519325](https://review.lineageos.org/c/519325))*
-- **[LineageOS/android_device_motorola_rav]** rav: Setup device overlays *(ID: [519324](https://review.lineageos.org/c/519324))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow MMI laser script to write calibration data *(ID: [520727](https://review.lineageos.org/c/520727))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label hwmon nodes and address it's denials *(ID: [520728](https://review.lineageos.org/c/520728))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Address remaining sched denials *(ID: [522214](https://review.lineageos.org/c/522214))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: init: Do not touch sys.usb.configfs *(ID: [522213](https://review.lineageos.org/c/522213))*
+- **[LineageOS/android_hardware_motorola]** motorola: Add rfs_msm_mpss_readonly_fsg_symlink *(ID: [520722](https://review.lineageos.org/c/520722))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label pmi632 mmi_battery node *(ID: [520723](https://review.lineageos.org/c/520723))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label the laser node for 4.14 *(ID: [520724](https://review.lineageos.org/c/520724))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label multiimgoem block device *(ID: [522211](https://review.lineageos.org/c/522211))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Allow dataservice to register factory HAL *(ID: [522210](https://review.lineageos.org/c/522210))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay-lineage: Set config_deviceLightCapabilities to 232 *(ID: [522212](https://review.lineageos.org/c/522212))*
 - **[LineageOS/android_hardware_motorola]** sepolicy: Label pmi632 wakeup node *(ID: [521994](https://review.lineageos.org/c/521994))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow rmt_storage to read and write vendor RFS file *(ID: [520726](https://review.lineageos.org/c/520726))*
-- **[LineageOS/android_device_motorola_mt6768-common]** mt6768-common: Build MediaTek composer3 service *(ID: [521993](https://review.lineageos.org/c/521993))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Add the Face3D libs and libQ6MSFR_manager_stub *(ID: [521981](https://review.lineageos.org/c/521981))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Ship Motorola face unlock *(ID: [507961](https://review.lineageos.org/c/507961))*
-- **[LineageOS/android_device_motorola_rtwo]** rtwo: Pin the ArcSoft FaceID SDK from MotoFaceUnlockArcSoft *(ID: [521980](https://review.lineageos.org/c/521980))*
-- **[LineageOS/android_device_motorola_rtwo]** rtwo: Drop the Face3D libs now that sm8550-common provides them *(ID: [521979](https://review.lineageos.org/c/521979))*
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable 5Ghz SoftAP - it doesn't work on all devices *(ID: [520373](https://review.lineageos.org/c/520373))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: remove OMX *(ID: [519529](https://review.lineageos.org/c/519529))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Expose aux camera globally *(ID: [519528](https://review.lineageos.org/c/519528))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable config_show_regulatory_info *(ID: [519520](https://review.lineageos.org/c/519520))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Enable fingerprint swipe gesture *(ID: [519519](https://review.lineageos.org/c/519519))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to AIDL camera HAL *(ID: [519517](https://review.lineageos.org/c/519517))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Build MotoActions *(ID: [519516](https://review.lineageos.org/c/519516))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Set `ro.mot.build.customerid` *(ID: [519515](https://review.lineageos.org/c/519515))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Let bootloader pass the `console` flag *(ID: [519514](https://review.lineageos.org/c/519514))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Create libcamera_shim *(ID: [519512](https://review.lineageos.org/c/519512))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: camera: Don't load libthermalclient *(ID: [519511](https://review.lineageos.org/c/519511))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Fix ELF check for libmot_gpu_mapper *(ID: [519509](https://review.lineageos.org/c/519509))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: powerhint: Add DT2W *(ID: [519508](https://review.lineageos.org/c/519508))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Clear LIBC_PRIVATE symbol versions for libmmcamera_faceproc *(ID: [519507](https://review.lineageos.org/c/519507))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Switch to lineage fork of displayservice HIDL *(ID: [519506](https://review.lineageos.org/c/519506))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay-lineage: Disable blurs by default *(ID: [519505](https://review.lineageos.org/c/519505))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Reduce blur radius *(ID: [519504](https://review.lineageos.org/c/519504))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable high performance transitions *(ID: [519503](https://review.lineageos.org/c/519503))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Enable blurs *(ID: [519502](https://review.lineageos.org/c/519502))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Avoid access of deprecated LocUnorderedSetMap entry *(ID: [519501](https://review.lineageos.org/c/519501))*
+- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Remove CleanSpec.mk *(ID: [519500](https://review.lineageos.org/c/519500))*
 
 </details>
 
