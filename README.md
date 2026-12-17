@@ -7,49 +7,50 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (261)
+## 🚨 Parches Críticos Detectados (254)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_tools_extract-utils]** extract_utils: fixups_blob: Escape the library name in replace_needed *(ID: [522291](https://review.lineageos.org/c/522291))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Fix M2M dst buffer stride alignment mismatch in ExynosMPP *(ID: [522290](https://review.lineageos.org/c/522290))*
-- **[LineageOS/android_kernel_qcom_sm8450]** PM: hibernate: Use kmap_local_page() in copy_data_page() *(ID: [520639](https://review.lineageos.org/c/520639))*
-- **[LineageOS/android_kernel_qcom_sm8450]** dwc3-msm-core: Perform runtime resume with dwc3 dev instead of mdwc *(ID: [520636](https://review.lineageos.org/c/520636))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: dwc3-msm-core: MOVE perf_vote_enable in msm_suspend *(ID: [520634](https://review.lineageos.org/c/520634))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Reset utmi sleep assert during resume *(ID: [520630](https://review.lineageos.org/c/520630))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Enable pwr_evt_irq for wakeup after LPM is done *(ID: [520625](https://review.lineageos.org/c/520625))*
-- **[LineageOS/android_kernel_qcom_sm8450]** ANDROID: rcu: Add a minimum time for marking boot as completed *(ID: [520615](https://review.lineageos.org/c/520615))*
-- **[LineageOS/android_kernel_qcom_sm8450]** ANDROID: rcu: Disable lazy if call_rcu() called when GPs expedited *(ID: [520614](https://review.lineageos.org/c/520614))*
-- **[LineageOS/android_kernel_qcom_sm8450]** BACKPORT: FROMGIT: rcu: Refactor code a bit in rcu_nocb_do_flush_bypass() *(ID: [520602](https://review.lineageos.org/c/520602))*
-- **[LineageOS/android_kernel_qcom_sm8450]** BACKPORT: FROMGIT: rcu: Fix missing nocb gp wake on rcu_barrier() *(ID: [520599](https://review.lineageos.org/c/520599))*
-- **[LineageOS/android_kernel_qcom_sm8450]** UPSTREAM: rcu/kvfree: Update KFREE_DRAIN_JIFFIES interval *(ID: [520598](https://review.lineageos.org/c/520598))*
-- **[LineageOS/android_kernel_qcom_sm8450]** UPSTREAM: kvfree_rcu: Use kfree_rcu_monitor() instead of open-coded variant *(ID: [520594](https://review.lineageos.org/c/520594))*
-- **[LineageOS/android_kernel_qcom_sm8450]** Revert "rcu/kvfree: Avoid freeing new kfree_rcu() memory after old grace period" *(ID: [520588](https://review.lineageos.org/c/520588))*
-- **[LineageOS/android_kernel_qcom_sm8450]** mm: vmstat: use power efficient workingqueues *(ID: [520586](https://review.lineageos.org/c/520586))*
-- **[LineageOS/android_kernel_qcom_sm8450]** mm: Disable watermark boosting by default *(ID: [520585](https://review.lineageos.org/c/520585))*
-- **[LineageOS/android_kernel_qcom_sm8450]** PM / wakeup: Avoid excessive s2idle wake attempts in pm_system_wakeup() *(ID: [520581](https://review.lineageos.org/c/520581))*
-- **[LineageOS/android_kernel_qcom_sm8450]** arm64: Align clear_page() to 16 bytes *(ID: [520579](https://review.lineageos.org/c/520579))*
-- **[LineageOS/android_kernel_qcom_sm8450]** PM: sleep: Fix runtime PM based cpuidle support *(ID: [520578](https://review.lineageos.org/c/520578))*
-- **[LineageOS/android_kernel_qcom_sm8450]** smcinvoke: silence meaningless warnings *(ID: [520575](https://review.lineageos.org/c/520575))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: msm: Execute PM resume from resume work to get to RPM_ACTIVE *(ID: [520637](https://review.lineageos.org/c/520637))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: dwc3-msm-core: Refactor power event IRQ handling/logic *(ID: [520633](https://review.lineageos.org/c/520633))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3: Use pwr_evt_irq to wakeup if dp/dm directly connected to GIC *(ID: [520626](https://review.lineageos.org/c/520626))*
-- **[LineageOS/android_kernel_qcom_sm8450]** usb: dwc3-msm: Handle potential errors in dwc3_msm_resume *(ID: [520624](https://review.lineageos.org/c/520624))*
-- **[LineageOS/android_kernel_qcom_sm8450]** msm: kgsl: Give hint to SMMU for skipping TLB ops during slumber *(ID: [520618](https://review.lineageos.org/c/520618))*
-- **[LineageOS/android_kernel_qcom_sm8450]** remoteproc: allow changing firmware from a detached state *(ID: [520616](https://review.lineageos.org/c/520616))*
-- **[LineageOS/android_kernel_qcom_sm8450]** Revert "Revert "rcu/kvfree: Avoid freeing new kfree_rcu() memory after old grace period"" *(ID: [520613](https://review.lineageos.org/c/520613))*
-- **[LineageOS/android_kernel_qcom_sm8450]** FROMGIT: rcu: Do not disable gp stall detection in rcu_cpu_stall_reset() *(ID: [520612](https://review.lineageos.org/c/520612))*
-- **[LineageOS/android_kernel_qcom_sm8450]** FROMLIST: net: Use call_rcu_flush() for dst_destroy_rcu *(ID: [520609](https://review.lineageos.org/c/520609))*
-- **[LineageOS/android_kernel_qcom_sm8450]** FROMGIT: scsi/scsi_error: Use call_rcu_flush() instead of call_rcu() *(ID: [520606](https://review.lineageos.org/c/520606))*
+- **[LineageOS/android_kernel_ayn_qcs8550-devicetrees]** qcom: kalama: Force enable CDSP *(ID: [522489](https://review.lineageos.org/c/522489))*
+- **[LineageOS/android_hardware_google_pixel-sepolicy]** sepolicy: Update ignored policy for CP4A *(ID: [522488](https://review.lineageos.org/c/522488))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Build the board DTS from this repository *(ID: [522448](https://review.lineageos.org/c/522448))*
+- **[LineageOS/android_device_google_rango-kernels]** rango: Upgrade to 6.12 kernel *(ID: [522301](https://review.lineageos.org/c/522301))*
+- **[LineageOS/android_device_google_muzel-kernels]** muzel: Upgrade to 6.12 kernel *(ID: [522300](https://review.lineageos.org/c/522300))*
+- **[LineageOS/android_kernel_oneplus_sm4350]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [512386](https://review.lineageos.org/c/512386))*
+- **[LineageOS/android_kernel_oneplus_sm4350]** Makefile: Add missing OPLUS_FEATURE_TP_BASIC flags *(ID: [522320](https://review.lineageos.org/c/522320))*
+- **[LineageOS/android_hardware_xiaomi]** packages: Add a KeyHandler for Xiaomi Pad Keyboard remap of ESC -> GRAVE *(ID: [520375](https://review.lineageos.org/c/520375))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: amlogic: Remove nicepool *(ID: [522453](https://review.lineageos.org/c/522453))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: Remove nicepool_defconfig *(ID: [522452](https://review.lineageos.org/c/522452))*
+- **[LineageOS/android_kernel_amlogic_kernel-5.15]** kernel_platform: Allow a device specific DTS tree *(ID: [522451](https://review.lineageos.org/c/522451))*
+- **[LineageOS/android_kernel_amlogic_kernel-5.15]** kernel_platform: Allow device defconfig fragments *(ID: [522450](https://review.lineageos.org/c/522450))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Enable DVB-T demux, frontend, and AO TS0 pinctrl *(ID: [522449](https://review.lineageos.org/c/522449))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Drop modules that are only listed to be removed again *(ID: [522447](https://review.lineageos.org/c/522447))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Keep the config fragment in this repository *(ID: [522446](https://review.lineageos.org/c/522446))*
+- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Enable CXD2856 and AVL6762 DVB-T frontends *(ID: [515793](https://review.lineageos.org/c/515793))*
+- **[LineageOS/android_hardware_qcom-caf_common]** qcom: Add lahaina612 support *(ID: [521978](https://review.lineageos.org/c/521978))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
+- **[LineageOS/android_hardware_oplus]** fingerprint: Add Oplus optical fingerprint and TA engines *(ID: [517482](https://review.lineageos.org/c/517482))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** msm: ipa3: always initialize struct ipahal_imm_cmd_register_write *(ID: [520910](https://review.lineageos.org/c/520910))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** qmi_rmnet: Make powersave workqueue unbound and freezable *(ID: [520909](https://review.lineageos.org/c/520909))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: datarmnet-ext: fix glaring undefined behaviors *(ID: [520908](https://review.lineageos.org/c/520908))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** datarmnet: Add error handling for dfc client reg *(ID: [520907](https://review.lineageos.org/c/520907))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** core: Increase the gso max size for rmnet *(ID: [520906](https://review.lineageos.org/c/520906))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** datarmnet: msleep for 1ms, to avoid circular wait. *(ID: [520905](https://review.lineageos.org/c/520905))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** camera: utils: Fix KMD command-buffer bounds *(ID: [520904](https://review.lineageos.org/c/520904))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: fix cam_ife_csid_enable_soc_resources() inconsistent prototype declaration *(ID: [520903](https://review.lineageos.org/c/520903))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: fix improper memset() size *(ID: [520902](https://review.lineageos.org/c/520902))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: always initialize stack to zero *(ID: [520901](https://review.lineageos.org/c/520901))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** msm: camera: Fix memory leak in cam_res_mgr_probe() *(ID: [520900](https://review.lineageos.org/c/520900))*
 
 </details>
 
-## 📱 Línea Motorola Activa (224)
+## 📱 Línea Motorola Activa (135)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_bangkk]** bangkk: Pull updates from V1TCS35H.88-16-10 *(ID: [522313](https://review.lineageos.org/c/522313))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Address remaining sched denials *(ID: [522214](https://review.lineageos.org/c/522214))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: init: Do not touch sys.usb.configfs *(ID: [522213](https://review.lineageos.org/c/522213))*
 - **[LineageOS/android_hardware_motorola]** motorola: Add rfs_msm_mpss_readonly_fsg_symlink *(ID: [520722](https://review.lineageos.org/c/520722))*
@@ -79,7 +80,6 @@
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable high performance transitions *(ID: [519503](https://review.lineageos.org/c/519503))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Enable blurs *(ID: [519502](https://review.lineageos.org/c/519502))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Avoid access of deprecated LocUnorderedSetMap entry *(ID: [519501](https://review.lineageos.org/c/519501))*
-- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Remove CleanSpec.mk *(ID: [519500](https://review.lineageos.org/c/519500))*
 
 </details>
 
