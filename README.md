@@ -1,55 +1,57 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-17-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-18-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (254)
+## 🚨 Parches Críticos Detectados (281)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_ayn_qcs8550-devicetrees]** qcom: kalama: Force enable CDSP *(ID: [522489](https://review.lineageos.org/c/522489))*
-- **[LineageOS/android_hardware_google_pixel-sepolicy]** sepolicy: Update ignored policy for CP4A *(ID: [522488](https://review.lineageos.org/c/522488))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Build the board DTS from this repository *(ID: [522448](https://review.lineageos.org/c/522448))*
-- **[LineageOS/android_device_google_rango-kernels]** rango: Upgrade to 6.12 kernel *(ID: [522301](https://review.lineageos.org/c/522301))*
-- **[LineageOS/android_device_google_muzel-kernels]** muzel: Upgrade to 6.12 kernel *(ID: [522300](https://review.lineageos.org/c/522300))*
-- **[LineageOS/android_kernel_oneplus_sm4350]** Merge remote-tracking branch 'qcom/lineage-20' into lineage-24.0 *(ID: [512386](https://review.lineageos.org/c/512386))*
-- **[LineageOS/android_kernel_oneplus_sm4350]** Makefile: Add missing OPLUS_FEATURE_TP_BASIC flags *(ID: [522320](https://review.lineageos.org/c/522320))*
-- **[LineageOS/android_hardware_xiaomi]** packages: Add a KeyHandler for Xiaomi Pad Keyboard remap of ESC -> GRAVE *(ID: [520375](https://review.lineageos.org/c/520375))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: amlogic: Remove nicepool *(ID: [522453](https://review.lineageos.org/c/522453))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: Remove nicepool_defconfig *(ID: [522452](https://review.lineageos.org/c/522452))*
-- **[LineageOS/android_kernel_amlogic_kernel-5.15]** kernel_platform: Allow a device specific DTS tree *(ID: [522451](https://review.lineageos.org/c/522451))*
-- **[LineageOS/android_kernel_amlogic_kernel-5.15]** kernel_platform: Allow device defconfig fragments *(ID: [522450](https://review.lineageos.org/c/522450))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Enable DVB-T demux, frontend, and AO TS0 pinctrl *(ID: [522449](https://review.lineageos.org/c/522449))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Drop modules that are only listed to be removed again *(ID: [522447](https://review.lineageos.org/c/522447))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Keep the config fragment in this repository *(ID: [522446](https://review.lineageos.org/c/522446))*
-- **[LineageOS/android_kernel_freebox_nicepool-build]** nicepool: Enable CXD2856 and AVL6762 DVB-T frontends *(ID: [515793](https://review.lineageos.org/c/515793))*
-- **[LineageOS/android_hardware_qcom-caf_common]** qcom: Add lahaina612 support *(ID: [521978](https://review.lineageos.org/c/521978))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add Oplus optical fingerprint and TA engines *(ID: [517482](https://review.lineageos.org/c/517482))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** msm: ipa3: always initialize struct ipahal_imm_cmd_register_write *(ID: [520910](https://review.lineageos.org/c/520910))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** qmi_rmnet: Make powersave workqueue unbound and freezable *(ID: [520909](https://review.lineageos.org/c/520909))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: datarmnet-ext: fix glaring undefined behaviors *(ID: [520908](https://review.lineageos.org/c/520908))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** datarmnet: Add error handling for dfc client reg *(ID: [520907](https://review.lineageos.org/c/520907))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** core: Increase the gso max size for rmnet *(ID: [520906](https://review.lineageos.org/c/520906))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** datarmnet: msleep for 1ms, to avoid circular wait. *(ID: [520905](https://review.lineageos.org/c/520905))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** camera: utils: Fix KMD command-buffer bounds *(ID: [520904](https://review.lineageos.org/c/520904))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: fix cam_ife_csid_enable_soc_resources() inconsistent prototype declaration *(ID: [520903](https://review.lineageos.org/c/520903))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: fix improper memset() size *(ID: [520902](https://review.lineageos.org/c/520902))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** techpack: camera: always initialize stack to zero *(ID: [520901](https://review.lineageos.org/c/520901))*
-- **[LineageOS/android_kernel_qcom_sm8450-modules]** msm: camera: Fix memory leak in cam_res_mgr_probe() *(ID: [520900](https://review.lineageos.org/c/520900))*
+- **[LineageOS/android_hardware_mediatek]** libshims: Add a shim to enable 60 FPS video *(ID: [520398](https://review.lineageos.org/c/520398))*
+- **[LineageOS/android_frameworks_base]** fixup! SystemUI: Preserve pure black theme preference *(ID: [522577](https://review.lineageos.org/c/522577))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: test if ep->desc is valid on ep_queue *(ID: [522571](https://review.lineageos.org/c/522571))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: prevent index variables to start from 0 *(ID: [522548](https://review.lineageos.org/c/522548))*
+- **[LineageOS/android_packages_apps_Settings]** Settings: Fix face enroll preview transform in non-natural orientations *(ID: [516502](https://review.lineageos.org/c/516502))*
+- **[LineageOS/android_hardware_oplus]** interfaces: Add vendor.oplus.hardware.commondcs@1.0 *(ID: [459344](https://review.lineageos.org/c/459344))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Read vsync period from fb in legacy mode *(ID: [522510](https://review.lineageos.org/c/522510))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: keep the isochronous cadence without video data *(ID: [522570](https://review.lineageos.org/c/522570))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: do not free video requests that are still queued *(ID: [522569](https://review.lineageos.org/c/522569))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: bound the wait for the video node release in unbind *(ID: [522568](https://review.lineageos.org/c/522568))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: fix NULL pointer dereference during unbind race *(ID: [522567](https://review.lineageos.org/c/522567))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: allow for application to cleanly shutdown *(ID: [522566](https://review.lineageos.org/c/522566))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: ensure the vdev is unset *(ID: [522565](https://review.lineageos.org/c/522565))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: fix multiple opens *(ID: [522564](https://review.lineageos.org/c/522564))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: drop the header reference when the header is not linked *(ID: [522563](https://review.lineageos.org/c/522563))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: do not cut the last character of the format description *(ID: [522562](https://review.lineageos.org/c/522562))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: compute bpp from the new width in set_format *(ID: [522561](https://review.lineageos.org/c/522561))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: match frames on the format, not the format type *(ID: [522560](https://review.lineageos.org/c/522560))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: handle the Qualcomm frame-based format *(ID: [522559](https://review.lineageos.org/c/522559))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: configfs: ensure guid to be valid before set *(ID: [522558](https://review.lineageos.org/c/522558))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: Fix ERR_PTR dereference in uvc_v4l2.c *(ID: [522557](https://review.lineageos.org/c/522557))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: don't put item still in use *(ID: [522556](https://review.lineageos.org/c/522556))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: also use try_format in set_format *(ID: [522555](https://review.lineageos.org/c/522555))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: add v4l2 try_format api call *(ID: [522554](https://review.lineageos.org/c/522554))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: add v4l2 enumeration api calls *(ID: [522553](https://review.lineageos.org/c/522553))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** media: uvcvideo: move uvc_format_desc to common header *(ID: [522552](https://review.lineageos.org/c/522552))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** media: v4l: move helper functions for fractions from uvc to v4l2-common *(ID: [522551](https://review.lineageos.org/c/522551))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: track frames in format entries *(ID: [522550](https://review.lineageos.org/c/522550))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** usb: gadget: uvc: move structs to common header *(ID: [522549](https://review.lineageos.org/c/522549))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Fix chop-chop torch toggle *(ID: [510602](https://review.lineageos.org/c/510602))*
 
 </details>
 
-## 📱 Línea Motorola Activa (135)
+## 📱 Línea Motorola Activa (82)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_hardware_motorola]** MotoActions: Fix chop-chop torch toggle *(ID: [510602](https://review.lineageos.org/c/510602))*
+- **[LineageOS/android_kernel_motorola_exynos9610]** fbdev: dpu20: Report panel fps in decon vsync sysfs node *(ID: [522509](https://review.lineageos.org/c/522509))*
 - **[LineageOS/android_device_motorola_bangkk]** bangkk: Pull updates from V1TCS35H.88-16-10 *(ID: [522313](https://review.lineageos.org/c/522313))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Address remaining sched denials *(ID: [522214](https://review.lineageos.org/c/522214))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: init: Do not touch sys.usb.configfs *(ID: [522213](https://review.lineageos.org/c/522213))*
@@ -78,8 +80,6 @@
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay-lineage: Disable blurs by default *(ID: [519505](https://review.lineageos.org/c/519505))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Reduce blur radius *(ID: [519504](https://review.lineageos.org/c/519504))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: overlay: Disable high performance transitions *(ID: [519503](https://review.lineageos.org/c/519503))*
-- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Enable blurs *(ID: [519502](https://review.lineageos.org/c/519502))*
-- **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: gps: Avoid access of deprecated LocUnorderedSetMap entry *(ID: [519501](https://review.lineageos.org/c/519501))*
 
 </details>
 
