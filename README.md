@@ -7,45 +7,45 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (327)
+## 🚨 Parches Críticos Detectados (339)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Read vsync period from fb in legacy mode *(ID: [522510](https://review.lineageos.org/c/522510))*
-- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** ARM: dts: qcom: update hysteresis for bcl mitigation thermal zones for sun and kera *(ID: [523080](https://review.lineageos.org/c/523080))*
-- **[LineageOS/android_frameworks_av]** libstagefright: Fix memory leak due to lock timeout *(ID: [522804](https://review.lineageos.org/c/522804))*
-- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Use home screen label style in app drawer only mode *(ID: [522878](https://review.lineageos.org/c/522878))*
-- **[LineageOS/android_packages_apps_Launcher3]** Launcher3: Fix side margin on landscape devices without a cutout *(ID: [522874](https://review.lineageos.org/c/522874))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: add scatter gather support *(ID: [522806](https://review.lineageos.org/c/522806))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: do not hold req_lock across usb_ep_queue() *(ID: [522869](https://review.lineageos.org/c/522869))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: do not end a frame early after a missed isoc interval *(ID: [522863](https://review.lineageos.org/c/522863))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: clamp SEND_RESPONSE length to the response buffer *(ID: [522861](https://review.lineageos.org/c/522861))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: fix the bind error path and the workqueue teardown *(ID: [522860](https://review.lineageos.org/c/522860))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: fix the scatter gather buffer setup *(ID: [522859](https://review.lineageos.org/c/522859))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: fix the STREAMON state and its failure paths *(ID: [522857](https://review.lineageos.org/c/522857))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: return the last buffer of a request the pump frees *(ID: [522855](https://review.lineageos.org/c/522855))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: keep streaming when the endpoint refuses requests *(ID: [522854](https://review.lineageos.org/c/522854))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: hold the uvc_device while a request is queued *(ID: [522853](https://review.lineageos.org/c/522853))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: do not read the frame number in the payload header *(ID: [522852](https://review.lineageos.org/c/522852))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: do not block unbind on an open video node *(ID: [522851](https://review.lineageos.org/c/522851))*
-- **[LineageOS/android_hardware_google_pixel]** mm: Update pixel-mm-gki.rc from CP4A *(ID: [522610](https://review.lineageos.org/c/522610))*
-- **[LineageOS/android_device_retroidpocket_cq7790s-common]** cq7790s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [522802](https://review.lineageos.org/c/522802))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: fix NULL pointer dereference during unbind race *(ID: [522850](https://review.lineageos.org/c/522850))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: allow for application to cleanly shutdown *(ID: [522849](https://review.lineageos.org/c/522849))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: fix multiple opens *(ID: [522848](https://review.lineageos.org/c/522848))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: fix issues in the format enumeration code *(ID: [522847](https://review.lineageos.org/c/522847))*
-- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: handle the Qualcomm frame-based format *(ID: [522846](https://review.lineageos.org/c/522846))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: configfs: ensure guid to be valid before set *(ID: [522845](https://review.lineageos.org/c/522845))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: Fix ERR_PTR dereference in uvc_v4l2.c *(ID: [522844](https://review.lineageos.org/c/522844))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: Remove nested locking *(ID: [522843](https://review.lineageos.org/c/522843))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: Fix use are free during STREAMOFF *(ID: [522842](https://review.lineageos.org/c/522842))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb:gadget:uvc Do not use worker thread to pump isoc usb requests *(ID: [522841](https://review.lineageos.org/c/522841))*
-- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: Fix use-after-free for inflight usb_requests *(ID: [522840](https://review.lineageos.org/c/522840))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: audio_extn: Fix load 64bit SoundTrigger HAL *(ID: [523151](https://review.lineageos.org/c/523151))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30: Let the touchscreen own its supply *(ID: [523115](https://review.lineageos.org/c/523115))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Add AW95016A support *(ID: [523091](https://review.lineageos.org/c/523091))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Update hardware IRQ mask on mask and unmask *(ID: [523090](https://review.lineageos.org/c/523090))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Request reset GPIO regardless of platform data *(ID: [523089](https://review.lineageos.org/c/523089))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Pass decoded pin config param to pull setter *(ID: [523088](https://review.lineageos.org/c/523088))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Only apply extended bank addressing on PCAL chips *(ID: [523087](https://review.lineageos.org/c/523087))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Rename PCAL953X register defines to PCAL953x *(ID: [523086](https://review.lineageos.org/c/523086))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: mtk-pmic-keys: Report zero vendor and product IDs *(ID: [523096](https://review.lineageos.org/c/523096))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drivers: Remove unused OEM input and battery drivers *(ID: [523095](https://review.lineageos.org/c/523095))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: Move synaptics_dsx out of hodafonehw and clean up *(ID: [523094](https://review.lineageos.org/c/523094))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: q30_v1_factory: Drive keyboard through pca953x GPIO matrix *(ID: [523093](https://review.lineageos.org/c/523093))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: keyboard: Add GPIO matrix keypad driver *(ID: [523092](https://review.lineageos.org/c/523092))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30_keyboard: Describe keymap with MATRIX_KEY *(ID: [523105](https://review.lineageos.org/c/523105))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: jdi-panorama: Control supplies to fix battery drain *(ID: [523104](https://review.lineageos.org/c/523104))*
+- **[LineageOS/android_kernel_xelex_mt6789]** leds: leds-mtk: Remove wakeup backlight delay *(ID: [523103](https://review.lineageos.org/c/523103))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Rename Zinwa LCM drivers after their panels *(ID: [523102](https://review.lineageos.org/c/523102))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Split Zinwa Q25 and P26 dts into dtsi files *(ID: [523101](https://review.lineageos.org/c/523101))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Set write mask on register writes *(ID: [523100](https://review.lineageos.org/c/523100))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Rewrite driver as a single source file *(ID: [523099](https://review.lineageos.org/c/523099))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Clean up Zinwa Q25 and P26 device trees *(ID: [523098](https://review.lineageos.org/c/523098))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: q20_v1*_factory: Fix touchscreen *(ID: [523097](https://review.lineageos.org/c/523097))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q20: Let the touchscreen own its supply *(ID: [523114](https://review.lineageos.org/c/523114))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Suspend and resume with the display *(ID: [523113](https://review.lineageos.org/c/523113))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Add a trackpad scroll mode *(ID: [523111](https://review.lineageos.org/c/523111))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Report the trackpad through its own input devices *(ID: [523110](https://review.lineageos.org/c/523110))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Switch trackpad modes through sysfs *(ID: [523109](https://review.lineageos.org/c/523109))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Fix AW95016A keyboard interrupts *(ID: [523108](https://review.lineageos.org/c/523108))*
+- **[LineageOS/android_kernel_xelex_mt6789]** usb: musb: Avoid registering /proc/mtk_usb twice *(ID: [523107](https://review.lineageos.org/c/523107))*
 
 </details>
 
-## 📱 Línea Motorola Activa (99)
+## 📱 Línea Motorola Activa (83)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
