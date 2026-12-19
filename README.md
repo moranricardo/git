@@ -7,12 +7,16 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (339)
+## 🚨 Parches Críticos Detectados (324)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_qcom_audio]** hal: audio_extn: Fix load 64bit SoundTrigger HAL *(ID: [523151](https://review.lineageos.org/c/523151))*
+- **[LineageOS/android_hardware_qcom-caf_common]** common: Remove os_pickup_audio-ar.mk *(ID: [523160](https://review.lineageos.org/c/523160))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Read vsync period from fb in legacy mode *(ID: [522510](https://review.lineageos.org/c/522510))*
+- **[LineageOS/android_kernel_xiaomi_sm8350]** Merge https://github.com/LineageOS/android_kernel_qcom_sm8350 into lineage-24.0 *(ID: [523158](https://review.lineageos.org/c/523158))*
+- **[LineageOS/android_kernel_xiaomi_sm8350]** arm64: configs: lahaina: Drop obsolete aksys entries *(ID: [523159](https://review.lineageos.org/c/523159))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: audio_extn: Fix load libs for full 64bit audio *(ID: [523151](https://review.lineageos.org/c/523151))*
 - **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30: Let the touchscreen own its supply *(ID: [523115](https://review.lineageos.org/c/523115))*
 - **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Add AW95016A support *(ID: [523091](https://review.lineageos.org/c/523091))*
 - **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Update hardware IRQ mask on mask and unmask *(ID: [523090](https://review.lineageos.org/c/523090))*
@@ -38,10 +42,6 @@
 - **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Suspend and resume with the display *(ID: [523113](https://review.lineageos.org/c/523113))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Add a trackpad scroll mode *(ID: [523111](https://review.lineageos.org/c/523111))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Report the trackpad through its own input devices *(ID: [523110](https://review.lineageos.org/c/523110))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Switch trackpad modes through sysfs *(ID: [523109](https://review.lineageos.org/c/523109))*
-- **[LineageOS/android_kernel_xelex_mt6789]** gpio: pca953x: Fix AW95016A keyboard interrupts *(ID: [523108](https://review.lineageos.org/c/523108))*
-- **[LineageOS/android_kernel_xelex_mt6789]** usb: musb: Avoid registering /proc/mtk_usb twice *(ID: [523107](https://review.lineageos.org/c/523107))*
 
 </details>
 
