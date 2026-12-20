@@ -7,41 +7,41 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (285)
+## 🚨 Parches Críticos Detectados (265)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** exynos2100: clean up unused configs *(ID: [523240](https://review.lineageos.org/c/523240))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Don't close the M2M acquire fence twice on failure *(ID: [520230](https://review.lineageos.org/c/520230))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: exynos3830: Keep the scaler output buffers when idle *(ID: [520231](https://review.lineageos.org/c/520231))*
-- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: tracing: Make trace_marker{,_raw} stream-like *(ID: [523237](https://review.lineageos.org/c/523237))*
-- **[LineageOS/android_vendor_lineage]** kernel: Fix copying modules to recovery *(ID: [514934](https://review.lineageos.org/c/514934))*
-- **[LineageOS/android_vendor_lineage]** kernel: Fix kernel platform sanity checks *(ID: [514933](https://review.lineageos.org/c/514933))*
-- **[LineageOS/android_vendor_lineage]** kernel: Fix prebuilt kernel in copy-files check *(ID: [515116](https://review.lineageos.org/c/515116))*
-- **[LineageOS/android_packages_apps_Launcher3]** trust: Fix sorting of apps list *(ID: [523230](https://review.lineageos.org/c/523230))*
-- **[LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal]** st-hal: Fix dbg_trace_max_lab_reads duplicate *(ID: [518494](https://review.lineageos.org/c/518494))*
-- **[LineageOS/android_hardware_qcom_audio]** hal: Fix multiple definition build errors *(ID: [518493](https://review.lineageos.org/c/518493))*
-- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** ARM: dts: qcom: update hysteresis for bcl mitigation thermal zones for sun and kera *(ID: [523080](https://review.lineageos.org/c/523080))*
-- **[LineageOS/android_hardware_qcom_audio]** post_proc: Load the primary HAL via libhardware *(ID: [523226](https://review.lineageos.org/c/523226))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
-- **[LineageOS/android_device_retroidpocket_cq7790s-common]** cq7790s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [522802](https://review.lineageos.org/c/522802))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_isp: Remove premature aux fence pruning on ishtar *(ID: [523220](https://review.lineageos.org/c/523220))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_isp: Set bufdone_shift on VFE780 RDI and PDAF outputs *(ID: [523219](https://review.lineageos.org/c/523219))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_sensor: Stop clamping ishtar sensor pipeline delay to 1 *(ID: [523218](https://review.lineageos.org/c/523218))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_eeprom: Honor page and pageen delays during memory read *(ID: [523217](https://review.lineageos.org/c/523217))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** audio-kernel: Move kernel-internal cs35l41.h out of uapi *(ID: [523216](https://review.lineageos.org/c/523216))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** st: se-gpio: Import ST54SPI GPIO driver *(ID: [523215](https://review.lineageos.org/c/523215))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** st: nfc: Add securemsm symvers dependency *(ID: [523214](https://review.lineageos.org/c/523214))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** NFC: driver: Update to reach the 130-20230407-23W14p0 patch level *(ID: [523213](https://review.lineageos.org/c/523213))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** st: nfc: Import ST54K NFC driver *(ID: [523212](https://review.lineageos.org/c/523212))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: cam_ois: Fix struct cam_ois_opcode ABI layout *(ID: [523211](https://review.lineageos.org/c/523211))*
-- **[LineageOS/android_kernel_qcom_msm8998]** BACKPORT: arm64: compat: Update compat syscalls *(ID: [523176](https://review.lineageos.org/c/523176))*
-- **[LineageOS/android_kernel_qcom_msm8998]** generic syscalls: Wire up statx syscall *(ID: [523175](https://review.lineageos.org/c/523175))*
-- **[LineageOS/android_kernel_qcom_msm8998]** BACKPORT: arch: add pidfd and io_uring syscalls everywhere *(ID: [523174](https://review.lineageos.org/c/523174))*
-- **[LineageOS/android_kernel_qcom_msm8998]** sdfat: Lower kernel version check for `sdfat_getattr` from 4.11 to 4.4 *(ID: [523178](https://review.lineageos.org/c/523178))*
-- **[LineageOS/android_kernel_qcom_msm8998]** statx: Add a system call to make enhanced file info available *(ID: [523173](https://review.lineageos.org/c/523173))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** qcom: camera: Add ishtar support from sheng-u-oss *(ID: [523210](https://review.lineageos.org/c/523210))*
+- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
+- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: mm: ksize() should silently accept a NULL pointer *(ID: [521285](https://review.lineageos.org/c/521285))*
+- **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: Fix compile error due to type mismatch *(ID: [428898](https://review.lineageos.org/c/428898))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: dont call usb_composite_setup_continue when not streaming *(ID: [428897](https://review.lineageos.org/c/428897))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: add trace of enqueued and completed requests *(ID: [428896](https://review.lineageos.org/c/428896))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set nbuffers to minimum STREAMING_MIN_BUFFERS in uvc_queue_setup *(ID: [428895](https://review.lineageos.org/c/428895))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set req_length based on payload by nreqs instead of req_size *(ID: [428894](https://review.lineageos.org/c/428894))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set req_size and n_requests based on the frame interval *(ID: [428893](https://review.lineageos.org/c/428893))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: add g_parm and s_parm for frame interval *(ID: [428892](https://review.lineageos.org/c/428892))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: rework to enqueue in pump worker from encoded queue *(ID: [428891](https://review.lineageos.org/c/428891))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: only enqueue zero length requests in potential underrun *(ID: [428890](https://review.lineageos.org/c/428890))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: wake pump everytime we update the free list *(ID: [428889](https://review.lineageos.org/c/428889))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: rework complete handler *(ID: [428888](https://review.lineageos.org/c/428888))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: refactor the check for a valid buffer in the pump worker *(ID: [428887](https://review.lineageos.org/c/428887))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: drop unnecessary check for always set req *(ID: [428886](https://review.lineageos.org/c/428886))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: queue pump work in uvcg_video_enable() *(ID: [428885](https://review.lineageos.org/c/428885))*
+- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: dwc3: support 64 bit DMA in platform driver *(ID: [428753](https://review.lineageos.org/c/428753))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: Remove nested locking *(ID: [428731](https://review.lineageos.org/c/428731))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: Fix use are free during STREAMOFF *(ID: [428730](https://review.lineageos.org/c/428730))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb:gadget:uvc Do not use worker thread to pump isoc usb requests *(ID: [428729](https://review.lineageos.org/c/428729))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: Fix use-after-free for inflight usb_requests *(ID: [428728](https://review.lineageos.org/c/428728))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: move video disable logic to its own function *(ID: [428727](https://review.lineageos.org/c/428727))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: Allocate uvc_requests one at a time *(ID: [428726](https://review.lineageos.org/c/428726))*
+- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: prevent use of disabled endpoint *(ID: [428725](https://review.lineageos.org/c/428725))*
+- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: uvc: Add missing initialization of ssp config descriptor *(ID: [428724](https://review.lineageos.org/c/428724))*
+- **[LineageOS/android_kernel_qcom_sm8350]** BACKPORT: usb: gadget: unconditionally allocate hs/ss descriptor in bind operation *(ID: [428723](https://review.lineageos.org/c/428723))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: f_uvc: change endpoint allocation in uvc_function_bind() *(ID: [428722](https://review.lineageos.org/c/428722))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: function: Remove unused declarations *(ID: [428721](https://review.lineageos.org/c/428721))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: clean up comments and styling in video_pump *(ID: [428720](https://review.lineageos.org/c/428720))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: usb: gadget: uvc: queue empty isoc requests if no video buffer is available *(ID: [428719](https://review.lineageos.org/c/428719))*
 
 </details>
 
