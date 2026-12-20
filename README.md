@@ -7,15 +7,25 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (301)
+## 🚨 Parches Críticos Detectados (285)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** exynos2100: clean up unused configs *(ID: [523240](https://review.lineageos.org/c/523240))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: Don't close the M2M acquire fence twice on failure *(ID: [520230](https://review.lineageos.org/c/520230))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_graphics]** libhwc2.1: exynos3830: Keep the scaler output buffers when idle *(ID: [520231](https://review.lineageos.org/c/520231))*
+- **[LineageOS/android_kernel_qcom_sm8350]** UPSTREAM: tracing: Make trace_marker{,_raw} stream-like *(ID: [523237](https://review.lineageos.org/c/523237))*
+- **[LineageOS/android_vendor_lineage]** kernel: Fix copying modules to recovery *(ID: [514934](https://review.lineageos.org/c/514934))*
+- **[LineageOS/android_vendor_lineage]** kernel: Fix kernel platform sanity checks *(ID: [514933](https://review.lineageos.org/c/514933))*
+- **[LineageOS/android_vendor_lineage]** kernel: Fix prebuilt kernel in copy-files check *(ID: [515116](https://review.lineageos.org/c/515116))*
+- **[LineageOS/android_packages_apps_Launcher3]** trust: Fix sorting of apps list *(ID: [523230](https://review.lineageos.org/c/523230))*
+- **[LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal]** st-hal: Fix dbg_trace_max_lab_reads duplicate *(ID: [518494](https://review.lineageos.org/c/518494))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: Fix multiple definition build errors *(ID: [518493](https://review.lineageos.org/c/518493))*
+- **[LineageOS/android_kernel_ayn_cq8725s-devicetrees]** ARM: dts: qcom: update hysteresis for bcl mitigation thermal zones for sun and kera *(ID: [523080](https://review.lineageos.org/c/523080))*
 - **[LineageOS/android_hardware_qcom_audio]** post_proc: Load the primary HAL via libhardware *(ID: [523226](https://review.lineageos.org/c/523226))*
 - **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
 - **[LineageOS/android_device_retroidpocket_cq7790s-common]** cq7790s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [522802](https://review.lineageos.org/c/522802))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** mi_disp: Clear stale LHBM target brightness on display off *(ID: [523221](https://review.lineageos.org/c/523221))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_isp: Remove premature aux fence pruning on ishtar *(ID: [523220](https://review.lineageos.org/c/523220))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_isp: Set bufdone_shift on VFE780 RDI and PDAF outputs *(ID: [523219](https://review.lineageos.org/c/523219))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera: cam_sensor: Stop clamping ishtar sensor pipeline delay to 1 *(ID: [523218](https://review.lineageos.org/c/523218))*
@@ -26,22 +36,12 @@
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** NFC: driver: Update to reach the 130-20230407-23W14p0 patch level *(ID: [523213](https://review.lineageos.org/c/523213))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** st: nfc: Import ST54K NFC driver *(ID: [523212](https://review.lineageos.org/c/523212))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: cam_ois: Fix struct cam_ois_opcode ABI layout *(ID: [523211](https://review.lineageos.org/c/523211))*
-- **[LineageOS/android_kernel_xiaomi_sm8550]** input: fts_spi: Restore default grip zones and silence resume FOD spam *(ID: [523201](https://review.lineageos.org/c/523201))*
 - **[LineageOS/android_kernel_qcom_msm8998]** BACKPORT: arm64: compat: Update compat syscalls *(ID: [523176](https://review.lineageos.org/c/523176))*
 - **[LineageOS/android_kernel_qcom_msm8998]** generic syscalls: Wire up statx syscall *(ID: [523175](https://review.lineageos.org/c/523175))*
 - **[LineageOS/android_kernel_qcom_msm8998]** BACKPORT: arch: add pidfd and io_uring syscalls everywhere *(ID: [523174](https://review.lineageos.org/c/523174))*
 - **[LineageOS/android_kernel_qcom_msm8998]** sdfat: Lower kernel version check for `sdfat_getattr` from 4.11 to 4.4 *(ID: [523178](https://review.lineageos.org/c/523178))*
 - **[LineageOS/android_kernel_qcom_msm8998]** statx: Add a system call to make enhanced file info available *(ID: [523173](https://review.lineageos.org/c/523173))*
 - **[LineageOS/android_kernel_xiaomi_sm8550-modules]** qcom: camera: Add ishtar support from sheng-u-oss *(ID: [523210](https://review.lineageos.org/c/523210))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Support ois firmware download on sem1217s and rumbas4h *(ID: [523209](https://review.lineageos.org/c/523209))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add support for different ois pkt download *(ID: [523208](https://review.lineageos.org/c/523208))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add parklens functionality to actuator module *(ID: [523207](https://review.lineageos.org/c/523207))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add M1 csiphy support *(ID: [523206](https://review.lineageos.org/c/523206))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** audio-kernel: Add support for ishtar *(ID: [523205](https://review.lineageos.org/c/523205))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-devicetrees]** qcom: ishtar: Move to new xiaomi-touch driver *(ID: [523204](https://review.lineageos.org/c/523204))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-devicetrees]** display: Correct M1 physical panel dimensions *(ID: [523203](https://review.lineageos.org/c/523203))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-devicetrees]** qcom: Add support for Xiaomi 13 Ultra *(ID: [523202](https://review.lineageos.org/c/523202))*
-- **[LineageOS/android_kernel_xiaomi_sm8550]** ishtar: Add ishtar kernel support *(ID: [523200](https://review.lineageos.org/c/523200))*
 
 </details>
 
