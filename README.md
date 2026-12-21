@@ -1,22 +1,25 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-20-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-21-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (233)
+## 🚨 Parches Críticos Detectados (228)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: exynos2100: clean up unused configs *(ID: [523240](https://review.lineageos.org/c/523240))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
+- **[LineageOS/android_hardware_xiaomi]** sepolicy: atv: Quiet the systemcontrol backlight probe *(ID: [523289](https://review.lineageos.org/c/523289))*
+- **[LineageOS/android_kernel_motorola_mt6765]** Input: touchscreen: Remove tpd touch resolution override *(ID: [523288](https://review.lineageos.org/c/523288))*
+- **[LineageOS/android_hardware_mainline_common]** mainline/common: interfaces/audio/mainline: Probe HDMI PCM on connection *(ID: [523252](https://review.lineageos.org/c/523252))*
 - **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Use home screen label style in app drawer only mode *(ID: [522878](https://review.lineageos.org/c/522878))*
 - **[LineageOS/android_packages_apps_Launcher3]** Launcher3: Fix side margin on landscape devices without a cutout *(ID: [522874](https://review.lineageos.org/c/522874))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: exynos2100: clean up unused configs *(ID: [523240](https://review.lineageos.org/c/523240))*
 - **[LineageOS/android_kernel_xiaomi_sm6125]** input: touchscreen: focaltech_touch_f9s: Enable pinctrl support *(ID: [523258](https://review.lineageos.org/c/523258))*
-- **[LineageOS/android_hardware_mainline_common]** mainline/common: interfaces/audio/mainline: Probe HDMI PCM on connection *(ID: [523252](https://review.lineageos.org/c/523252))*
 - **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: send isoc frames as full requests again *(ID: [523274](https://review.lineageos.org/c/523274))*
 - **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: use vmalloc videobuf2 buffers *(ID: [523273](https://review.lineageos.org/c/523273))*
 - **[LineageOS/android_kernel_qcom_sm8350]** usb: gadget: uvc: clear the sg fields of zero length requests *(ID: [523272](https://review.lineageos.org/c/523272))*
@@ -39,17 +42,16 @@
 - **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: add trace of enqueued and completed requests *(ID: [428896](https://review.lineageos.org/c/428896))*
 - **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set nbuffers to minimum STREAMING_MIN_BUFFERS in uvc_queue_setup *(ID: [428895](https://review.lineageos.org/c/428895))*
 - **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set req_length based on payload by nreqs instead of req_size *(ID: [428894](https://review.lineageos.org/c/428894))*
-- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: set req_size and n_requests based on the frame interval *(ID: [428893](https://review.lineageos.org/c/428893))*
-- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: add g_parm and s_parm for frame interval *(ID: [428892](https://review.lineageos.org/c/428892))*
-- **[LineageOS/android_kernel_qcom_sm8350]** FROMGIT: usb: gadget: uvc: rework to enqueue in pump worker from encoded queue *(ID: [428891](https://review.lineageos.org/c/428891))*
 
 </details>
 
-## 📱 Línea Motorola Activa (83)
+## 📱 Línea Motorola Activa (85)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
+- **[LineageOS/android_kernel_motorola_mt6765]** Input: touchscreen: Remove tpd touch resolution override *(ID: [523288](https://review.lineageos.org/c/523288))*
 - **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: modules: Load new qcom_pdr_msg *(ID: [522786](https://review.lineageos.org/c/522786))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Build MotoActions *(ID: [519516](https://review.lineageos.org/c/519516))*
 - **[LineageOS/android_device_motorola_sm6125-common]** sm6125-common: Use legacy libion implementation *(ID: [519462](https://review.lineageos.org/c/519462))*
@@ -78,8 +80,6 @@
 - **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Undo audio aidl entanglement *(ID: [509488](https://review.lineageos.org/c/509488))*
 - **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Shim prebuilt libaudioserviceexampleimpl *(ID: [509487](https://review.lineageos.org/c/509487))*
 - **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Enable IHalAdapterVendorExtension (IHAVE) *(ID: [509486](https://review.lineageos.org/c/509486))*
-- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Depend on android.hardware.graphics.common-V7 *(ID: [509485](https://review.lineageos.org/c/509485))*
-- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Remove libqtigefar from dependency check *(ID: [509484](https://review.lineageos.org/c/509484))*
 
 </details>
 
