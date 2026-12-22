@@ -7,56 +7,60 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (199)
+## 🚨 Parches Críticos Detectados (227)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_device_retroidpocket_cq7790s-common]** cq7790s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [522802](https://review.lineageos.org/c/522802))*
-- **[LineageOS/android_hardware_oplus]** vibrator: richtap: Add support for legacy RichTap blobs *(ID: [517480](https://review.lineageos.org/c/517480))*
-- **[LineageOS/android_hardware_anbernic]** sensors: Add sub-HAL wrapper rotating sensor axes *(ID: [523566](https://review.lineageos.org/c/523566))*
-- **[LineageOS/android_hardware_anbernic]** anbernic: packages: Initial AnbernicParts app skeleton *(ID: [523565](https://review.lineageos.org/c/523565))*
-- **[LineageOS/android_hardware_anbernic]** overlay: Disable internal display desktop mode *(ID: [523560](https://review.lineageos.org/c/523560))*
-- **[LineageOS/android_hardware_anbernic]** anbernic: Import common lineage overlays *(ID: [523559](https://review.lineageos.org/c/523559))*
-- **[LineageOS/android_hardware_anbernic]** anbernic: Import common overlays *(ID: [523558](https://review.lineageos.org/c/523558))*
-- **[LineageOS/android_hardware_anbernic]** anbernic: Add pre-commit workflow from hw/oplus *(ID: [523557](https://review.lineageos.org/c/523557))*
-- **[LineageOS/android_hardware_anbernic]** overlay: Use a full-screen AppDrawer for SecondaryDisplayLauncher *(ID: [523564](https://review.lineageos.org/c/523564))*
-- **[LineageOS/android_hardware_anbernic]** overlay: Add DualScreenFrameworksResCommon *(ID: [523563](https://review.lineageos.org/c/523563))*
-- **[LineageOS/android_hardware_anbernic]** overlay: Override default launcher workspace *(ID: [523562](https://review.lineageos.org/c/523562))*
-- **[LineageOS/android_hardware_anbernic]** overlay: Default Trebuchet to fixed landscape mode *(ID: [523561](https://review.lineageos.org/c/523561))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: exynos9x: remove unused default CSC HW scaler *(ID: [523546](https://review.lineageos.org/c/523546))*
-- **[LineageOS/android_device_nothing_Pong]** Pong: Fix Wi-Fi controller TX levels array *(ID: [523418](https://review.lineageos.org/c/523418))*
-- **[LineageOS/android_device_nothing_Pong]** Pong: Fix dynamic partitions group size *(ID: [523387](https://review.lineageos.org/c/523387))*
-- **[LineageOS/android_kernel_motorola_sm8550]** Merge branch 'lineage-21' of github.com:LineageOS/android_kernel_qcom_sm8550 into HEAD *(ID: [523532](https://review.lineageos.org/c/523532))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Restore the Sym navigation layer and num lock *(ID: [523530](https://review.lineageos.org/c/523530))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Fix suspend, teardown and interrupt handling *(ID: [523529](https://review.lineageos.org/c/523529))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Power off the 1.8V and 2.8V rails on suspend *(ID: [523527](https://review.lineageos.org/c/523527))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Add a D-pad mode for touchpads *(ID: [523305](https://review.lineageos.org/c/523305))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Add a trackpad scroll mode *(ID: [523111](https://review.lineageos.org/c/523111))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Report the trackpad through its own input devices *(ID: [523110](https://review.lineageos.org/c/523110))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Switch trackpad modes through sysfs *(ID: [523109](https://review.lineageos.org/c/523109))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Clean up Innolux PD035SC-01A and JDI Panorama drivers *(ID: [523106](https://review.lineageos.org/c/523106))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30_keyboard: Describe keymap with MATRIX_KEY *(ID: [523105](https://review.lineageos.org/c/523105))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Rename Zinwa LCM drivers after their panels *(ID: [523102](https://review.lineageos.org/c/523102))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Split Zinwa Q25 and P26 dts into dtsi files *(ID: [523101](https://review.lineageos.org/c/523101))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Rewrite driver as a single source file *(ID: [523099](https://review.lineageos.org/c/523099))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Clean up Zinwa Q25 and P26 device trees *(ID: [523098](https://review.lineageos.org/c/523098))*
+- **[LineageOS/android_hardware_oplus]** pre-commit: Add sepolicy-contexts-format check *(ID: [523693](https://review.lineageos.org/c/523693))*
+- **[LineageOS/android_kernel_fairphone_sm7635-modules]** touch-drivers: eswin_touch: Reset ic_fe_cnt when starting the heartbeat *(ID: [523692](https://review.lineageos.org/c/523692))*
+- **[LineageOS/android_hardware_motorola]** pre-commit: Add sepolicy-contexts-format check *(ID: [523519](https://review.lineageos.org/c/523519))*
+- **[LineageOS/android_kernel_fairphone_sm7635-modules]** touch-drivers: eswin_touch: Do not block panel events on pending power work *(ID: [523691](https://review.lineageos.org/c/523691))*
+- **[LineageOS/android_kernel_fairphone_sm7635-modules]** touch-drivers: eswin_touch: Enter suspend in LP mode *(ID: [523690](https://review.lineageos.org/c/523690))*
+- **[LineageOS/android_kernel_fairphone_sm7635-modules]** touch-drivers: eswin_touch: Resume on early resume notification *(ID: [523689](https://review.lineageos.org/c/523689))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox touchscreen nodes *(ID: [523687](https://review.lineageos.org/c/523687))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox power supply nodes *(ID: [523686](https://review.lineageos.org/c/523686))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label secondary DSI panel nodes *(ID: [523685](https://review.lineageos.org/c/523685))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox wakeups *(ID: [523688](https://review.lineageos.org/c/523688))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement IRadioIms V4 service *(ID: [523682](https://review.lineageos.org/c/523682))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Add ImsChannel bridge for Samsung imsd IPC *(ID: [523681](https://review.lineageos.org/c/523681))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Declare IRadioIms V4 in VINTF manifest *(ID: [523684](https://review.lineageos.org/c/523684))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate and dispatch all signal threshold criteria *(ID: [523677](https://review.lineageos.org/c/523677))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Register IRadioIms in RadioSlot and build *(ID: [523683](https://review.lineageos.org/c/523683))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement SIM phonebook requests and indications *(ID: [523668](https://review.lineageos.org/c/523668))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Add Samsung IMS RIL structs and IPC constants *(ID: [523680](https://review.lineageos.org/c/523680))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate EUTRAN channels in RadioAccessSpecifier *(ID: [523679](https://review.lineageos.org/c/523679))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate thresholds in setLinkCapacityReportingCriteria *(ID: [523676](https://review.lineageos.org/c/523676))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate NetworkScanRequest ranges in startNetworkScan *(ID: [523678](https://review.lineageos.org/c/523678))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Guard VendorRil dispatch against null function table *(ID: [523671](https://review.lineageos.org/c/523671))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate modemId in setPreferredDataModem *(ID: [523675](https://review.lineageos.org/c/523675))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Return empty list from getSimultaneousCallingSupport *(ID: [523674](https://review.lineageos.org/c/523674))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Create secradio cache directory on post-fs-data *(ID: [523672](https://review.lineageos.org/c/523672))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement setUiccSubscription *(ID: [523666](https://review.lineageos.org/c/523666))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement RIL_ReadPacketBytes via sysfs *(ID: [523673](https://review.lineageos.org/c/523673))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: End voice audio session on call state reset *(ID: [523670](https://review.lineageos.org/c/523670))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Handle radioCapabilityIndication unsolicited event *(ID: [523664](https://review.lineageos.org/c/523664))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Post vendor configuration off indication thread *(ID: [523669](https://review.lineageos.org/c/523669))*
 
 </details>
 
-## 📱 Línea Motorola Activa (7)
+## 📱 Línea Motorola Activa (11)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_kernel_motorola_sm8550]** Merge branch 'lineage-21' of github.com:LineageOS/android_kernel_qcom_sm8550 into HEAD *(ID: [523532](https://review.lineageos.org/c/523532))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Sort *_contexts files *(ID: [523518](https://review.lineageos.org/c/523518))*
 - **[LineageOS/android_hardware_motorola]** pre-commit: Add sepolicy-contexts-format check *(ID: [523519](https://review.lineageos.org/c/523519))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox touchscreen nodes *(ID: [523687](https://review.lineageos.org/c/523687))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox power supply nodes *(ID: [523686](https://review.lineageos.org/c/523686))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label secondary DSI panel nodes *(ID: [523685](https://review.lineageos.org/c/523685))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox wakeups *(ID: [523688](https://review.lineageos.org/c/523688))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Use macros where possible *(ID: [522585](https://review.lineageos.org/c/522585))*
+- **[LineageOS/android_kernel_motorola_sm8550]** Merge branch 'lineage-21' of github.com:LineageOS/android_kernel_qcom_sm8550 into HEAD *(ID: [523532](https://review.lineageos.org/c/523532))*
 - **[LineageOS/android_device_motorola_fogo]** fogo: Migrate to MotoEuicc *(ID: [468415](https://review.lineageos.org/c/468415))*
 - **[LineageOS/android_device_motorola_fogos]** fogos: Migrate to MotoEuicc *(ID: [468416](https://review.lineageos.org/c/468416))*
 - **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Raise GPU min freq in the blair scroll boost *(ID: [523437](https://review.lineageos.org/c/523437))*
-- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
 
 </details>
 
