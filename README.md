@@ -7,49 +7,59 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (175)
+## 🚨 Parches Críticos Detectados (162)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_samsung_exynos850]** scsc: Defer forward beacon abort on resume to device_wq *(ID: [523803](https://review.lineageos.org/c/523803))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Backport fake encoder source handling *(ID: [518695](https://review.lineageos.org/c/518695))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** drivers: mfc: Implement IOCTL for getting real-time priority *(ID: [518694](https://review.lineageos.org/c/518694))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** mfc: Add support for c2 *(ID: [512998](https://review.lineageos.org/c/512998))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** arm64: exynos9820*_defconfig: Enable CONFIG_SECURITYFS *(ID: [512634](https://review.lineageos.org/c/512634))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** mali: Disable duplicate __poll_t type definition *(ID: [512662](https://review.lineageos.org/c/512662))*
-- **[LineageOS/android_kernel_samsung_exynos9820]** Merge remote-tracking branch 'phoenix/android-4.14-phoenix' into lineage-24.0 *(ID: [512406](https://review.lineageos.org/c/512406))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: configs: Remove nicepool_defconfig *(ID: [522452](https://review.lineageos.org/c/522452))*
-- **[LineageOS/android_device_essential_gem]** gem: overlay: Fixed status bar glitch for apps that access internal resource dimen *(ID: [518730](https://review.lineageos.org/c/518730))*
-- **[LineageOS/android_device_fairphone_FP6]** FP6: rootdir: Fix camera access to OIS focus drift node *(ID: [523795](https://review.lineageos.org/c/523795))*
-- **[LineageOS/android_kernel_fairphone_sm7635-devicetrees]** ARM: dts: msm: Set the default brightness for FP6 *(ID: [523794](https://review.lineageos.org/c/523794))*
-- **[LineageOS/android_kernel_fairphone_sm7635-devicetrees]** ARM: dts: msm: Raise the brightness scale to 8191 for FP6 *(ID: [523793](https://review.lineageos.org/c/523793))*
-- **[LineageOS/android_kernel_fairphone_sm7635-devicetrees]** ARM: dts: msm: Lower the maximum backlight level for FP6 *(ID: [523792](https://review.lineageos.org/c/523792))*
+- **[LineageOS/android_hardware_amlogic]** pre-commit: Enable clang-format *(ID: [523884](https://review.lineageos.org/c/523884))*
+- **[LineageOS/android_hardware_amlogic]** Introduce pre-commit & GitHub Actions for it *(ID: [523883](https://review.lineageos.org/c/523883))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** treewide: Point to sg6275p *(ID: [523881](https://review.lineageos.org/c/523881))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add fan and thermal zones *(ID: [523880](https://review.lineageos.org/c/523880))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add haptic *(ID: [523879](https://review.lineageos.org/c/523879))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add joystick *(ID: [523878](https://review.lineageos.org/c/523878))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add leds *(ID: [523877](https://review.lineageos.org/c/523877))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add gpio-keys *(ID: [523876](https://review.lineageos.org/c/523876))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add audio *(ID: [523875](https://review.lineageos.org/c/523875))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add display *(ID: [523874](https://review.lineageos.org/c/523874))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds skeleton *(ID: [523873](https://review.lineageos.org/c/523873))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: Initial skeleton *(ID: [523872](https://review.lineageos.org/c/523872))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** qcom: Clean up pmxr2230 pwm *(ID: [523871](https://review.lineageos.org/c/523871))*
 - **[LineageOS/android_kernel_fairphone_sm7635-devicetrees]** Revert "[FPS-3248][display] Fix the issue that AOD screen flickers and is more brighter[2/2]" *(ID: [523791](https://review.lineageos.org/c/523791))*
+- **[LineageOS/android_kernel_qcom_sm8650-modules]** qcacld-3.0: Allow SAP in MCC if gWlanMccToSccSwitchMode=6 *(ID: [523862](https://review.lineageos.org/c/523862))*
+- **[LineageOS/android_device_fairphone_FP6]** FP6: rootdir: Fix camera access to OIS focus drift node *(ID: [523795](https://review.lineageos.org/c/523795))*
+- **[LineageOS/android_device_oneplus_lexus]** fixup! lexus: Expose ultra high resolution camera sizes *(ID: [523778](https://review.lineageos.org/c/523778))*
+- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: Backport frozen notification support *(ID: [523306](https://review.lineageos.org/c/523306))*
 - **[LineageOS/android_kernel_fairphone_sm7635-modules]** disp: msm: sde: Revert stock's backlight curve mapping *(ID: [523790](https://review.lineageos.org/c/523790))*
 - **[LineageOS/android_kernel_fairphone_sm7635-modules]** disp: msm: dsi: Add qcom,mdss-brightness-default-level property *(ID: [523789](https://review.lineageos.org/c/523789))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Use macros where possible *(ID: [522585](https://review.lineageos.org/c/522585))*
-- **[LineageOS/android_device_oneplus_lexus]** fixup! lexus: Expose ultra high resolution camera sizes *(ID: [523778](https://review.lineageos.org/c/523778))*
-- **[LineageOS/android_device_oneplus_lexus]** fixup! lexus: Ship camera media profiles for cliffs variants *(ID: [518795](https://review.lineageos.org/c/518795))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** core: Run the oplus record algorithm on fast record streams *(ID: [523772](https://review.lineageos.org/c/523772))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** core: Run the oplus record algorithm on PCM record streams *(ID: [523771](https://review.lineageos.org/c/523771))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** platform: Pass the screen rotation to the oplus PAL *(ID: [523770](https://review.lineageos.org/c/523770))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** core: Pass the audio mode and voice capture state to the oplus PAL *(ID: [523769](https://review.lineageos.org/c/523769))*
-- **[LineageOS/android_vendor_qcom_opensource_arpal-lx]** pal: Fix the oplus default battery voltage *(ID: [523762](https://review.lineageos.org/c/523762))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [520008](https://review.lineageos.org/c/520008))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [520007](https://review.lineageos.org/c/520007))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Remove unused state_mutex *(ID: [520006](https://review.lineageos.org/c/520006))*
-- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Import double tap control from ilitek_v3_mmi *(ID: [520005](https://review.lineageos.org/c/520005))*
-- **[LineageOS/android_kernel_motorola_sm6375]** arm64: dts: corfur: Drop touchscreen class entry names *(ID: [520004](https://review.lineageos.org/c/520004))*
-- **[LineageOS/android_kernel_motorola_sm6375]** treewide: Setup inline build for corfur modules *(ID: [515376](https://review.lineageos.org/c/515376))*
+- **[LineageOS/android_kernel_google_gs-6.12_google-modules]** Import kernel-muzel-16938699 changes *(ID: [523853](https://review.lineageos.org/c/523853))*
+- **[LineageOS/android_kernel_google_gs-6.1_google-modules]** Import kernel-stallion-16778608 changes *(ID: [523846](https://review.lineageos.org/c/523846))*
+- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Use home screen label style in app drawer only mode *(ID: [522878](https://review.lineageos.org/c/522878))*
+- **[LineageOS/android_packages_apps_Launcher3]** Launcher3: Fix side margin on landscape devices without a cutout *(ID: [522874](https://review.lineageos.org/c/522874))*
+- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import SM5714 MFD, charger, fuelgauge, MUIC, PDIC, and FLED drivers *(ID: [518895](https://review.lineageos.org/c/518895))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Restore the Sym navigation layer and num lock *(ID: [523530](https://review.lineageos.org/c/523530))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Fix suspend, teardown and interrupt handling *(ID: [523529](https://review.lineageos.org/c/523529))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Power off the 1.8V and 2.8V rails on suspend *(ID: [523527](https://review.lineageos.org/c/523527))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Add a D-pad mode for touchpads *(ID: [523305](https://review.lineageos.org/c/523305))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
 
 </details>
 
-## 📱 Línea Motorola Activa (93)
+## 📱 Línea Motorola Activa (102)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_ibiza]** ibiza: Enable fingerprint swipe gesture *(ID: [523859](https://review.lineageos.org/c/523859))*
+- **[LineageOS/android_device_motorola_miami]** miami: Add notification LED support *(ID: [523858](https://review.lineageos.org/c/523858))*
+- **[LineageOS/android_device_motorola_denver]** denver: Add notification LED support *(ID: [523857](https://review.lineageos.org/c/523857))*
+- **[LineageOS/android_device_motorola_denver]** denver: Enable fingerprint swipe gesture *(ID: [523856](https://review.lineageos.org/c/523856))*
+- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [523852](https://review.lineageos.org/c/523852))*
+- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Use the AW882xx voice profile for speaker calls *(ID: [523851](https://review.lineageos.org/c/523851))*
+- **[LineageOS/android_device_motorola_corfur]** corfur: Enable fingerprint swipe gesture *(ID: [523850](https://review.lineageos.org/c/523850))*
+- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Add notification LED support" *(ID: [523849](https://review.lineageos.org/c/523849))*
+- **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [523848](https://review.lineageos.org/c/523848))*
+- **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Use the AW882xx voice profile for speaker calls *(ID: [523847](https://review.lineageos.org/c/523847))*
 - **[LineageOS/android_hardware_motorola]** sepolicy: Use macros where possible *(ID: [522585](https://review.lineageos.org/c/522585))*
 - **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [520008](https://review.lineageos.org/c/520008))*
 - **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [520007](https://review.lineageos.org/c/520007))*
@@ -70,16 +80,6 @@
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Commonize default refresh rate *(ID: [523755](https://review.lineageos.org/c/523755))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523754](https://review.lineageos.org/c/523754))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Update init scripts *(ID: [523753](https://review.lineageos.org/c/523753))*
-- **[LineageOS/android_device_motorola_ibiza]** ibiza: Align audio props with stock *(ID: [523752](https://review.lineageos.org/c/523752))*
-- **[LineageOS/android_device_motorola_ibiza]** ibiza: Rework SurfaceFlinger props *(ID: [523751](https://review.lineageos.org/c/523751))*
-- **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Commonize default refresh rate *(ID: [523750](https://review.lineageos.org/c/523750))*
-- **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523749](https://review.lineageos.org/c/523749))*
-- **[LineageOS/android_device_motorola_rhodep]** rhodep: Align audio props with stock *(ID: [523748](https://review.lineageos.org/c/523748))*
-- **[LineageOS/android_device_motorola_rhodep]** rhodep: Rework SurfaceFlinger props *(ID: [523747](https://review.lineageos.org/c/523747))*
-- **[LineageOS/android_device_motorola_milanf]** milanf: overlay: Commonize default refresh rate *(ID: [523746](https://review.lineageos.org/c/523746))*
-- **[LineageOS/android_device_motorola_milanf]** milanf: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523745](https://review.lineageos.org/c/523745))*
-- **[LineageOS/android_device_motorola_milanf]** milanf: Align audio props with stock *(ID: [523744](https://review.lineageos.org/c/523744))*
-- **[LineageOS/android_device_motorola_milanf]** milanf: Rework SurfaceFlinger props *(ID: [523743](https://review.lineageos.org/c/523743))*
 
 </details>
 
