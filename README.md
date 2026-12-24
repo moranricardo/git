@@ -1,55 +1,56 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-23-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-24-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (162)
+## 🚨 Parches Críticos Detectados (186)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_amlogic]** pre-commit: Enable clang-format *(ID: [523884](https://review.lineageos.org/c/523884))*
-- **[LineageOS/android_hardware_amlogic]** Introduce pre-commit & GitHub Actions for it *(ID: [523883](https://review.lineageos.org/c/523883))*
+- **[LineageOS/android_hardware_anbernic]** sensors: Add sub-HAL wrapper rotating sensor axes *(ID: [523566](https://review.lineageos.org/c/523566))*
+- **[LineageOS/android_hardware_lineage_compat]** libgui: Update shim symbols for android-17.0.0_r2 *(ID: [522738](https://review.lineageos.org/c/522738))*
+- **[LineageOS/android_kernel_osom_sm8350]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523929](https://review.lineageos.org/c/523929))*
+- **[LineageOS/android_kernel_razer_sg8175p]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523928](https://review.lineageos.org/c/523928))*
+- **[LineageOS/android_kernel_oneplus_sm8350]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523927](https://review.lineageos.org/c/523927))*
+- **[LineageOS/android_kernel_motorola_sm6375]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523926](https://review.lineageos.org/c/523926))*
+- **[LineageOS/android_kernel_shift_qcm6490]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523925](https://review.lineageos.org/c/523925))*
+- **[LineageOS/android_kernel_fairphone_qcm6490]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523924](https://review.lineageos.org/c/523924))*
+- **[LineageOS/android_kernel_amlogic_kernel-5.15]** arm64: Fix suspend context hashing for legacy SM1 firmware *(ID: [523918](https://review.lineageos.org/c/523918))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** clocksource: meson_bc_timer: Adapt to 5.15 *(ID: [523922](https://review.lineageos.org/c/523922))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** clocksource: Import meson_bc_timer from 4.9 *(ID: [523921](https://review.lineageos.org/c/523921))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** rtc: meson-vrtc: Optionally pass the time to the SCP on suspend *(ID: [523920](https://review.lineageos.org/c/523920))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** mailbox: pl-old: Support the legacy SCPI command header *(ID: [523919](https://review.lineageos.org/c/523919))*
+- **[LineageOS/android_hardware_amlogic]** gatekeeper: Port to the Amlogic OP-TEE gatekeeper TA *(ID: [523902](https://review.lineageos.org/c/523902))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Add Android blueprint *(ID: [523901](https://review.lineageos.org/c/523901))*
+- **[LineageOS/android_hardware_amlogic]** gatekeeper: Import trusty gatekeeper from AOSP *(ID: [523897](https://review.lineageos.org/c/523897))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Add Amlogic data pipe extension *(ID: [523900](https://review.lineageos.org/c/523900))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Import from OP-TEE optee_client 2.4.0 *(ID: [523898](https://review.lineageos.org/c/523898))*
+- **[LineageOS/android_hardware_amlogic]** libteec: refactor _dprintf() *(ID: [523899](https://review.lineageos.org/c/523899))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-modules]** treewide: Point to anbernic sg6275p *(ID: [523896](https://review.lineageos.org/c/523896))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** include: uapi: videodev2: Fix time.h path *(ID: [523893](https://review.lineageos.org/c/523893))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: clk: qcom: qcc-cliffs: Add changes for fan *(ID: [523892](https://review.lineageos.org/c/523892))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: input: Add anbernic-joystick *(ID: [523891](https://review.lineageos.org/c/523891))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** arch: arm64: configs: vendor: Add anbernic defconfig *(ID: [523890](https://review.lineageos.org/c/523890))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add secondary client slots *(ID: [523889](https://review.lineageos.org/c/523889))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add joystick client *(ID: [523888](https://review.lineageos.org/c/523888))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add lights client *(ID: [523887](https://review.lineageos.org/c/523887))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** treewide: Point to sg6275p *(ID: [523886](https://review.lineageos.org/c/523886))*
 - **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** treewide: Point to sg6275p *(ID: [523881](https://review.lineageos.org/c/523881))*
 - **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add fan and thermal zones *(ID: [523880](https://review.lineageos.org/c/523880))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add haptic *(ID: [523879](https://review.lineageos.org/c/523879))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add joystick *(ID: [523878](https://review.lineageos.org/c/523878))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add leds *(ID: [523877](https://review.lineageos.org/c/523877))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add gpio-keys *(ID: [523876](https://review.lineageos.org/c/523876))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add audio *(ID: [523875](https://review.lineageos.org/c/523875))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add display *(ID: [523874](https://review.lineageos.org/c/523874))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds skeleton *(ID: [523873](https://review.lineageos.org/c/523873))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: Initial skeleton *(ID: [523872](https://review.lineageos.org/c/523872))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** qcom: Clean up pmxr2230 pwm *(ID: [523871](https://review.lineageos.org/c/523871))*
-- **[LineageOS/android_kernel_fairphone_sm7635-devicetrees]** Revert "[FPS-3248][display] Fix the issue that AOD screen flickers and is more brighter[2/2]" *(ID: [523791](https://review.lineageos.org/c/523791))*
-- **[LineageOS/android_kernel_qcom_sm8650-modules]** qcacld-3.0: Allow SAP in MCC if gWlanMccToSccSwitchMode=6 *(ID: [523862](https://review.lineageos.org/c/523862))*
-- **[LineageOS/android_device_fairphone_FP6]** FP6: rootdir: Fix camera access to OIS focus drift node *(ID: [523795](https://review.lineageos.org/c/523795))*
-- **[LineageOS/android_device_oneplus_lexus]** fixup! lexus: Expose ultra high resolution camera sizes *(ID: [523778](https://review.lineageos.org/c/523778))*
-- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: Backport frozen notification support *(ID: [523306](https://review.lineageos.org/c/523306))*
-- **[LineageOS/android_kernel_fairphone_sm7635-modules]** disp: msm: sde: Revert stock's backlight curve mapping *(ID: [523790](https://review.lineageos.org/c/523790))*
-- **[LineageOS/android_kernel_fairphone_sm7635-modules]** disp: msm: dsi: Add qcom,mdss-brightness-default-level property *(ID: [523789](https://review.lineageos.org/c/523789))*
-- **[LineageOS/android_kernel_google_gs-6.12_google-modules]** Import kernel-muzel-16938699 changes *(ID: [523853](https://review.lineageos.org/c/523853))*
-- **[LineageOS/android_kernel_google_gs-6.1_google-modules]** Import kernel-stallion-16778608 changes *(ID: [523846](https://review.lineageos.org/c/523846))*
-- **[LineageOS/android_packages_apps_Launcher3]** fixup! Launcher3: Use home screen label style in app drawer only mode *(ID: [522878](https://review.lineageos.org/c/522878))*
-- **[LineageOS/android_packages_apps_Launcher3]** Launcher3: Fix side margin on landscape devices without a cutout *(ID: [522874](https://review.lineageos.org/c/522874))*
-- **[LineageOS/android_kernel_samsung_exynos850]** drivers: Import SM5714 MFD, charger, fuelgauge, MUIC, PDIC, and FLED drivers *(ID: [518895](https://review.lineageos.org/c/518895))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Restore the Sym navigation layer and num lock *(ID: [523530](https://review.lineageos.org/c/523530))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Fix suspend, teardown and interrupt handling *(ID: [523529](https://review.lineageos.org/c/523529))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Power off the 1.8V and 2.8V rails on suspend *(ID: [523527](https://review.lineageos.org/c/523527))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Add a D-pad mode for touchpads *(ID: [523305](https://review.lineageos.org/c/523305))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
 
 </details>
 
-## 📱 Línea Motorola Activa (102)
+## 📱 Línea Motorola Activa (103)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_kernel_motorola_sm6375]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523926](https://review.lineageos.org/c/523926))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Enable fingerprint swipe gesture *(ID: [523859](https://review.lineageos.org/c/523859))*
 - **[LineageOS/android_device_motorola_miami]** miami: Add notification LED support *(ID: [523858](https://review.lineageos.org/c/523858))*
 - **[LineageOS/android_device_motorola_denver]** denver: Add notification LED support *(ID: [523857](https://review.lineageos.org/c/523857))*
@@ -79,7 +80,6 @@
 - **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Rework SurfaceFlinger props *(ID: [523756](https://review.lineageos.org/c/523756))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Commonize default refresh rate *(ID: [523755](https://review.lineageos.org/c/523755))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523754](https://review.lineageos.org/c/523754))*
-- **[LineageOS/android_device_motorola_ibiza]** ibiza: Update init scripts *(ID: [523753](https://review.lineageos.org/c/523753))*
 
 </details>
 
