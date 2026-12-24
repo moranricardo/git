@@ -7,12 +7,25 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (186)
+## 🚨 Parches Críticos Detectados (193)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_anbernic]** sensors: Add sub-HAL wrapper rotating sensor axes *(ID: [523566](https://review.lineageos.org/c/523566))*
+- **[LineageOS/android_hardware_qcom_audio-ar]** hal: Include <memory> explicitly *(ID: [523957](https://review.lineageos.org/c/523957))*
+- **[LineageOS/android_hardware_qcom_display]** display: Include <mutex> explicitly *(ID: [523528](https://review.lineageos.org/c/523528))*
+- **[LineageOS/android_kernel_samsung_sm7325]** sm7325: arm64: dts: a73xq: fix battery_full_capacity and ttf_capacity values *(ID: [523953](https://review.lineageos.org/c/523953))*
+- **[LineageOS/android_kernel_samsung_sm7325]** sm7325: techpack: audio: tas256x: Don't query bigdata stats on playback mute *(ID: [519940](https://review.lineageos.org/c/519940))*
+- **[LineageOS/android_hardware_xiaomi]** aidl: Add the Xiaomi face HAL *(ID: [523614](https://review.lineageos.org/c/523614))*
+- **[LineageOS/android_hardware_xiaomi]** aidl: fingerprint: Add support for fpc_fingerprint module ID *(ID: [523244](https://review.lineageos.org/c/523244))*
+- **[LineageOS/android_hardware_xiaomi]** aidl: fingerprint: Add support for fpc_fingerprint module ID *(ID: [523243](https://review.lineageos.org/c/523243))*
+- **[LineageOS/android_hardware_xiaomi]** sepolicy: Add a domain for the Xiaomi face HAL *(ID: [523615](https://review.lineageos.org/c/523615))*
+- **[LineageOS/android_device_ayn_cq8725s-common]** cq7790s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [523952](https://review.lineageos.org/c/523952))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add fan and thermal zones *(ID: [523880](https://review.lineageos.org/c/523880))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add haptic *(ID: [523879](https://review.lineageos.org/c/523879))*
+- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add joystick *(ID: [523878](https://review.lineageos.org/c/523878))*
+- **[LineageOS/android_system_tools_dtbtool]** merge_dtbs: Process device trees in a fixed order *(ID: [523939](https://review.lineageos.org/c/523939))*
+- **[LineageOS/android_external_dtc]** dtc: Fix build with kernel platform *(ID: [522750](https://review.lineageos.org/c/522750))*
 - **[LineageOS/android_hardware_lineage_compat]** libgui: Update shim symbols for android-17.0.0_r2 *(ID: [522738](https://review.lineageos.org/c/522738))*
 - **[LineageOS/android_kernel_osom_sm8350]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523929](https://review.lineageos.org/c/523929))*
 - **[LineageOS/android_kernel_razer_sg8175p]** Merge remote-tracking branch 'sm8350/lineage-20' into lineage-24.0 *(ID: [523928](https://review.lineageos.org/c/523928))*
@@ -29,19 +42,6 @@
 - **[LineageOS/android_hardware_amlogic]** libteec: Add Android blueprint *(ID: [523901](https://review.lineageos.org/c/523901))*
 - **[LineageOS/android_hardware_amlogic]** gatekeeper: Import trusty gatekeeper from AOSP *(ID: [523897](https://review.lineageos.org/c/523897))*
 - **[LineageOS/android_hardware_amlogic]** libteec: Add Amlogic data pipe extension *(ID: [523900](https://review.lineageos.org/c/523900))*
-- **[LineageOS/android_hardware_amlogic]** libteec: Import from OP-TEE optee_client 2.4.0 *(ID: [523898](https://review.lineageos.org/c/523898))*
-- **[LineageOS/android_hardware_amlogic]** libteec: refactor _dprintf() *(ID: [523899](https://review.lineageos.org/c/523899))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-modules]** treewide: Point to anbernic sg6275p *(ID: [523896](https://review.lineageos.org/c/523896))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** include: uapi: videodev2: Fix time.h path *(ID: [523893](https://review.lineageos.org/c/523893))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: clk: qcom: qcc-cliffs: Add changes for fan *(ID: [523892](https://review.lineageos.org/c/523892))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: input: Add anbernic-joystick *(ID: [523891](https://review.lineageos.org/c/523891))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** arch: arm64: configs: vendor: Add anbernic defconfig *(ID: [523890](https://review.lineageos.org/c/523890))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add secondary client slots *(ID: [523889](https://review.lineageos.org/c/523889))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add joystick client *(ID: [523888](https://review.lineageos.org/c/523888))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** include: qcom: panel_event_notifier: Add lights client *(ID: [523887](https://review.lineageos.org/c/523887))*
-- **[LineageOS/android_kernel_anbernic_sg6275p]** treewide: Point to sg6275p *(ID: [523886](https://review.lineageos.org/c/523886))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** treewide: Point to sg6275p *(ID: [523881](https://review.lineageos.org/c/523881))*
-- **[LineageOS/android_kernel_anbernic_sg6275p-devicetrees]** anbernic: rg dds: Add fan and thermal zones *(ID: [523880](https://review.lineageos.org/c/523880))*
 
 </details>
 
