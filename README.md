@@ -1,17 +1,24 @@
 # ⚡ Ra Pulse - Telemetría de Kernels
 
-![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-25-brightgreen)
+![Última sync](https://img.shields.io/badge/Sincronizado-2026-12-26-brightgreen)
 ![Analizados](https://img.shields.io/badge/Analizados-500-blue)
 
 > Monitor automatizado para la auditoría de parches en LineageOS y Motorola.
 
 ---
 
-## 🚨 Parches Críticos Detectados (188)
+## 🚨 Parches Críticos Detectados (181)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: s5e9925: Bump to 6.6 *(ID: [524160](https://review.lineageos.org/c/524160))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Enable FTS_PATCH_COMERR_PM *(ID: [524159](https://review.lineageos.org/c/524159))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Add FT5456U chip ids *(ID: [516105](https://review.lineageos.org/c/516105))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
+- **[LineageOS/android_hardware_ayn]** sepolicy: Allow power HAL to write to cq8725s's fts_gesture_mode *(ID: [524153](https://review.lineageos.org/c/524153))*
+- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: KEY_POWER -> KEY_WAKEUP *(ID: [524156](https://review.lineageos.org/c/524156))*
+- **[LineageOS/android_device_ayn_cq8725s-common]** cq8725s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [523952](https://review.lineageos.org/c/523952))*
 - **[LineageOS/android_kernel_qcom_sm8450]** lib: lz4: Update to upstream v1.12.0 *(ID: [524136](https://review.lineageos.org/c/524136))*
 - **[LineageOS/android_hardware_samsung_slsi-linaro_codec2]** codec2: Set EOS buffers as unused *(ID: [524063](https://review.lineageos.org/c/524063))*
 - **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: binder: Create safe versions of binder log files *(ID: [524135](https://review.lineageos.org/c/524135))*
@@ -35,39 +42,44 @@
 - **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: Binder: add TF_UPDATE_TXN to replace outdated txn *(ID: [524117](https://review.lineageos.org/c/524117))*
 - **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: binder: move structs from core file to header file *(ID: [524116](https://review.lineageos.org/c/524116))*
 - **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: switch task argument for binder_thread *(ID: [524115](https://review.lineageos.org/c/524115))*
-- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: pass desired priority by reference *(ID: [524114](https://review.lineageos.org/c/524114))*
-- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: fold common setup of node_prio *(ID: [524113](https://review.lineageos.org/c/524113))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add acquired-message feedback overlay *(ID: [517483](https://review.lineageos.org/c/517483))*
-- **[LineageOS/android_hardware_oplus]** fingerprint: Add Oplus optical fingerprint and TA engines *(ID: [517482](https://review.lineageos.org/c/517482))*
-- **[LineageOS/android_hardware_amlogic]** aidl: boot: Adapt for Amlogic devices *(ID: [524109](https://review.lineageos.org/c/524109))*
-- **[LineageOS/android_hardware_amlogic]** aidl: boot: Import boot control HAL from AOSP *(ID: [524108](https://review.lineageos.org/c/524108))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** core: Run the oplus record algorithm on record streams *(ID: [523771](https://review.lineageos.org/c/523771))*
 
 </details>
 
-## 📱 Línea Motorola Activa (18)
+## 📱 Línea Motorola Activa (65)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Commonize default refresh rate *(ID: [523750](https://review.lineageos.org/c/523750))*
+- **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523749](https://review.lineageos.org/c/523749))*
+- **[LineageOS/android_device_motorola_rhodep]** rhodep: Align audio props with stock *(ID: [523748](https://review.lineageos.org/c/523748))*
+- **[LineageOS/android_device_motorola_rhodep]** rhodep: Rework SurfaceFlinger props *(ID: [523747](https://review.lineageos.org/c/523747))*
+- **[LineageOS/android_device_motorola_milanf]** milanf: overlay: Commonize default refresh rate *(ID: [523746](https://review.lineageos.org/c/523746))*
+- **[LineageOS/android_device_motorola_milanf]** milanf: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523745](https://review.lineageos.org/c/523745))*
+- **[LineageOS/android_device_motorola_milanf]** milanf: Align audio props with stock *(ID: [523744](https://review.lineageos.org/c/523744))*
+- **[LineageOS/android_device_motorola_milanf]** milanf: Rework SurfaceFlinger props *(ID: [523743](https://review.lineageos.org/c/523743))*
+- **[LineageOS/android_device_motorola_miami]** miami: Add notification LED support *(ID: [523858](https://review.lineageos.org/c/523858))*
+- **[LineageOS/android_device_motorola_miami]** miami: overlay: Commonize default refresh rate *(ID: [523742](https://review.lineageos.org/c/523742))*
+- **[LineageOS/android_device_motorola_miami]** miami: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523741](https://review.lineageos.org/c/523741))*
+- **[LineageOS/android_device_motorola_miami]** miami: Align audio props with stock *(ID: [523740](https://review.lineageos.org/c/523740))*
+- **[LineageOS/android_device_motorola_miami]** miami: Rework SurfaceFlinger props *(ID: [523739](https://review.lineageos.org/c/523739))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: overlay: Commonize default refresh rate *(ID: [523759](https://review.lineageos.org/c/523759))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: overlay: Decommonize min & peak refresh rate toggles *(ID: [523758](https://review.lineageos.org/c/523758))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Align audio props with stock *(ID: [523757](https://review.lineageos.org/c/523757))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Rework SurfaceFlinger props *(ID: [523756](https://review.lineageos.org/c/523756))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Enable fingerprint swipe gesture *(ID: [523859](https://review.lineageos.org/c/523859))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Commonize default refresh rate *(ID: [523755](https://review.lineageos.org/c/523755))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523754](https://review.lineageos.org/c/523754))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Update init scripts *(ID: [523753](https://review.lineageos.org/c/523753))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Align audio props with stock *(ID: [523752](https://review.lineageos.org/c/523752))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Rework SurfaceFlinger props *(ID: [523751](https://review.lineageos.org/c/523751))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow MMI laser script to write calibration data *(ID: [520727](https://review.lineageos.org/c/520727))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow rmt_storage to read and write vendor RFS file *(ID: [520726](https://review.lineageos.org/c/520726))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow vendor_init_fingerprint to read vendor_proc_hw *(ID: [520725](https://review.lineageos.org/c/520725))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Allow dataservice to register factory HAL *(ID: [522210](https://review.lineageos.org/c/522210))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label the laser node for 4.14 *(ID: [520724](https://review.lineageos.org/c/520724))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label hwmon nodes and address it's denials *(ID: [520728](https://review.lineageos.org/c/520728))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label pmi632 wakeup node *(ID: [521994](https://review.lineageos.org/c/521994))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label pmi632 mmi_battery node *(ID: [520723](https://review.lineageos.org/c/520723))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Use macros where possible *(ID: [522585](https://review.lineageos.org/c/522585))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label arcfox touchscreen nodes *(ID: [523687](https://review.lineageos.org/c/523687))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label leds nodes for miami *(ID: [523965](https://review.lineageos.org/c/523965))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label leds nodes for denver *(ID: [523966](https://review.lineageos.org/c/523966))*
+- **[LineageOS/android_device_motorola_fogos]** fogos: overlay: Commonize default refresh rate *(ID: [523736](https://review.lineageos.org/c/523736))*
+- **[LineageOS/android_device_motorola_fogos]** fogos: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523735](https://review.lineageos.org/c/523735))*
+- **[LineageOS/android_device_motorola_fogos]** fogos: Align audio props with stock *(ID: [523734](https://review.lineageos.org/c/523734))*
+- **[LineageOS/android_device_motorola_fogos]** fogos: Rework SurfaceFlinger props *(ID: [523733](https://review.lineageos.org/c/523733))*
+- **[LineageOS/android_device_motorola_fogo]** fogo: overlay: Commonize default refresh rate *(ID: [523732](https://review.lineageos.org/c/523732))*
+- **[LineageOS/android_device_motorola_fogo]** fogo: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523731](https://review.lineageos.org/c/523731))*
+- **[LineageOS/android_device_motorola_fogo]** fogo: Align audio props with stock *(ID: [523730](https://review.lineageos.org/c/523730))*
 
 </details>
 
