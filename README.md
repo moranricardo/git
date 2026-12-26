@@ -7,49 +7,51 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (181)
+## 🚨 Parches Críticos Detectados (171)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: s5e9925: Bump to 6.6 *(ID: [524160](https://review.lineageos.org/c/524160))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Enable FTS_PATCH_COMERR_PM *(ID: [524159](https://review.lineageos.org/c/524159))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: Add FT5456U chip ids *(ID: [516105](https://review.lineageos.org/c/516105))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: Add Himax hxchipset touch driver *(ID: [516096](https://review.lineageos.org/c/516096))*
-- **[LineageOS/android_hardware_ayn]** sepolicy: Allow power HAL to write to cq8725s's fts_gesture_mode *(ID: [524153](https://review.lineageos.org/c/524153))*
-- **[LineageOS/android_kernel_ayn_cq8725s-modules]** touch: focaltech: KEY_POWER -> KEY_WAKEUP *(ID: [524156](https://review.lineageos.org/c/524156))*
-- **[LineageOS/android_device_ayn_cq8725s-common]** cq8725s-common: Fix WFD blobs for Android 17 libgui ABI *(ID: [523952](https://review.lineageos.org/c/523952))*
-- **[LineageOS/android_kernel_qcom_sm8450]** lib: lz4: Update to upstream v1.12.0 *(ID: [524136](https://review.lineageos.org/c/524136))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_codec2]** codec2: Set EOS buffers as unused *(ID: [524063](https://review.lineageos.org/c/524063))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: binder: Create safe versions of binder log files *(ID: [524135](https://review.lineageos.org/c/524135))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: binder: Refactor binder_node print synchronization *(ID: [524134](https://review.lineageos.org/c/524134))*
-- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: fix minimum node priority comparison *(ID: [524133](https://review.lineageos.org/c/524133))*
-- **[LineageOS/android_kernel_qcom_sm8250]** UPSTREAM: binder: Return EFAULT if we fail BINDER_ENABLE_ONEWAY_SPAM_DETECTION *(ID: [524132](https://review.lineageos.org/c/524132))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: FROMGIT: binder: add delivered_freeze to debugfs output *(ID: [524131](https://review.lineageos.org/c/524131))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: FROMGIT: binder: fix memleak of proc->delivered_freeze *(ID: [524130](https://review.lineageos.org/c/524130))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: binder: allow freeze notification for dead nodes *(ID: [524129](https://review.lineageos.org/c/524129))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: binder: fix BINDER_WORK_CLEAR_FREEZE_NOTIFICATION debug logs *(ID: [524128](https://review.lineageos.org/c/524128))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: binder: fix BINDER_WORK_FROZEN_BINDER debug logs *(ID: [524127](https://review.lineageos.org/c/524127))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: FROMGIT: binder: fix freeze UAF in binder_release_work() *(ID: [524126](https://review.lineageos.org/c/524126))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: binder: fix OOB in binder_add_freeze_work() *(ID: [524125](https://review.lineageos.org/c/524125))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: binder: fix node UAF in binder_add_freeze_work() *(ID: [524124](https://review.lineageos.org/c/524124))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: FROMGIT: binder: frozen notification binder_features flag *(ID: [524123](https://review.lineageos.org/c/524123))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: FROMGIT: binder: frozen notification *(ID: [524122](https://review.lineageos.org/c/524122))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: selftests/binderfs: add test for feature files *(ID: [524121](https://review.lineageos.org/c/524121))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: binderfs: add support for feature files *(ID: [524120](https://review.lineageos.org/c/524120))*
-- **[LineageOS/android_kernel_qcom_sm8250]** selftests: add binderfs selftests *(ID: [524119](https://review.lineageos.org/c/524119))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMLIST: binder: fix memory leaks of spam and pending work *(ID: [524118](https://review.lineageos.org/c/524118))*
-- **[LineageOS/android_kernel_qcom_sm8250]** FROMGIT: Binder: add TF_UPDATE_TXN to replace outdated txn *(ID: [524117](https://review.lineageos.org/c/524117))*
-- **[LineageOS/android_kernel_qcom_sm8250]** BACKPORT: binder: move structs from core file to header file *(ID: [524116](https://review.lineageos.org/c/524116))*
-- **[LineageOS/android_kernel_qcom_sm8250]** ANDROID: binder: switch task argument for binder_thread *(ID: [524115](https://review.lineageos.org/c/524115))*
+- **[LineageOS/android_hardware_oplus]** eSimSwitcher: Switch the SIM type on GPIO devices *(ID: [524198](https://review.lineageos.org/c/524198))*
+- **[LineageOS/android_hardware_lineage_compat]** libui: Add Motorola Rect::EMPTY_RECT compatibility shim *(ID: [524196](https://review.lineageos.org/c/524196))*
+- **[LineageOS/android_hardware_lineage_compat]** libsurface: Add libsurface compatibility library *(ID: [524197](https://review.lineageos.org/c/524197))*
+- **[LineageOS/android_hardware_amlogic]** aidl: thermal: Import thermal HAL from AOSP *(ID: [524020](https://review.lineageos.org/c/524020))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_exynos]** audiohal_comv1: Fix cellular call audio on USB headsets *(ID: [498093](https://review.lineageos.org/c/498093))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: connection: Hide hotplug while asleep *(ID: [524066](https://review.lineageos.org/c/524066))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: cec: Adapt for Amlogic devices *(ID: [524044](https://review.lineageos.org/c/524044))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: cec: Drop One Touch Play while asleep *(ID: [524065](https://review.lineageos.org/c/524065))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: connection: Adapt for Amlogic devices *(ID: [524046](https://review.lineageos.org/c/524046))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: connection: Import HDMI connection HAL from AOSP *(ID: [524045](https://review.lineageos.org/c/524045))*
+- **[LineageOS/android_hardware_amlogic]** aidl: gadget: Adapt for Amlogic devices *(ID: [524009](https://review.lineageos.org/c/524009))*
+- **[LineageOS/android_hardware_amlogic]** aidl: hdmi: cec: Import HDMI CEC HAL from AOSP *(ID: [524043](https://review.lineageos.org/c/524043))*
+- **[LineageOS/android_hardware_amlogic]** aidl: gadget: Import USB gadget HAL from AOSP *(ID: [524008](https://review.lineageos.org/c/524008))*
+- **[LineageOS/android_hardware_amlogic]** aidl: usb: Import USB HAL from AOSP *(ID: [524006](https://review.lineageos.org/c/524006))*
+- **[LineageOS/android_hardware_amlogic]** aidl: usb: Adapt for Amlogic devices *(ID: [524007](https://review.lineageos.org/c/524007))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Add Android blueprint *(ID: [523901](https://review.lineageos.org/c/523901))*
+- **[LineageOS/android_hardware_amlogic]** aidl: thermal: Adapt for Amlogic devices *(ID: [524021](https://review.lineageos.org/c/524021))*
+- **[LineageOS/android_hardware_amlogic]** aidl: gatekeeper: Port to the Amlogic OP-TEE gatekeeper TA *(ID: [523902](https://review.lineageos.org/c/523902))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Import from OP-TEE optee_client 2.4.0 *(ID: [523898](https://review.lineageos.org/c/523898))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Add Amlogic data pipe extension *(ID: [523900](https://review.lineageos.org/c/523900))*
+- **[LineageOS/android_hardware_amlogic]** libteec: refactor _dprintf() *(ID: [523899](https://review.lineageos.org/c/523899))*
+- **[LineageOS/android_hardware_amlogic]** aidl: gatekeeper: Import trusty gatekeeper from AOSP *(ID: [523897](https://review.lineageos.org/c/523897))*
+- **[LineageOS/android_hardware_amlogic]** aidl: boot: Adapt for Amlogic devices *(ID: [524109](https://review.lineageos.org/c/524109))*
+- **[LineageOS/android_hardware_amlogic]** aidl: boot: Import boot control HAL from AOSP *(ID: [524108](https://review.lineageos.org/c/524108))*
+- **[LineageOS/android_hardware_samsung]** ril: sysprop: Add libVendorSemDataProps *(ID: [524170](https://review.lineageos.org/c/524170))*
+- **[LineageOS/android_hardware_samsung]** ril: sysprop: Add libVendorSemTelephonyProps *(ID: [524171](https://review.lineageos.org/c/524171))*
+- **[LineageOS/android_hardware_samsung]** feature: Add libfloatingfeature and libsecnativefeature *(ID: [524169](https://review.lineageos.org/c/524169))*
+- **[LineageOS/android_hardware_samsung]** ril: Bring back libsecril-client *(ID: [524168](https://review.lineageos.org/c/524168))*
+- **[LineageOS/android_hardware_samsung]** audio: Add libsecaudioinfo *(ID: [524173](https://review.lineageos.org/c/524173))*
+- **[LineageOS/android_hardware_samsung]** soundbooster: Move to audio/effects directory *(ID: [524172](https://review.lineageos.org/c/524172))*
 
 </details>
 
-## 📱 Línea Motorola Activa (65)
+## 📱 Línea Motorola Activa (67)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Include <mutex> explicitly *(ID: [524199](https://review.lineageos.org/c/524199))*
+- **[LineageOS/android_device_motorola_rtwo]** rtwo: Frameworks: Tune low-lux auto-brightness curve and debounce *(ID: [506065](https://review.lineageos.org/c/506065))*
 - **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Commonize default refresh rate *(ID: [523750](https://review.lineageos.org/c/523750))*
 - **[LineageOS/android_device_motorola_rhodep]** rhodep: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523749](https://review.lineageos.org/c/523749))*
 - **[LineageOS/android_device_motorola_rhodep]** rhodep: Align audio props with stock *(ID: [523748](https://review.lineageos.org/c/523748))*
@@ -78,8 +80,6 @@
 - **[LineageOS/android_device_motorola_fogos]** fogos: Align audio props with stock *(ID: [523734](https://review.lineageos.org/c/523734))*
 - **[LineageOS/android_device_motorola_fogos]** fogos: Rework SurfaceFlinger props *(ID: [523733](https://review.lineageos.org/c/523733))*
 - **[LineageOS/android_device_motorola_fogo]** fogo: overlay: Commonize default refresh rate *(ID: [523732](https://review.lineageos.org/c/523732))*
-- **[LineageOS/android_device_motorola_fogo]** fogo: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523731](https://review.lineageos.org/c/523731))*
-- **[LineageOS/android_device_motorola_fogo]** fogo: Align audio props with stock *(ID: [523730](https://review.lineageos.org/c/523730))*
 
 </details>
 
