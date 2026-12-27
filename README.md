@@ -7,11 +7,17 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (203)
+## 🚨 Parches Críticos Detectados (195)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_hardware_ayn]** Revert "sensors: Add sub-HAL wrapper rotating sensor axes" *(ID: [524367](https://review.lineageos.org/c/524367))*
+- **[LineageOS/android_hardware_ayn]** overlay: Move common overlays to device/lineage/handheld *(ID: [524364](https://review.lineageos.org/c/524364))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: Fix multiple definition build errors *(ID: [518493](https://review.lineageos.org/c/518493))*
+- **[LineageOS/android_hardware_samsung]** AdvancedDisplay: Delete stale translations *(ID: [524356](https://review.lineageos.org/c/524356))*
+- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: cam_ois: Guard custom OIS download paths for non-FUXI/NUWA/ISHTAR *(ID: [524321](https://review.lineageos.org/c/524321))*
+- **[LineageOS/android_kernel_xelex_mt6789]** gen4m: Skip the RX wakelock for MLD queries in suspend *(ID: [524004](https://review.lineageos.org/c/524004))*
 - **[LineageOS/android_kernel_xiaomi_sm8250]** power: supply: ti: Keep the charge pump off while FCC is voted to 0 *(ID: [522039](https://review.lineageos.org/c/522039))*
 - **[LineageOS/android_device_xiaomi_sm6125-common]** sm6125-common: powerhint: Fix GPU min and max frequency defaults *(ID: [524312](https://review.lineageos.org/c/524312))*
 - **[LineageOS/android_device_xiaomi_sm6125-common]** sm6125-common: powerhint: Fix default little cluster min frequency *(ID: [524311](https://review.lineageos.org/c/524311))*
@@ -33,23 +39,18 @@
 - **[LineageOS/android_hardware_samsung]** aidl: gnss: Drop superfluous AOSP code *(ID: [512807](https://review.lineageos.org/c/512807))*
 - **[LineageOS/android_hardware_samsung]** aidl: gnss: Adapt to Samsung *(ID: [512806](https://review.lineageos.org/c/512806))*
 - **[LineageOS/android_hardware_samsung]** aidl: Import AIDL GNSS Service *(ID: [512805](https://review.lineageos.org/c/512805))*
-- **[LineageOS/android_kernel_samsung_a55x]** Revert "drivers: usb: gadget: Reset ss_monitor usb_mode" *(ID: [523253](https://review.lineageos.org/c/523253))*
 - **[LineageOS/android_kernel_samsung_a55x]** treewide: Import A556BXXUIEZJ1 Samsung OSRC changes *(ID: [514557](https://review.lineageos.org/c/514557))*
 - **[LineageOS/android_kernel_oneplus_sm8650-modules]** [BACKPORT] disp: msm: sde: check quadpipe topology when connector state is null *(ID: [524293](https://review.lineageos.org/c/524293))*
 - **[LineageOS/android_kernel_oneplus_sm8650-modules]** [BACKPORT] disp: msm: sde: allow non-CWB virtual connector lookup *(ID: [524292](https://review.lineageos.org/c/524292))*
-- **[LineageOS/android_packages_apps_DocumentsUI]** fixup! DocumentsUI: add feature for adding shortcuts to launcher *(ID: [524286](https://review.lineageos.org/c/524286))*
-- **[LineageOS/android_packages_apps_DocumentsUI]** fixup! DocumentsUI: add feature for adding shortcuts to launcher *(ID: [523457](https://review.lineageos.org/c/523457))*
-- **[LineageOS/android_packages_apps_DocumentsUI]** fixup! DocumentsUI: add feature for adding shortcuts to launcher *(ID: [523458](https://review.lineageos.org/c/523458))*
-- **[LineageOS/android_hardware_lineage_compat]** libsurface: Add libsurface compatibility library *(ID: [524197](https://review.lineageos.org/c/524197))*
-- **[LineageOS/android_kernel_amlogic_common_drivers]** arm64: dts: radxa0: Opt in to the legacy BL301 stream path wake bit *(ID: [524270](https://review.lineageos.org/c/524270))*
 
 </details>
 
-## 📱 Línea Motorola Activa (70)
+## 📱 Línea Motorola Activa (71)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_cebu]** cebu: audio: Route handset-mic to the bottom mic *(ID: [518620](https://review.lineageos.org/c/518620))*
 - **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Fix QCRIL seccomp policy on extraction *(ID: [524288](https://review.lineageos.org/c/524288))*
 - **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable 6 GHz SoftAP support *(ID: [524310](https://review.lineageos.org/c/524310))*
 - **[LineageOS/android_device_motorola_rtwo]** rtwo: Add Rect compatibility dependency during blob extraction *(ID: [524289](https://review.lineageos.org/c/524289))*
@@ -79,7 +80,6 @@
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Update init scripts *(ID: [523753](https://review.lineageos.org/c/523753))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Align audio props with stock *(ID: [523752](https://review.lineageos.org/c/523752))*
 - **[LineageOS/android_device_motorola_ibiza]** ibiza: Rework SurfaceFlinger props *(ID: [523751](https://review.lineageos.org/c/523751))*
-- **[LineageOS/android_device_motorola_fogos]** fogos: overlay: Commonize default refresh rate *(ID: [523736](https://review.lineageos.org/c/523736))*
 
 </details>
 
