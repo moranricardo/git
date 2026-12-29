@@ -7,79 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (227)
+## 🚨 Parches Críticos Detectados (186)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_ayn_qcs8550]** msm: adsprpcd: Explicitly mark CDSP as available *(ID: [524678](https://review.lineageos.org/c/524678))*
-- **[LineageOS/android_hardware_amlogic]** aidl: gatekeeper: Port to the Amlogic OP-TEE gatekeeper TA *(ID: [523902](https://review.lineageos.org/c/523902))*
-- **[LineageOS/android_hardware_amlogic]** aidl: boot: Adapt for Amlogic devices *(ID: [524109](https://review.lineageos.org/c/524109))*
-- **[LineageOS/android_hardware_amlogic]** libteec: Add Android blueprint *(ID: [523901](https://review.lineageos.org/c/523901))*
-- **[LineageOS/android_hardware_amlogic]** aidl: boot: Import boot control HAL from AOSP *(ID: [524108](https://review.lineageos.org/c/524108))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: Fix starting realtime playback on 64bit *(ID: [524959](https://review.lineageos.org/c/524959))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: Fix load libs for full 64bit audio *(ID: [523151](https://review.lineageos.org/c/523151))*
+- **[LineageOS/android_hardware_xiaomi]** aidl: camera.motor: Load mi.motor.daemon.so directly *(ID: [524958](https://review.lineageos.org/c/524958))*
+- **[LineageOS/android_hardware_xiaomi]** xiaomi: Initial camera.motor implementation *(ID: [524533](https://review.lineageos.org/c/524533))*
+- **[LineageOS/android_hardware_xiaomi]** interfaces: motor: Fix typo *(ID: [524532](https://review.lineageos.org/c/524532))*
+- **[LineageOS/android_packages_apps_Settings]** Settings: Fix custom Private DNS hostname being overwritten *(ID: [502501](https://review.lineageos.org/c/502501))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Implement fp_state *(ID: [518861](https://review.lineageos.org/c/518861))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Use aod_status for the suspend FOD gesture *(ID: [518935](https://review.lineageos.org/c/518935))*
+- **[LineageOS/android_kernel_xiaomi_sm8150]** drivers: input: touchscreen: xiaomi: fts_521: Implement aod_status *(ID: [518914](https://review.lineageos.org/c/518914))*
+- **[LineageOS/android_kernel_qcom_sm8250]** fixup! BACKPORT: FROMGIT: userfaultfd/shmem: modify shmem_mfill_atomic_pte to use install_pte() *(ID: [524956](https://review.lineageos.org/c/524956))*
+- **[LineageOS/android_kernel_qcom_sm8250]** fixup! BACKPORT: FROMGIT: userfaultfd/shmem: support UFFDIO_CONTINUE for shmem *(ID: [524955](https://review.lineageos.org/c/524955))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Fix QCRIL seccomp policy on extraction *(ID: [524288](https://review.lineageos.org/c/524288))*
+- **[LineageOS/android_hardware_motorola]** libshims: libui: Add Motorola Rect::EMPTY_RECT compatibility shim *(ID: [524562](https://review.lineageos.org/c/524562))*
+- **[LineageOS/android_device_anbernic_sg6275p-common]** sg6275p-common: Fix battery and USB OTG detection *(ID: [524901](https://review.lineageos.org/c/524901))*
+- **[LineageOS/android_device_xiaomi_sm6150-common]** sm6150-common: fix USB OTG host path matching *(ID: [506307](https://review.lineageos.org/c/506307))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: input: Add anbernic-joystick *(ID: [523891](https://review.lineageos.org/c/523891))*
+- **[LineageOS/android_kernel_anbernic_sg6275p]** drivers: clk: qcom: qcc-cliffs: Add changes for fan *(ID: [523892](https://review.lineageos.org/c/523892))*
 - **[LineageOS/android_hardware_amlogic]** libteec: Add support for the legacy _dprintf() ABI *(ID: [524393](https://review.lineageos.org/c/524393))*
+- **[LineageOS/android_hardware_amlogic]** aidl: boot: Adapt for Amlogic devices *(ID: [524109](https://review.lineageos.org/c/524109))*
+- **[LineageOS/android_hardware_amlogic]** aidl: boot: Import boot control HAL from AOSP *(ID: [524108](https://review.lineageos.org/c/524108))*
+- **[LineageOS/android_hardware_amlogic]** aidl: gatekeeper: Port to the Amlogic OP-TEE gatekeeper TA *(ID: [523902](https://review.lineageos.org/c/523902))*
+- **[LineageOS/android_hardware_amlogic]** libteec: Add Android blueprint *(ID: [523901](https://review.lineageos.org/c/523901))*
 - **[LineageOS/android_hardware_amlogic]** libteec: Add Amlogic data pipe extension *(ID: [523900](https://review.lineageos.org/c/523900))*
 - **[LineageOS/android_hardware_amlogic]** libteec: refactor _dprintf() *(ID: [523899](https://review.lineageos.org/c/523899))*
 - **[LineageOS/android_hardware_amlogic]** libteec: Import from OP-TEE optee_client 2.4.0 *(ID: [523898](https://review.lineageos.org/c/523898))*
 - **[LineageOS/android_hardware_amlogic]** aidl: gatekeeper: Import trusty gatekeeper from AOSP *(ID: [523897](https://review.lineageos.org/c/523897))*
-- **[LineageOS/android_hardware_xiaomi]** interfaces: Add reverse engineered displayfeature_aidl AIDL interface *(ID: [523635](https://review.lineageos.org/c/523635))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: extract-files: Add missing comma in lib_fixups *(ID: [524714](https://review.lineageos.org/c/524714))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** hal: Include <memory> explicitly *(ID: [524703](https://review.lineageos.org/c/524703))*
-- **[LineageOS/android_hardware_qcom_display]** display: Include <mutex> explicitly *(ID: [524701](https://review.lineageos.org/c/524701))*
-- **[LineageOS/android_build]** fixup! Conditionally use Unix epoch time for build incremental *(ID: [524679](https://review.lineageos.org/c/524679))*
-- **[LineageOS/android_build_soong]** fixup! Conditionally use Unix epoch time for build incremental *(ID: [524680](https://review.lineageos.org/c/524680))*
-- **[LineageOS/android_hardware_qcom_audio-ar]** hal: Include <memory> explicitly *(ID: [524694](https://review.lineageos.org/c/524694))*
-- **[LineageOS/android_external_ffmpeg_codec2]** ffmpeg_codec2: Fix AC-3 input bitrate range *(ID: [524692](https://review.lineageos.org/c/524692))*
-- **[LineageOS/android_hardware_qcom_display]** display: Include <mutex> explicitly *(ID: [524685](https://review.lineageos.org/c/524685))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524676](https://review.lineageos.org/c/524676))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524674](https://review.lineageos.org/c/524674))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524675](https://review.lineageos.org/c/524675))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524673](https://review.lineageos.org/c/524673))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524672](https://review.lineageos.org/c/524672))*
-- **[LineageOS/android_vendor_qcom_opensource_agm]** agm: Fix ACDB delta file path quoting *(ID: [524671](https://review.lineageos.org/c/524671))*
-- **[LineageOS/android_kernel_zte_msm8996]** ASoC: msm8996-ak496x: Update codec name in HDMI dai link *(ID: [524557](https://review.lineageos.org/c/524557))*
-- **[LineageOS/android_hardware_motorola]** MotoActions: Only enable proximity sensor while handling chop *(ID: [511001](https://review.lineageos.org/c/511001))*
-- **[LineageOS/android_hardware_motorola]** MotoActions: Add flip open and close call actions *(ID: [509260](https://review.lineageos.org/c/509260))*
-- **[LineageOS/android_system_tools_dtbtool]** merge_dtbs: Process device trees in a fixed order *(ID: [523939](https://review.lineageos.org/c/523939))*
-- **[LineageOS/android_system_tools_dtbtool]** merge_dtbs: Update merge_dtbs script to fix dtbo overlay issue *(ID: [522768](https://review.lineageos.org/c/522768))*
+- **[LineageOS/android_hardware_xiaomi]** aidl: fingerprint: Don't crash when no HAL module opens *(ID: [523500](https://review.lineageos.org/c/523500))*
+- **[LineageOS/android_kernel_xiaomi_sm8450-devicetrees]** dsi-panel-m16t-36-0d-0b-dsc-vid: Update AOD exit command from marble OS3.0.4.0.VMRMIXM *(ID: [524869](https://review.lineageos.org/c/524869))*
+- **[LineageOS/android_kernel_xiaomi_sm8450-devicetrees]** camera: marble: Fix cam-sensor0 DVDD load current *(ID: [524866](https://review.lineageos.org/c/524866))*
+- **[LineageOS/android_kernel_xiaomi_sm8450-devicetrees]** dsi-panel-l3-42-02-0a-dsc-cmd: Update 60 Hz switch command from OS3.0.4.0.VLCMIXM *(ID: [524868](https://review.lineageos.org/c/524868))*
 
 </details>
 
-## 📱 Línea Motorola Activa (67)
+## 📱 Línea Motorola Activa (130)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: Add shim for missing symbol in lib-imsvideocodec.so *(ID: [524753](https://review.lineageos.org/c/524753))*
-- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: gps: Include <mutex> in battery_listener *(ID: [524750](https://review.lineageos.org/c/524750))*
-- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: gps: Define the QRTR recver shorthand out of line *(ID: [524749](https://review.lineageos.org/c/524749))*
-- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: Drop QCOM WFD *(ID: [524514](https://review.lineageos.org/c/524514))*
-- **[LineageOS/android_device_motorola_manaus]** manaus: Switch to common MotoActions with overlay *(ID: [524739](https://review.lineageos.org/c/524739))*
-- **[LineageOS/android_device_motorola_manaus]** manaus: Move common blobs to mt6879-common *(ID: [524738](https://review.lineageos.org/c/524738))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Update blobs from manaus V1TMS35H.3-45-3-2-11 *(ID: [524737](https://review.lineageos.org/c/524737))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Import and commonize MotoActions *(ID: [524736](https://review.lineageos.org/c/524736))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Commonize some blobs *(ID: [524735](https://review.lineageos.org/c/524735))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build the MediaTek Wi-Fi HAL and wpa_supplicant_8 lib *(ID: [524734](https://review.lineageos.org/c/524734))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Enable some params for AOSP SUPL requests *(ID: [524733](https://review.lineageos.org/c/524733))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Enable AGPS if setting is unset *(ID: [524732](https://review.lineageos.org/c/524732))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Enable NLP when emergency call is active *(ID: [524731](https://review.lineageos.org/c/524731))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Re-transmit IMEI to mtk_agpsd when starting emergency call *(ID: [524730](https://review.lineageos.org/c/524730))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Provide 0 IMEI unless we are emergency-calling *(ID: [524729](https://review.lineageos.org/c/524729))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Support A-GPS toggle *(ID: [524728](https://review.lineageos.org/c/524728))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Import MSSI LPPeService from Pacman *(ID: [524727](https://review.lineageos.org/c/524727))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build OSS conninfra_loader *(ID: [524726](https://review.lineageos.org/c/524726))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build mtkradioex and netdagent HIDL from source *(ID: [524725](https://review.lineageos.org/c/524725))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Enable A2DP offload support *(ID: [524724](https://review.lineageos.org/c/524724))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Switch to common mediatek hidl audio service *(ID: [524723](https://review.lineageos.org/c/524723))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Bring back mediatek bluetooth audio impl *(ID: [524722](https://review.lineageos.org/c/524722))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build Mediatek bluetooth audio interfaces from source *(ID: [524721](https://review.lineageos.org/c/524721))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build dummy libion_mtk *(ID: [524720](https://review.lineageos.org/c/524720))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Rename MediaTek libmnl to libmnl_mtk *(ID: [524719](https://review.lineageos.org/c/524719))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Make libformatter MTK specific *(ID: [524718](https://review.lineageos.org/c/524718))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Build Mediatek boot control service *(ID: [524717](https://review.lineageos.org/c/524717))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Drop unused and source-built MediaTek IMS JARs *(ID: [524716](https://review.lineageos.org/c/524716))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: Kang MSSI IMS stack from Pacman *(ID: [524715](https://review.lineageos.org/c/524715))*
-- **[LineageOS/android_device_motorola_mt6879-common]** mt6879-common: extract-files: Add missing comma in lib_fixups *(ID: [524714](https://review.lineageos.org/c/524714))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Add shim for missing symbol in lib-imsvideocodec.so *(ID: [524871](https://review.lineageos.org/c/524871))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Drop QCOM WFD *(ID: [524586](https://review.lineageos.org/c/524586))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable 6 GHz SoftAP support *(ID: [524310](https://review.lineageos.org/c/524310))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Fix QCRIL seccomp policy on extraction *(ID: [524288](https://review.lineageos.org/c/524288))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Include <mutex> explicitly *(ID: [524199](https://review.lineageos.org/c/524199))*
+- **[LineageOS/android_hardware_motorola]** libshims: libui: Add Motorola Rect::EMPTY_RECT compatibility shim *(ID: [524562](https://review.lineageos.org/c/524562))*
+- **[LineageOS/android_device_motorola_rtwo]** rtwo: Add missing libmot_rect_shim dependency *(ID: [524289](https://review.lineageos.org/c/524289))*
+- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: focaltech_0flash_v2_mmi: Fix firmware flashing *(ID: [524837](https://review.lineageos.org/c/524837))*
+- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: penang: Enable touchscreen double tap control *(ID: [524831](https://review.lineageos.org/c/524831))*
+- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: focaltech_0flash_v2_mmi: Add double tap control *(ID: [524830](https://review.lineageos.org/c/524830))*
+- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: rhodep: Enable RT1711H Type-C controller *(ID: [524836](https://review.lineageos.org/c/524836))*
+- **[LineageOS/android_kernel_motorola_sm6375]** arm64: dts: moto-holi: Wait for PM resume on touch gestures *(ID: [524835](https://review.lineageos.org/c/524835))*
+- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: pnangn: Enable touchscreen double tap control *(ID: [524834](https://review.lineageos.org/c/524834))*
+- **[LineageOS/android_kernel_motorola_sm6375]** arm64: configs: ibiza: Enable chipone double tap control *(ID: [524833](https://review.lineageos.org/c/524833))*
+- **[LineageOS/android_kernel_motorola_sm6375]** input: touchscreen: chipone_tddi_mmi: Add double tap control *(ID: [524832](https://review.lineageos.org/c/524832))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label charger node for penang *(ID: [524803](https://review.lineageos.org/c/524803))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update audio configs from stock *(ID: [524790](https://review.lineageos.org/c/524790))*
+- **[LineageOS/android_device_motorola_penang]** Revert "fogo: Add aw882xx firmware symlink" *(ID: [524789](https://review.lineageos.org/c/524789))*
+- **[LineageOS/android_device_motorola_penang]** Revert "fogo: Build awinic audio amplifier" *(ID: [524788](https://review.lineageos.org/c/524788))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update ODM sku manifests and permissions *(ID: [524787](https://review.lineageos.org/c/524787))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update overlays *(ID: [524786](https://review.lineageos.org/c/524786))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update init scripts *(ID: [524785](https://review.lineageos.org/c/524785))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update to U1TPS34.29-83-7-3-10-1-8 *(ID: [524784](https://review.lineageos.org/c/524784))*
+- **[LineageOS/android_device_motorola_penang]** penang: Update partition size *(ID: [524783](https://review.lineageos.org/c/524783))*
+- **[LineageOS/android_device_motorola_penang]** fogo: Rebrand to penang *(ID: [524782](https://review.lineageos.org/c/524782))*
+- **[LineageOS/android_device_motorola_penang]** Revert "fogo: Add notification LED support" *(ID: [524781](https://review.lineageos.org/c/524781))*
+- **[LineageOS/android_device_motorola_penang]** penang: Use Novatek touchscreen firmware from pnangn *(ID: [524802](https://review.lineageos.org/c/524802))*
+- **[LineageOS/android_device_motorola_penang]** penang: Move TARGET_SCREEN_DENSITY to BoardConfig *(ID: [524796](https://review.lineageos.org/c/524796))*
+- **[LineageOS/android_device_motorola_penang]** penang: audio: Add more sampling rates to voip_{rx,tx} *(ID: [524795](https://review.lineageos.org/c/524795))*
+- **[LineageOS/android_device_motorola_penang]** penang: overlay: Add proper overlays for penang variants *(ID: [524793](https://review.lineageos.org/c/524793))*
 
 </details>
 
