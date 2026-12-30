@@ -7,79 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (183)
+## 🚨 Parches Críticos Detectados (175)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: goodix_berlin_driver: Fix gesture enable command *(ID: [525264](https://review.lineageos.org/c/525264))*
-- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: xiaomi: Set the report rate on all panels *(ID: [525263](https://review.lineageos.org/c/525263))*
-- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: fst2: Implement high touch polling rate support *(ID: [525262](https://review.lineageos.org/c/525262))*
-- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: Add support for s5e8535 *(ID: [522686](https://review.lineageos.org/c/522686))*
-- **[LineageOS/android_lineage-sdk]** sdk: Fix torch gesture action *(ID: [525244](https://review.lineageos.org/c/525244))*
-- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
-- **[LineageOS/android_hardware_xiaomi]** fingerprint: aidl: Include <functional> *(ID: [525251](https://review.lineageos.org/c/525251))*
-- **[LineageOS/android_hardware_qcom_audio]** hw audio: Fix compipation error *(ID: [525253](https://review.lineageos.org/c/525253))*
-- **[LineageOS/android_hardware_qcom_audio]** audio_extn/battery_listener: Include <mutex> *(ID: [525252](https://review.lineageos.org/c/525252))*
-- **[LineageOS/android_kernel_xiaomi_sm8450-devicetrees]** camera: marble: Fix cam-sensor0 DVDD load current *(ID: [524866](https://review.lineageos.org/c/524866))*
-- **[LineageOS/android_hardware_lineage_interfaces]** light: Add support for white and amber backlights *(ID: [525005](https://review.lineageos.org/c/525005))*
-- **[LineageOS/android_build_soong]** fixup! Support prebuilt_kernel_headers *(ID: [525228](https://review.lineageos.org/c/525228))*
-- **[LineageOS/android_hardware_oplus]** sepolicy: Inherit fingerprint rules from device/lineage/sepolicy *(ID: [525223](https://review.lineageos.org/c/525223))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label touchscreen nodes on 4a88000 spi0.1 and spi0.2 *(ID: [525212](https://review.lineageos.org/c/525212))*
-- **[LineageOS/android_hardware_motorola]** sepolicy: Label entire `4a88000.spi/spi_master/spi0/spi0.0` node as vendor_sysfs_touchpanel *(ID: [525211](https://review.lineageos.org/c/525211))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_v2_mmi: Add double tap control *(ID: [525157](https://review.lineageos.org/c/525157))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Add driver double tap control option *(ID: [525134](https://review.lineageos.org/c/525134))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Rework gesture node *(ID: [525133](https://review.lineageos.org/c/525133))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525132](https://review.lineageos.org/c/525132))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Remove unused screen_state and mutex *(ID: [525131](https://review.lineageos.org/c/525131))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_mmi: Add double tap control *(ID: [525129](https://review.lineageos.org/c/525129))*
-- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: borneo/rhode: Wait for PM resume on touch gestures *(ID: [525177](https://review.lineageos.org/c/525177))*
-- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: bathena/guam/guamna/guamp: Drop unused touchscreen gesture options *(ID: [525176](https://review.lineageos.org/c/525176))*
-- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: moto-sm6225: Enable touchscreen double tap control *(ID: [525175](https://review.lineageos.org/c/525175))*
-- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: hawao: Drop touchscreen class entry name *(ID: [525174](https://review.lineageos.org/c/525174))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move power supply logic into work *(ID: [525173](https://review.lineageos.org/c/525173))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: implement udfps detection *(ID: [525172](https://review.lineageos.org/c/525172))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: implement double tap detection *(ID: [525171](https://review.lineageos.org/c/525171))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Check for pressed status before waking up for gesture *(ID: [525170](https://review.lineageos.org/c/525170))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: wakeup to write gestures *(ID: [525169](https://review.lineageos.org/c/525169))*
+- **[LineageOS/android_hardware_lineage_compat]** compat: Add shim to back HIDL health clients with the AIDL HAL *(ID: [525394](https://review.lineageos.org/c/525394))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Only enable proximity sensor while handling chop *(ID: [511001](https://review.lineageos.org/c/511001))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label smith power supply and vibrator nodes *(ID: [511000](https://review.lineageos.org/c/511000))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label smith wakeup, touchscreen and extcon nodes *(ID: [510922](https://review.lineageos.org/c/510922))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Address fpc fingerprint denials *(ID: [510921](https://review.lineageos.org/c/510921))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Allow sensors HAL to access uhid *(ID: [510919](https://review.lineageos.org/c/510919))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label adspd hwservice, sysfs and properties *(ID: [510918](https://review.lineageos.org/c/510918))*
+- **[LineageOS/android_kernel_ayn_qcs8550]** lt8912: add get_eld and hook_plugged_cb audio codec op *(ID: [525343](https://review.lineageos.org/c/525343))*
+- **[LineageOS/android_kernel_ayn_qcs8550]** moorechip: disable hdmi codec module *(ID: [525342](https://review.lineageos.org/c/525342))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm-dai: switch hdmi to msm_hdmi_audio_codec_rx_dai *(ID: [525351](https://review.lineageos.org/c/525351))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm-drm: add audio codec compatibilty layer for dsi-bridge *(ID: [525350](https://review.lineageos.org/c/525350))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm-drm: add audio and speaker block to dsi-bridge edid *(ID: [525349](https://review.lineageos.org/c/525349))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm_hdmi_codec_rx: fix hdmi *(ID: [525348](https://review.lineageos.org/c/525348))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm_ext_display: enable hdmi ctrl_id *(ID: [525347](https://review.lineageos.org/c/525347))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** msm-drm: report dsi-bridges as hdmi a connector instead of dsi *(ID: [525346](https://review.lineageos.org/c/525346))*
+- **[LineageOS/android_kernel_ayn_qcs8550-modules]** Revert "drm/msm/dsi: Add switch-class hotplug notification for external bridges" *(ID: [525345](https://review.lineageos.org/c/525345))*
+- **[LineageOS/android_tools_extract-utils]** extract_utils: add lib fixup for libaudiofoundation *(ID: [522696](https://review.lineageos.org/c/522696))*
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: Add a face AIDL HAL *(ID: [525308](https://review.lineageos.org/c/525308))*
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Add an engine and service *(ID: [525309](https://review.lineageos.org/c/525309))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** msm: camera: flash: Proper QueryCapV1 Handling *(ID: [525378](https://review.lineageos.org/c/525378))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** nfc: Add waipio targets *(ID: [525377](https://review.lineageos.org/c/525377))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** video-driver: Restore per-target config options *(ID: [525376](https://review.lineageos.org/c/525376))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** synx-kernel-v1: Add parrot support *(ID: [525375](https://review.lineageos.org/c/525375))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** qcacld-3.0: parrot_gki_qca6750: Drop pktlog wifi3 with CONFIG_REMOVE_PKT_LOG *(ID: [525374](https://review.lineageos.org/c/525374))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** qcacld-3.0: Fix bazel errors with CONFIG_ATH_PROCFS_DIAG_SUPPORT *(ID: [525373](https://review.lineageos.org/c/525373))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** display: Fix transposed panel_switch and panel_post_switch *(ID: [525372](https://review.lineageos.org/c/525372))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** sync-kernel: Add bazel build for parrot *(ID: [525371](https://review.lineageos.org/c/525371))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** synx-kernel: Fix paths to hw_fence *(ID: [525370](https://review.lineageos.org/c/525370))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** camera-kernel: Fix bazel builds for parrot *(ID: [525369](https://review.lineageos.org/c/525369))*
+- **[LineageOS/android_kernel_qcom_sm8450-modules]** video-driver: Add parrot headers *(ID: [525368](https://review.lineageos.org/c/525368))*
 
 </details>
 
-## 📱 Línea Motorola Activa (179)
+## 📱 Línea Motorola Activa (182)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_device_motorola_sm7250-common]** sm7250-common: Build audio HAL from source *(ID: [511021](https://review.lineageos.org/c/511021))*
+- **[LineageOS/android_device_motorola_sm7250-common]** sm7250-common: audio: Use stock low latency buffer sizes *(ID: [510897](https://review.lineageos.org/c/510897))*
+- **[LineageOS/android_device_motorola_sm7250-common]** sm7250-common: audio: Align feature flags with stock *(ID: [510896](https://review.lineageos.org/c/510896))*
+- **[LineageOS/android_device_motorola_sm7250-common]** sm7250-common: Build QCOM audio effects *(ID: [428954](https://review.lineageos.org/c/428954))*
+- **[LineageOS/android_device_motorola_sm7250-common]** sm7250-common: Make persist.vendor.audio.fluence.voicecall overridable *(ID: [428953](https://review.lineageos.org/c/428953))*
+- **[LineageOS/android_hardware_motorola]** MotoActions: Only enable proximity sensor while handling chop *(ID: [511001](https://review.lineageos.org/c/511001))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label smith power supply and vibrator nodes *(ID: [511000](https://review.lineageos.org/c/511000))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label smith wakeup, touchscreen and extcon nodes *(ID: [510922](https://review.lineageos.org/c/510922))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Address fpc fingerprint denials *(ID: [510921](https://review.lineageos.org/c/510921))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Allow sensors HAL to access uhid *(ID: [510919](https://review.lineageos.org/c/510919))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: Label adspd hwservice, sysfs and properties *(ID: [510918](https://review.lineageos.org/c/510918))*
+- **[LineageOS/android_device_motorola_sm6225-common]** sm6225-common: Move config_enableWifiDisplay to hardware/lineage/wfd *(ID: [525299](https://review.lineageos.org/c/525299))*
+- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: BiometricsFingerprint: Include <mutex> *(ID: [524764](https://review.lineageos.org/c/524764))*
+- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: Drop motorola.hardware.camera.desktop *(ID: [524756](https://review.lineageos.org/c/524756))*
+- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: Add shim for missing symbol in lib-imsvideocodec.so *(ID: [524753](https://review.lineageos.org/c/524753))*
+- **[LineageOS/android_device_motorola_sm7435-common]** sm7435-common: Drop QCOM WFD *(ID: [524514](https://review.lineageos.org/c/524514))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Drop motorola.hardware.camera.desktop *(ID: [524997](https://review.lineageos.org/c/524997))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Add shim for missing symbol in lib-imsvideocodec.so *(ID: [524996](https://review.lineageos.org/c/524996))*
+- **[LineageOS/android_device_motorola_sm6375-common]** sm6375-common: Drop QCOM WFD *(ID: [524513](https://review.lineageos.org/c/524513))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Switch to OSS audio HAL *(ID: [525266](https://review.lineageos.org/c/525266))*
+- **[LineageOS/android_device_motorola_sm8550-common]** Revert "sm8550-common: Opt out of speaker_layout_channel_mask field" *(ID: [525269](https://review.lineageos.org/c/525269))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable 6 GHz SoftAP support *(ID: [525268](https://review.lineageos.org/c/525268))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable IWLAN in the network manager *(ID: [525043](https://review.lineageos.org/c/525043))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: fingerprint: Drop the 200ms sleep before enabling FOD HBM *(ID: [525042](https://review.lineageos.org/c/525042))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable AGM HIDL for the OSS audio HAL *(ID: [525041](https://review.lineageos.org/c/525041))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Update blobs from edge 40 pro (16 W1TRS36H.56-13-1-5 6e6e1-5397f0) *(ID: [525040](https://review.lineageos.org/c/525040))*
+- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Use MotoExtTelephony for MBN override *(ID: [515184](https://review.lineageos.org/c/515184))*
 - **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [523848](https://review.lineageos.org/c/523848))*
 - **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Use the AW882xx voice profile for speaker calls *(ID: [523847](https://review.lineageos.org/c/523847))*
 - **[LineageOS/android_device_motorola_cypfq]** cypfq: overlay: Commonize default refresh rate *(ID: [523719](https://review.lineageos.org/c/523719))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: overlay: Enable min & peak refresh rate toggle in Settings *(ID: [523718](https://review.lineageos.org/c/523718))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Align audio props with stock *(ID: [523717](https://review.lineageos.org/c/523717))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Rework SurfaceFlinger props *(ID: [523716](https://review.lineageos.org/c/523716))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: audio: Add more sampling rates to voip_{rx,tx} *(ID: [515175](https://review.lineageos.org/c/515175))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Enable assistant key customization *(ID: [515174](https://review.lineageos.org/c/515174))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update audio configs from stock *(ID: [515173](https://review.lineageos.org/c/515173))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update permissions *(ID: [515172](https://review.lineageos.org/c/515172))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update ODM sku manifests *(ID: [515171](https://review.lineageos.org/c/515171))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update overlays *(ID: [515170](https://review.lineageos.org/c/515170))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Build AIDL ST NFC HAL *(ID: [515169](https://review.lineageos.org/c/515169))*
-- **[LineageOS/android_device_motorola_cypfq]** cypfq: Update init scripts *(ID: [515168](https://review.lineageos.org/c/515168))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [523852](https://review.lineageos.org/c/523852))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Use the AW882xx voice profile for speaker calls *(ID: [523851](https://review.lineageos.org/c/523851))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable fingerprint swipe gesture *(ID: [523850](https://review.lineageos.org/c/523850))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Add notification LED support" *(ID: [523849](https://review.lineageos.org/c/523849))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Align audio props with stock *(ID: [523715](https://review.lineageos.org/c/523715))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Rework SurfaceFlinger props *(ID: [523714](https://review.lineageos.org/c/523714))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Switch double tap to wake to moto_ext sensor *(ID: [520003](https://review.lineageos.org/c/520003))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Add more sampling rates to voip_{rx,tx} *(ID: [518966](https://review.lineageos.org/c/518966))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable assistant key customization *(ID: [518965](https://review.lineageos.org/c/518965))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Enable LiveDisplay adaptive backlight" *(ID: [518964](https://review.lineageos.org/c/518964))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update audio configs from stock *(ID: [518963](https://review.lineageos.org/c/518963))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update permissions *(ID: [518962](https://review.lineageos.org/c/518962))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update ODM sku manifests *(ID: [518961](https://review.lineageos.org/c/518961))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update overlays *(ID: [518960](https://review.lineageos.org/c/518960))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Build AIDL ST NFC HAL *(ID: [518959](https://review.lineageos.org/c/518959))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update init scripts *(ID: [518958](https://review.lineageos.org/c/518958))*
 
 </details>
 
