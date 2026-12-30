@@ -7,12 +7,22 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (206)
+## 🚨 Parches Críticos Detectados (183)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_ayn]** extract-utils-ext: Add QDCM SDR color modes fixup *(ID: [525154](https://review.lineageos.org/c/525154))*
+- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: goodix_berlin_driver: Fix gesture enable command *(ID: [525264](https://review.lineageos.org/c/525264))*
+- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: xiaomi: Set the report rate on all panels *(ID: [525263](https://review.lineageos.org/c/525263))*
+- **[LineageOS/android_kernel_xiaomi_sm8450]** input: touchscreen: fst2: Implement high touch polling rate support *(ID: [525262](https://review.lineageos.org/c/525262))*
+- **[LineageOS/android_hardware_samsung_slsi-linaro_config]** config: Add support for s5e8535 *(ID: [522686](https://review.lineageos.org/c/522686))*
+- **[LineageOS/android_lineage-sdk]** sdk: Fix torch gesture action *(ID: [525244](https://review.lineageos.org/c/525244))*
+- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
+- **[LineageOS/android_hardware_xiaomi]** fingerprint: aidl: Include <functional> *(ID: [525251](https://review.lineageos.org/c/525251))*
+- **[LineageOS/android_hardware_qcom_audio]** hw audio: Fix compipation error *(ID: [525253](https://review.lineageos.org/c/525253))*
+- **[LineageOS/android_hardware_qcom_audio]** audio_extn/battery_listener: Include <mutex> *(ID: [525252](https://review.lineageos.org/c/525252))*
+- **[LineageOS/android_kernel_xiaomi_sm8450-devicetrees]** camera: marble: Fix cam-sensor0 DVDD load current *(ID: [524866](https://review.lineageos.org/c/524866))*
+- **[LineageOS/android_hardware_lineage_interfaces]** light: Add support for white and amber backlights *(ID: [525005](https://review.lineageos.org/c/525005))*
 - **[LineageOS/android_build_soong]** fixup! Support prebuilt_kernel_headers *(ID: [525228](https://review.lineageos.org/c/525228))*
 - **[LineageOS/android_hardware_oplus]** sepolicy: Inherit fingerprint rules from device/lineage/sepolicy *(ID: [525223](https://review.lineageos.org/c/525223))*
 - **[LineageOS/android_hardware_motorola]** sepolicy: Label touchscreen nodes on 4a88000 spi0.1 and spi0.2 *(ID: [525212](https://review.lineageos.org/c/525212))*
@@ -32,20 +42,10 @@
 - **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: implement double tap detection *(ID: [525171](https://review.lineageos.org/c/525171))*
 - **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Check for pressed status before waking up for gesture *(ID: [525170](https://review.lineageos.org/c/525170))*
 - **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: wakeup to write gestures *(ID: [525169](https://review.lineageos.org/c/525169))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move sleep to queue *(ID: [525168](https://review.lineageos.org/c/525168))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: remove resume stop shortcircuit *(ID: [525167](https://review.lineageos.org/c/525167))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Support double tap to wake up the screen *(ID: [525166](https://review.lineageos.org/c/525166))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [525165](https://review.lineageos.org/c/525165))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525164](https://review.lineageos.org/c/525164))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Remove unused state_mutex *(ID: [525163](https://review.lineageos.org/c/525163))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Import double tap control from ilitek_v3_mmi *(ID: [525162](https://review.lineageos.org/c/525162))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Rework gesture node *(ID: [525161](https://review.lineageos.org/c/525161))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525160](https://review.lineageos.org/c/525160))*
-- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Remove unused state_mutex *(ID: [525159](https://review.lineageos.org/c/525159))*
 
 </details>
 
-## 📱 Línea Motorola Activa (187)
+## 📱 Línea Motorola Activa (179)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
