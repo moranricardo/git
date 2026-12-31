@@ -7,11 +7,29 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (178)
+## 🚨 Parches Críticos Detectados (175)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Add an engine and service *(ID: [525309](https://review.lineageos.org/c/525309))*
+- **[LineageOS/android_frameworks_opt_telephony]** RILUtils: Fix ImsStack VoLTE calls failing on certain carriers *(ID: [525435](https://review.lineageos.org/c/525435))*
+- **[LineageOS/android_hardware_xiaomi]** interfaces: displayfeature_aidl: Add frozen version for each vendor *(ID: [525449](https://review.lineageos.org/c/525449))*
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: Add a face AIDL HAL *(ID: [525308](https://review.lineageos.org/c/525308))*
+- **[LineageOS/android_kernel_amlogic_common_drivers]** codec_mm: Use the 12 MB secure pool for 1080p with v16 OEMCrypto *(ID: [525447](https://review.lineageos.org/c/525447))*
+- **[LineageOS/android_kernel_xiaomi_sm6150]** power: smb5-lib: Clear USB_PSY_VOTER when DCP is detected *(ID: [525448](https://review.lineageos.org/c/525448))*
+- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Add Glink RPMSG nodes *(ID: [525438](https://review.lineageos.org/c/525438))*
+- **[LineageOS/android_hardware_amlogic_u-boot_build]** radxa0: Use BL301 built from source *(ID: [525282](https://review.lineageos.org/c/525282))*
+- **[LineageOS/android_hardware_amlogic_u-boot]** g12a: scp_task: Build with -mno-unaligned-access *(ID: [525281](https://review.lineageos.org/c/525281))*
+- **[LineageOS/android_kernel_xiaomi_sm7435-devicetrees]** display: garnet-sde: Bump minimal brightness to 25 for 36_0d_0a panel *(ID: [525436](https://review.lineageos.org/c/525436))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Clean up Innolux PD035SC-01A and JDI Panorama drivers *(ID: [523106](https://review.lineageos.org/c/523106))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Split Zinwa Q25 and P26 dts into dtsi files *(ID: [523101](https://review.lineageos.org/c/523101))*
+- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Update entries for SMP2P *(ID: [525434](https://review.lineageos.org/c/525434))*
+- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Add MPM interrupt controller for msm8996 *(ID: [525433](https://review.lineageos.org/c/525433))*
+- **[LineageOS/android_kernel_qcom_sm8250]** drivers: irqchip: qcom: Add mpm pin data for msm8996 *(ID: [525432](https://review.lineageos.org/c/525432))*
+- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Update SMEM nodes *(ID: [525326](https://review.lineageos.org/c/525326))*
+- **[LineageOS/android_kernel_daylight_mt6789]** misc/mediatek: usb20: Implement proper vbus state tracking *(ID: [525412](https://review.lineageos.org/c/525412))*
+- **[LineageOS/android_kernel_xiaomi_sm8550]** drivers: regulator: qcom_pm8008-regulator: Import Xiaomi changes *(ID: [523199](https://review.lineageos.org/c/523199))*
 - **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30: Use the P26 battery profile and 4.53 V charging *(ID: [524502](https://review.lineageos.org/c/524502))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Report pressure on F11 touchpads *(ID: [524501](https://review.lineageos.org/c/524501))*
 - **[LineageOS/android_kernel_xelex_mt6789]** gen4m: Skip the RX wakelock for MLD queries in suspend *(ID: [524004](https://review.lineageos.org/c/524004))*
@@ -23,29 +41,11 @@
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Add a trackpad scroll mode *(ID: [523111](https://review.lineageos.org/c/523111))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Report the trackpad through its own input devices *(ID: [523110](https://review.lineageos.org/c/523110))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Switch trackpad modes through sysfs *(ID: [523109](https://review.lineageos.org/c/523109))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Clean up Innolux PD035SC-01A and JDI Panorama drivers *(ID: [523106](https://review.lineageos.org/c/523106))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** qcom: camera: Add ishtar support from sheng-u-oss *(ID: [523210](https://review.lineageos.org/c/523210))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Support ois firmware download on sem1217s and rumbas4h *(ID: [523209](https://review.lineageos.org/c/523209))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add support for different ois pkt download *(ID: [523208](https://review.lineageos.org/c/523208))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add parklens functionality to actuator module *(ID: [523207](https://review.lineageos.org/c/523207))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** wlan: cnss2: Fix BDF selection for non-CN vermeer and sheng *(ID: [524773](https://review.lineageos.org/c/524773))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** camera-kernel: Add M1 csiphy support *(ID: [523206](https://review.lineageos.org/c/523206))*
-- **[LineageOS/android_kernel_xiaomi_sm8550-modules]** audio-kernel: Add support for ishtar *(ID: [523205](https://review.lineageos.org/c/523205))*
-- **[LineageOS/android_kernel_zte_msm8996]** ARM: dts: msm: Import msm8996 energy model *(ID: [524850](https://review.lineageos.org/c/524850))*
-- **[LineageOS/android_kernel_zte_msm8996]** msm: thermal: fix KTM config and wrong error message *(ID: [524847](https://review.lineageos.org/c/524847))*
-- **[LineageOS/android_kernel_zte_msm8996]** dts: msm: Rework energy model for SD820 SOC *(ID: [524851](https://review.lineageos.org/c/524851))*
-- **[LineageOS/android_kernel_zte_msm8996]** schedutil: Don't assume we are likely using PELT *(ID: [524854](https://review.lineageos.org/c/524854))*
-- **[LineageOS/android_kernel_zte_msm8996]** dts: msm: Patch msm8996 cluster energy model to be monotonically increasing *(ID: [524853](https://review.lineageos.org/c/524853))*
-- **[LineageOS/android_kernel_zte_msm8996]** dts: msm: Make SD820's Big cluster energy model more identical to Little's *(ID: [524852](https://review.lineageos.org/c/524852))*
-- **[LineageOS/android_kernel_zte_msm8996]** arm: DT: MSM8996: Add efficiency parameter to each SoC CPU *(ID: [524855](https://review.lineageos.org/c/524855))*
-- **[LineageOS/android_kernel_zte_msm8996]** arm64: configs: axon7: EAS time! *(ID: [524857](https://review.lineageos.org/c/524857))*
-- **[LineageOS/android_kernel_zte_msm8996]** dts: msm8996: fix idle cost data *(ID: [524856](https://review.lineageos.org/c/524856))*
-- **[LineageOS/android_kernel_zte_msm8996]** arm64: configs: axon7: Add support for XZ compressed ramdisk *(ID: [524985](https://review.lineageos.org/c/524985))*
-- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Add MPM interrupt controller for msm8996 *(ID: [525433](https://review.lineageos.org/c/525433))*
+- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30_keyboard: Describe keymap with MATRIX_KEY *(ID: [523105](https://review.lineageos.org/c/523105))*
 
 </details>
 
-## 📱 Línea Motorola Activa (168)
+## 📱 Línea Motorola Activa (156)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
