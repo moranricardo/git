@@ -7,49 +7,50 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (177)
+## 🚨 Parches Críticos Detectados (195)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
+- **[LineageOS/android_kernel_samsung_sm8250]** ARM64: dts: samsung: r8q: Fix als_torch_pwm pinmux function on gpio126 *(ID: [524990](https://review.lineageos.org/c/524990))*
+- **[LineageOS/android_hardware_qcom_audio]** hal: Honor persist.vendor.audio.speaker.stereo when set *(ID: [525680](https://review.lineageos.org/c/525680))*
+- **[LineageOS/android_system_gsid]** [BACKPORT] gsid: Fix stale-state check and validate slot in enableGsi *(ID: [518822](https://review.lineageos.org/c/518822))*
+- **[LineageOS/android_frameworks_native]** Fix touch occlusion bypass via closed input channels *(ID: [518821](https://review.lineageos.org/c/518821))*
+- **[LineageOS/android_frameworks_base]** Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks *(ID: [518823](https://review.lineageos.org/c/518823))*
+- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Run the models on the DSP *(ID: [525532](https://review.lineageos.org/c/525532))*
+- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Add an engine and service *(ID: [525309](https://review.lineageos.org/c/525309))*
+- **[LineageOS/lineage_wiki]** wiki: m1s1: Fix wording on repartition step *(ID: [525659](https://review.lineageos.org/c/525659))*
+- **[LineageOS/android_frameworks_av]** Revert "libstagefright_wfd: compilation fixes" *(ID: [523603](https://review.lineageos.org/c/523603))*
+- **[LineageOS/android_frameworks_av]** Revert "stagefright: Fix SurfaceMediaSource getting handle from..." *(ID: [523602](https://review.lineageos.org/c/523602))*
+- **[LineageOS/android_frameworks_av]** Revert "stagefright: Fix buffer handle retrieval in signalBuffer..." *(ID: [523601](https://review.lineageos.org/c/523601))*
+- **[LineageOS/android_frameworks_av]** Codec2: Fix infinite dummy work loop on MediaTek decoders *(ID: [519524](https://review.lineageos.org/c/519524))*
 - **[LineageOS/android_kernel_xelex_mt6789]** leds: gpio: Keep blinking LEDs lit with retain-state-suspended *(ID: [525578](https://review.lineageos.org/c/525578))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Report all F12 fingers in a single frame *(ID: [525653](https://review.lineageos.org/c/525653))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Raise touch deadzone to 3 px for 20261225 fw *(ID: [525652](https://review.lineageos.org/c/525652))*
+- **[LineageOS/android_kernel_xelex_mt6789]** ASoC: mediatek: mt6789: Add a switch for the P26 second speaker *(ID: [525651](https://review.lineageos.org/c/525651))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: q30: Raise DSI PLL clock to 436 MHz for 20261225 fw *(ID: [525650](https://review.lineageos.org/c/525650))*
+- **[LineageOS/android_kernel_xelex_mt6789]** misc/mediatek: usb20: Implement proper vbus state tracking *(ID: [525649](https://review.lineageos.org/c/525649))*
+- **[LineageOS/android_kernel_xelex_mt6789]** drivers: mediatek: Drop redundant -Wall *(ID: [525648](https://review.lineageos.org/c/525648))*
+- **[LineageOS/android_kernel_xelex_mt6789]** task_turbo: Pass the load weight to reweight_task() *(ID: [525647](https://review.lineageos.org/c/525647))*
+- **[LineageOS/android_kernel_xelex_mt6789]** treewide: mediatek: Drop macros now defined by the kernel *(ID: [525646](https://review.lineageos.org/c/525646))*
+- **[LineageOS/android_kernel_xelex_mt6789]** Merge remote-tracking branch 'ack/android12-5.10-lts' into lineage-24.0 *(ID: [525645](https://review.lineageos.org/c/525645))*
+- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Report pressure on F11 touchpads *(ID: [524501](https://review.lineageos.org/c/524501))*
+- **[LineageOS/android_packages_apps_FMRadio]** FmUtils: Fix hardcoded high/low bands *(ID: [514554](https://review.lineageos.org/c/514554))*
 - **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30: Use the P26 battery profile and 4.53 V charging *(ID: [524502](https://review.lineageos.org/c/524502))*
 - **[LineageOS/android_kernel_xelex_mt6789]** gen4m: Skip the RX wakelock for MLD queries in suspend *(ID: [524004](https://review.lineageos.org/c/524004))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Restore the Sym navigation layer and num lock *(ID: [523530](https://review.lineageos.org/c/523530))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Fix suspend, teardown and interrupt handling *(ID: [523529](https://review.lineageos.org/c/523529))*
 - **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Power off the 1.8V and 2.8V rails on suspend *(ID: [523527](https://review.lineageos.org/c/523527))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: touchscreen: synaptics_dsx: Add a D-pad mode *(ID: [523305](https://review.lineageos.org/c/523305))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Scale trackpad D-pad steps with swipe speed *(ID: [523112](https://review.lineageos.org/c/523112))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Add a trackpad scroll mode *(ID: [523111](https://review.lineageos.org/c/523111))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Report the trackpad through its own input devices *(ID: [523110](https://review.lineageos.org/c/523110))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Switch trackpad modes through sysfs *(ID: [523109](https://review.lineageos.org/c/523109))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Clean up Innolux PD035SC-01A and JDI Panorama drivers *(ID: [523106](https://review.lineageos.org/c/523106))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30_keyboard: Describe keymap with MATRIX_KEY *(ID: [523105](https://review.lineageos.org/c/523105))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: Rename Zinwa LCM drivers after their panels *(ID: [523102](https://review.lineageos.org/c/523102))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: mediatek: Split Zinwa Q25 and P26 dts into dtsi files *(ID: [523101](https://review.lineageos.org/c/523101))*
-- **[LineageOS/android_device_samsung_sm8550-common]** sm8550-common: Fix ImsStack VoLTE calls failing on certain carriers *(ID: [525622](https://review.lineageos.org/c/525622))*
-- **[LineageOS/android_kernel_qcom_sm8250]** arm64: DT: MSM8996: Rename efficiency property to capacity-dmips-mhz *(ID: [525621](https://review.lineageos.org/c/525621))*
-- **[LineageOS/android_kernel_qcom_sm8250]** arm64: DT: MSM8996: Add efficiency parameter to each SoC CPU *(ID: [525620](https://review.lineageos.org/c/525620))*
-- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Fix SPS 4K compatible name *(ID: [525619](https://review.lineageos.org/c/525619))*
-- **[LineageOS/android_kernel_qcom_sm8250]** arm64: dts: qcom: msm8996: Add wakegpio mapping *(ID: [525618](https://review.lineageos.org/c/525618))*
-- **[LineageOS/android_kernel_google_yellowstone]** net: fix __dst_negative_advice() race *(ID: [525617](https://review.lineageos.org/c/525617))*
-- **[LineageOS/android_kernel_google_yellowstone]** posix-cpu-timers: fix race between handle_posix_cpu_timers() and posix_cpu_timer_del() *(ID: [525616](https://review.lineageos.org/c/525616))*
-- **[LineageOS/android_kernel_google_yellowstone]** ALSA: usb-audio: Fix potential out-of-bound accesses for Extigy and Mbox devices *(ID: [525615](https://review.lineageos.org/c/525615))*
-- **[LineageOS/android_kernel_google_yellowstone]** ALSA: usb-audio: Fix out of bounds reads when finding clock sources *(ID: [525614](https://review.lineageos.org/c/525614))*
-- **[LineageOS/android_kernel_google_yellowstone]** media: uvcvideo: Skip parsing frames of type UVC_VS_UNDEFINED in uvc_parse_format *(ID: [525613](https://review.lineageos.org/c/525613))*
-- **[LineageOS/android_kernel_google_yellowstone]** HID: core: zero-initialize the report buffer *(ID: [525612](https://review.lineageos.org/c/525612))*
-- **[LineageOS/android_kernel_google_yellowstone]** cgroup-v1: Require capabilities to set release_agent *(ID: [525611](https://review.lineageos.org/c/525611))*
-- **[LineageOS/android_kernel_google_yellowstone]** fget: check that the fd still exists after getting a ref to it *(ID: [525610](https://review.lineageos.org/c/525610))*
-- **[LineageOS/android_kernel_google_yellowstone]** af_unix: Fix garbage collector racing against connect() *(ID: [525609](https://review.lineageos.org/c/525609))*
-- **[LineageOS/android_kernel_google_yellowstone]** af_unix: fix garbage collect vs MSG_PEEK *(ID: [525608](https://review.lineageos.org/c/525608))*
 
 </details>
 
-## 📱 Línea Motorola Activa (88)
+## 📱 Línea Motorola Activa (49)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
+- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
 - **[LineageOS/android_device_motorola_milanf]** milanf: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [525593](https://review.lineageos.org/c/525593))*
 - **[LineageOS/android_device_motorola_rhodep]** rhodep: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [525592](https://review.lineageos.org/c/525592))*
 - **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable 6 GHz SoftAP support *(ID: [524310](https://review.lineageos.org/c/524310))*
@@ -79,7 +80,6 @@
 - **[LineageOS/android_device_motorola_corfur]** corfur: Switch double tap to wake to moto_ext sensor *(ID: [520003](https://review.lineageos.org/c/520003))*
 - **[LineageOS/android_device_motorola_corfur]** corfur: Update audio configs from stock *(ID: [518963](https://review.lineageos.org/c/518963))*
 - **[LineageOS/android_device_motorola_genevn]** genevn: Drop libmot_chi_desktop_helper *(ID: [524757](https://review.lineageos.org/c/524757))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update permissions *(ID: [518962](https://review.lineageos.org/c/518962))*
 
 </details>
 
