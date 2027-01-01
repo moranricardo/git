@@ -7,79 +7,79 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (195)
+## 🚨 Parches Críticos Detectados (166)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_kernel_samsung_sm8250]** ARM64: dts: samsung: r8q: Fix als_torch_pwm pinmux function on gpio126 *(ID: [524990](https://review.lineageos.org/c/524990))*
-- **[LineageOS/android_hardware_qcom_audio]** hal: Honor persist.vendor.audio.speaker.stereo when set *(ID: [525680](https://review.lineageos.org/c/525680))*
-- **[LineageOS/android_system_gsid]** [BACKPORT] gsid: Fix stale-state check and validate slot in enableGsi *(ID: [518822](https://review.lineageos.org/c/518822))*
-- **[LineageOS/android_frameworks_native]** Fix touch occlusion bypass via closed input channels *(ID: [518821](https://review.lineageos.org/c/518821))*
-- **[LineageOS/android_frameworks_base]** Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks *(ID: [518823](https://review.lineageos.org/c/518823))*
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: borneo/rhode: Wait for PM resume on touch gestures *(ID: [525177](https://review.lineageos.org/c/525177))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: bathena/guam/guamna/guamp: Drop unused touchscreen gesture options *(ID: [525176](https://review.lineageos.org/c/525176))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: moto-sm6225: Enable touchscreen double tap control *(ID: [525175](https://review.lineageos.org/c/525175))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: hawao: Drop touchscreen class entry name *(ID: [525174](https://review.lineageos.org/c/525174))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move power supply logic into work *(ID: [525173](https://review.lineageos.org/c/525173))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: implement double tap detection *(ID: [525171](https://review.lineageos.org/c/525171))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Check for pressed status before waking up for gesture *(ID: [525170](https://review.lineageos.org/c/525170))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: wakeup to write gestures *(ID: [525169](https://review.lineageos.org/c/525169))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move sleep to queue *(ID: [525168](https://review.lineageos.org/c/525168))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: remove resume stop shortcircuit *(ID: [525167](https://review.lineageos.org/c/525167))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Support double tap to wake up the screen *(ID: [525166](https://review.lineageos.org/c/525166))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [525165](https://review.lineageos.org/c/525165))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525164](https://review.lineageos.org/c/525164))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Remove unused state_mutex *(ID: [525163](https://review.lineageos.org/c/525163))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Import double tap control from ilitek_v3_mmi *(ID: [525162](https://review.lineageos.org/c/525162))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Rework gesture node *(ID: [525161](https://review.lineageos.org/c/525161))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525160](https://review.lineageos.org/c/525160))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Remove unused state_mutex *(ID: [525159](https://review.lineageos.org/c/525159))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Import double tap control from ilitek_v3_mmi *(ID: [525158](https://review.lineageos.org/c/525158))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Add driver double tap control option *(ID: [525134](https://review.lineageos.org/c/525134))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Rework gesture node *(ID: [525133](https://review.lineageos.org/c/525133))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525132](https://review.lineageos.org/c/525132))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Remove unused screen_state and mutex *(ID: [525131](https://review.lineageos.org/c/525131))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_v2_mmi: Add double tap control *(ID: [525157](https://review.lineageos.org/c/525157))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_mmi: Add double tap control *(ID: [525129](https://review.lineageos.org/c/525129))*
+- **[LineageOS/android_device_amlogic_g12-common]** g12: Fix swapped colors in HEVC encoding *(ID: [525813](https://review.lineageos.org/c/525813))*
+- **[LineageOS/android_device_amlogic_ne-common]** ne: Fix swapped colors in HEVC encoding *(ID: [525812](https://review.lineageos.org/c/525812))*
 - **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Run the models on the DSP *(ID: [525532](https://review.lineageos.org/c/525532))*
-- **[LineageOS/android_hardware_lineage_interfaces]** biometrics: face: Add an engine and service *(ID: [525309](https://review.lineageos.org/c/525309))*
-- **[LineageOS/lineage_wiki]** wiki: m1s1: Fix wording on repartition step *(ID: [525659](https://review.lineageos.org/c/525659))*
-- **[LineageOS/android_frameworks_av]** Revert "libstagefright_wfd: compilation fixes" *(ID: [523603](https://review.lineageos.org/c/523603))*
-- **[LineageOS/android_frameworks_av]** Revert "stagefright: Fix SurfaceMediaSource getting handle from..." *(ID: [523602](https://review.lineageos.org/c/523602))*
-- **[LineageOS/android_frameworks_av]** Revert "stagefright: Fix buffer handle retrieval in signalBuffer..." *(ID: [523601](https://review.lineageos.org/c/523601))*
-- **[LineageOS/android_frameworks_av]** Codec2: Fix infinite dummy work loop on MediaTek decoders *(ID: [519524](https://review.lineageos.org/c/519524))*
-- **[LineageOS/android_kernel_xelex_mt6789]** leds: gpio: Keep blinking LEDs lit with retain-state-suspended *(ID: [525578](https://review.lineageos.org/c/525578))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Report all F12 fingers in a single frame *(ID: [525653](https://review.lineageos.org/c/525653))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Raise touch deadzone to 3 px for 20261225 fw *(ID: [525652](https://review.lineageos.org/c/525652))*
-- **[LineageOS/android_kernel_xelex_mt6789]** ASoC: mediatek: mt6789: Add a switch for the P26 second speaker *(ID: [525651](https://review.lineageos.org/c/525651))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drm: panel: q30: Raise DSI PLL clock to 436 MHz for 20261225 fw *(ID: [525650](https://review.lineageos.org/c/525650))*
-- **[LineageOS/android_kernel_xelex_mt6789]** misc/mediatek: usb20: Implement proper vbus state tracking *(ID: [525649](https://review.lineageos.org/c/525649))*
-- **[LineageOS/android_kernel_xelex_mt6789]** drivers: mediatek: Drop redundant -Wall *(ID: [525648](https://review.lineageos.org/c/525648))*
-- **[LineageOS/android_kernel_xelex_mt6789]** task_turbo: Pass the load weight to reweight_task() *(ID: [525647](https://review.lineageos.org/c/525647))*
-- **[LineageOS/android_kernel_xelex_mt6789]** treewide: mediatek: Drop macros now defined by the kernel *(ID: [525646](https://review.lineageos.org/c/525646))*
-- **[LineageOS/android_kernel_xelex_mt6789]** Merge remote-tracking branch 'ack/android12-5.10-lts' into lineage-24.0 *(ID: [525645](https://review.lineageos.org/c/525645))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: synaptics_dsx: Report pressure on F11 touchpads *(ID: [524501](https://review.lineageos.org/c/524501))*
-- **[LineageOS/android_packages_apps_FMRadio]** FmUtils: Fix hardcoded high/low bands *(ID: [514554](https://review.lineageos.org/c/514554))*
-- **[LineageOS/android_kernel_xelex_mt6789]** arm64: dts: q30: Use the P26 battery profile and 4.53 V charging *(ID: [524502](https://review.lineageos.org/c/524502))*
-- **[LineageOS/android_kernel_xelex_mt6789]** gen4m: Skip the RX wakelock for MLD queries in suspend *(ID: [524004](https://review.lineageos.org/c/524004))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Restore the Sym navigation layer and num lock *(ID: [523530](https://review.lineageos.org/c/523530))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Fix suspend, teardown and interrupt handling *(ID: [523529](https://review.lineageos.org/c/523529))*
-- **[LineageOS/android_kernel_xelex_mt6789]** input: bbqX0kbd: Power off the 1.8V and 2.8V rails on suspend *(ID: [523527](https://review.lineageos.org/c/523527))*
+- **[LineageOS/android_hardware_xiaomi]** camera: Add camera extensions library *(ID: [525760](https://review.lineageos.org/c/525760))*
+- **[LineageOS/android_hardware_mediatek]** aidl: Introduce MediaTek composer3 service *(ID: [521991](https://review.lineageos.org/c/521991))*
 
 </details>
 
-## 📱 Línea Motorola Activa (49)
+## 📱 Línea Motorola Activa (194)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
 
-- **[LineageOS/android_hardware_motorola]** packages: Add MbnOverride to select modem carrier config per SIM *(ID: [514838](https://review.lineageos.org/c/514838))*
-- **[LineageOS/android_device_motorola_milanf]** milanf: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [525593](https://review.lineageos.org/c/525593))*
-- **[LineageOS/android_device_motorola_rhodep]** rhodep: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [525592](https://review.lineageos.org/c/525592))*
-- **[LineageOS/android_device_motorola_sm8550-common]** sm8550-common: Enable 6 GHz SoftAP support *(ID: [524310](https://review.lineageos.org/c/524310))*
-- **[LineageOS/android_device_motorola_rtwo]** rtwo: Pin the ArcSoft FaceID SDK from MotoFaceUnlockArcSoft *(ID: [521980](https://review.lineageos.org/c/521980))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** Merge tag 'MMI-W1TRS36H.56-13-1-5' of https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-video-driver into HEAD *(ID: [525523](https://review.lineageos.org/c/525523))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** input: touchscreen: goodix_berlin_mmi: enable supplier-based config selection *(ID: [525522](https://review.lineageos.org/c/525522))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** Merge tag 'MMI-W1TRS36H.56-13-1-5' of https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-securemsm-kernel into HEAD *(ID: [525519](https://review.lineageos.org/c/525519))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** Merge tag 'MMI-W1TRS36H.56-13-1-5' of https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-bt-kernel into HEAD *(ID: [525518](https://review.lineageos.org/c/525518))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** Merge tag 'MMI-W1TRS36H.56-13-1-5' of https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0 into HEAD *(ID: [525517](https://review.lineageos.org/c/525517))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** Merge tag 'MMI-W1TRS36H.56-13-1-5' of https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-camera-kernel into HEAD *(ID: [525516](https://review.lineageos.org/c/525516))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** dsi: defer HBM until the panel is on *(ID: [525070](https://review.lineageos.org/c/525070))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** sde: log the local hbm alpha actually applied *(ID: [525069](https://review.lineageos.org/c/525069))*
-- **[LineageOS/android_kernel_motorola_sm8550-modules]** sde: keep the hbm sentinel out of the local hbm dbv *(ID: [525068](https://review.lineageos.org/c/525068))*
-- **[LineageOS/android_kernel_motorola_sm8550]** msm:adsprpc: Fix UAF of ctx->perf in async invoke perf counter *(ID: [525457](https://review.lineageos.org/c/525457))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Add notification LED support" *(ID: [523849](https://review.lineageos.org/c/523849))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Add more sampling rates to voip_{rx,tx} *(ID: [518966](https://review.lineageos.org/c/518966))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable assistant key customization *(ID: [518965](https://review.lineageos.org/c/518965))*
-- **[LineageOS/android_device_motorola_corfur]** Revert "fogo: Enable LiveDisplay adaptive backlight" *(ID: [518964](https://review.lineageos.org/c/518964))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update ODM sku manifests *(ID: [518961](https://review.lineageos.org/c/518961))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Clear LIBNATIVEWINDOW symbol versions for libBSTSWAD *(ID: [518957](https://review.lineageos.org/c/518957))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update partition size *(ID: [518955](https://review.lineageos.org/c/518955))*
-- **[LineageOS/android_device_motorola_corfur]** fogo: Rebrand to corfur *(ID: [518954](https://review.lineageos.org/c/518954))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: audio: Route handset VoIP through stock dual-mic Fluence *(ID: [523852](https://review.lineageos.org/c/523852))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Enable fingerprint swipe gesture *(ID: [523850](https://review.lineageos.org/c/523850))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Align audio props with stock *(ID: [523715](https://review.lineageos.org/c/523715))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Rework SurfaceFlinger props *(ID: [523714](https://review.lineageos.org/c/523714))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Switch double tap to wake to moto_ext sensor *(ID: [520003](https://review.lineageos.org/c/520003))*
-- **[LineageOS/android_device_motorola_corfur]** corfur: Update audio configs from stock *(ID: [518963](https://review.lineageos.org/c/518963))*
-- **[LineageOS/android_device_motorola_genevn]** genevn: Drop libmot_chi_desktop_helper *(ID: [524757](https://review.lineageos.org/c/524757))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: borneo/rhode: Wait for PM resume on touch gestures *(ID: [525177](https://review.lineageos.org/c/525177))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: bathena/guam/guamna/guamp: Drop unused touchscreen gesture options *(ID: [525176](https://review.lineageos.org/c/525176))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: configs: moto-sm6225: Enable touchscreen double tap control *(ID: [525175](https://review.lineageos.org/c/525175))*
+- **[LineageOS/android_kernel_motorola_sm6225]** arm64: dts: hawao: Drop touchscreen class entry name *(ID: [525174](https://review.lineageos.org/c/525174))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move power supply logic into work *(ID: [525173](https://review.lineageos.org/c/525173))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: implement double tap detection *(ID: [525171](https://review.lineageos.org/c/525171))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Check for pressed status before waking up for gesture *(ID: [525170](https://review.lineageos.org/c/525170))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: wakeup to write gestures *(ID: [525169](https://review.lineageos.org/c/525169))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: move sleep to queue *(ID: [525168](https://review.lineageos.org/c/525168))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: remove resume stop shortcircuit *(ID: [525167](https://review.lineageos.org/c/525167))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: touchscreen_mmi: Support double tap to wake up the screen *(ID: [525166](https://review.lineageos.org/c/525166))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Rework gesture node *(ID: [525165](https://review.lineageos.org/c/525165))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525164](https://review.lineageos.org/c/525164))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Remove unused state_mutex *(ID: [525163](https://review.lineageos.org/c/525163))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ili9882_mmi: Import double tap control from ilitek_v3_mmi *(ID: [525162](https://review.lineageos.org/c/525162))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Rework gesture node *(ID: [525161](https://review.lineageos.org/c/525161))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525160](https://review.lineageos.org/c/525160))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Remove unused state_mutex *(ID: [525159](https://review.lineageos.org/c/525159))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: ilitek_0flash_mmi: Import double tap control from ilitek_v3_mmi *(ID: [525158](https://review.lineageos.org/c/525158))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Add driver double tap control option *(ID: [525134](https://review.lineageos.org/c/525134))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Rework gesture node *(ID: [525133](https://review.lineageos.org/c/525133))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Disable dt-gesture sensor when using dt2w control *(ID: [525132](https://review.lineageos.org/c/525132))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: nova_0flash_mmi: Remove unused screen_state and mutex *(ID: [525131](https://review.lineageos.org/c/525131))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_v2_mmi: Add double tap control *(ID: [525157](https://review.lineageos.org/c/525157))*
+- **[LineageOS/android_kernel_motorola_sm6225]** input: touchscreen: focaltech_0flash_mmi: Add double tap control *(ID: [525129](https://review.lineageos.org/c/525129))*
+- **[LineageOS/android_hardware_motorola]** sepolicy: qti: Label mona fingerprint wakeup *(ID: [525796](https://review.lineageos.org/c/525796))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Shim source metadata for prebuilt audio service *(ID: [525792](https://review.lineageos.org/c/525792))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Shim libmdmcutback to fix missing symbols *(ID: [525791](https://review.lineageos.org/c/525791))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: Shim tee blobs with libion_shim *(ID: [525790](https://review.lineageos.org/c/525790))*
+- **[LineageOS/android_device_motorola_sm6475-common]** sm6475-common: gps: fix two issues about edngss-daemon launch *(ID: [525789](https://review.lineageos.org/c/525789))*
 
 </details>
 
