@@ -7,45 +7,45 @@
 
 ---
 
-## 🚨 Parches Críticos Detectados (178)
+## 🚨 Parches Críticos Detectados (162)
 
 <details>
 <summary><b>Click para desplegar parches críticos</b></summary>
 
-- **[LineageOS/android_hardware_mediatek]** wlan: wifi_hal: Fix crash on Wi-Fi off after a NAN event *(ID: [525929](https://review.lineageos.org/c/525929))*
-- **[LineageOS/android_device_nintendo_nx]** devicesettings: fix oled color preference *(ID: [525928](https://review.lineageos.org/c/525928))*
-- **[LineageOS/android_kernel_osom_ingot-build]** ingot-build: Add BUILD.bazel for ingot kernel_platform *(ID: [525921](https://review.lineageos.org/c/525921))*
-- **[LineageOS/android_kernel_osom_sm8475-devicetrees]** ARM: dts: msm: Raise ingot E667 minimum backlight level to 286 *(ID: [525859](https://review.lineageos.org/c/525859))*
-- **[LineageOS/android_kernel_osom_sm8475-devicetrees]** ARM: dts: msm: Lift ingot E667 shadows at 90 and 120 Hz *(ID: [525858](https://review.lineageos.org/c/525858))*
-- **[LineageOS/android_kernel_osom_sm8475-devicetrees]** ARM: dts: msm: Match ingot E667 sleep-out ELVSS to the run code *(ID: [525857](https://review.lineageos.org/c/525857))*
-- **[LineageOS/android_kernel_osom_sm8475-devicetrees]** ARM: dts: msm: Add devicetrees for Solana Mobile Saga *(ID: [525856](https://review.lineageos.org/c/525856))*
-- **[LineageOS/android_kernel_osom_sm8475-devicetrees]** ARM: dts: msm: qcom/sm8450-modules -> osom/ingot-modules *(ID: [525855](https://review.lineageos.org/c/525855))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** osom: focaltech_ft3519: Defer the gesture IRQ to system resume *(ID: [525854](https://review.lineageos.org/c/525854))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** dw3000: Fix deep sleep by holding CS low with a long SPI read *(ID: [525853](https://review.lineageos.org/c/525853))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** dw3000: Reserve header room in prepared SPI transfers *(ID: [525852](https://review.lineageos.org/c/525852))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** dw3000: Add handling for an external ref clock *(ID: [525851](https://review.lineageos.org/c/525851))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** osom: bf_fp: Fix compile without -Wno-unused-[label|variable] *(ID: [525850](https://review.lineageos.org/c/525850))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** osom: bf_fp: Fix compile for KERNEL.PLATFORM.4.0.r1 *(ID: [525849](https://review.lineageos.org/c/525849))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ingot-modules: Import BF FP driver from UKQ1.231121.127 *(ID: [525848](https://review.lineageos.org/c/525848))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ingot-modules: Add driver for ST54K SE *(ID: [525847](https://review.lineageos.org/c/525847))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** osom: dw3000: Fix compile for KERNEL.PLATFORM.4.0.r1 *(ID: [525846](https://review.lineageos.org/c/525846))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ingot-modules: Add DW3000 UWB driver from android-16.0.0_r0.10 *(ID: [525845](https://review.lineageos.org/c/525845))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** osom: st21nfc: Fix compile for KERNEL.PLATFORM.4.0.r1 *(ID: [525844](https://review.lineageos.org/c/525844))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ingot-modules: Import st21nfc driver from UKQ1.231121.127 *(ID: [525843](https://review.lineageos.org/c/525843))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** focaltech_ft3519: Add missing FTS_TRUSTED_TOUCH guard *(ID: [525842](https://review.lineageos.org/c/525842))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** focaltech_ft3519: Fix compile for KERNEL.PLATFORM.4.0.r1 *(ID: [525841](https://review.lineageos.org/c/525841))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ingot-modules: Import FT3519 touch driver from UKQ1.231121.127 *(ID: [525840](https://review.lineageos.org/c/525840))*
-- **[LineageOS/android_kernel_osom_sm8475-modules]** ANDROID: build: Rename dep & kernel_build mentions for ingot *(ID: [525839](https://review.lineageos.org/c/525839))*
-- **[LineageOS/android_kernel_osom_sm8475]** qti_battery_charger: Keep ADSP notifications on for waipio *(ID: [525838](https://review.lineageos.org/c/525838))*
-- **[LineageOS/android_kernel_osom_sm8475]** socinfo: Report "Ingot" for HW_PLATFORM_QRD *(ID: [525837](https://review.lineageos.org/c/525837))*
-- **[LineageOS/android_kernel_osom_sm8475]** qti_battery_charger: Notify ADSP about display status *(ID: [525836](https://review.lineageos.org/c/525836))*
-- **[LineageOS/android_kernel_osom_sm8475]** leds: leds-qti-tri-led: add pwm divider property *(ID: [525835](https://review.lineageos.org/c/525835))*
-- **[LineageOS/android_kernel_osom_sm8475]** qcom-dload-mode: keep dump mode armed across clean reboots *(ID: [525834](https://review.lineageos.org/c/525834))*
-- **[LineageOS/android_kernel_osom_sm8475]** ANDROID: build: Update paths for ingot *(ID: [525833](https://review.lineageos.org/c/525833))*
+- **[LineageOS/android_kernel_xelex_mt6789]** Revert "input: synaptics_dsx: Add a cursor mode for the touch keypad" *(ID: [525991](https://review.lineageos.org/c/525991))*
+- **[LineageOS/android_kernel_xelex_mt6789]** Revert "input: gpio-matrix-keypad: Name the P26 keyboard in the ..." *(ID: [525990](https://review.lineageos.org/c/525990))*
+- **[LineageOS/android_device_oneplus_sm8750-common]** sm8750-common: Fix Wireless Display casting *(ID: [516135](https://review.lineageos.org/c/516135))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Bridge notifyImsDataNetwork over epdgd channel *(ID: [525973](https://review.lineageos.org/c/525973))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Omit empty sliceInfo from data call responses *(ID: [525971](https://review.lineageos.org/c/525971))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Hold wake lock for solicited radio responses *(ID: [525967](https://review.lineageos.org/c/525967))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Route tsds2 slot mapping switches to socket 2 *(ID: [525966](https://review.lineageos.org/c/525966))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Handle SEC_UNSOL_SLICING_CONFIG_CHANGED *(ID: [525965](https://review.lineageos.org/c/525965))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Handle RIL_UNSOL_CARRIER_INFO_IMSI_ENCRYPTION *(ID: [525964](https://review.lineageos.org/c/525964))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Add oem_2912 group to radio service *(ID: [525961](https://review.lineageos.org/c/525961))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement IRadioIms V4 service *(ID: [523682](https://review.lineageos.org/c/523682))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate EUTRAN channels in RadioAccessSpecifier *(ID: [523679](https://review.lineageos.org/c/523679))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate NetworkScanRequest ranges in startNetworkScan *(ID: [523678](https://review.lineageos.org/c/523678))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate thresholds in setLinkCapacityReportingCriteria *(ID: [523676](https://review.lineageos.org/c/523676))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Validate modemId in setPreferredDataModem *(ID: [523675](https://review.lineageos.org/c/523675))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Return empty list from getSimultaneousCallingSupport *(ID: [523674](https://review.lineageos.org/c/523674))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement RIL_ReadPacketBytes via sysfs *(ID: [523673](https://review.lineageos.org/c/523673))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Create secradio cache directory on post-fs-data *(ID: [523672](https://review.lineageos.org/c/523672))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement SIM phonebook requests and indications *(ID: [523668](https://review.lineageos.org/c/523668))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement setUiccSubscription *(ID: [523666](https://review.lineageos.org/c/523666))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement setSimCardPower *(ID: [523665](https://review.lineageos.org/c/523665))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Handle radioCapabilityIndication unsolicited event *(ID: [523664](https://review.lineageos.org/c/523664))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement getHardwareConfig and hardwareConfigChanged *(ID: [523663](https://review.lineageos.org/c/523663))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Implement getModemActivityInfo *(ID: [523662](https://review.lineageos.org/c/523662))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Release wakelock when unsolicited delivery fails *(ID: [523659](https://review.lineageos.org/c/523659))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Notify vendor RIL when telephony client dies *(ID: [523657](https://review.lineageos.org/c/523657))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Link binder death recipients on radio services *(ID: [523656](https://review.lineageos.org/c/523656))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Configure multi-threaded binder pool *(ID: [523655](https://review.lineageos.org/c/523655))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Fix IIL IMS registration encoding and deregistration ACK *(ID: [525972](https://review.lineageos.org/c/525972))*
+- **[LineageOS/android_hardware_samsung]** aidl: radio: Fix QoS conversion and averaging window width *(ID: [525970](https://review.lineageos.org/c/525970))*
 
 </details>
 
-## 📱 Línea Motorola Activa (144)
+## 📱 Línea Motorola Activa (132)
 
 <details>
 <summary><b>Click para desplegar cambios Motorola</b></summary>
